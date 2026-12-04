@@ -23,10 +23,10 @@ accent_colour: '#b5533c'
 
 <section class="section-sm" id="portfolio">
     <div class="wrapper">
-        <div class="grid grid-cols-1 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {%- assign portfolio_items = site.portfolio | sort: 'date' | reverse -%}
             {%- for portfolio_item in portfolio_items -%}
-                {% include featured_card.html resource=portfolio_item %}
+                {% include resource_card.html resource=portfolio_item %}
             {%- endfor -%}
         </div>
     </div>

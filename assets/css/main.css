@@ -390,6 +390,27 @@
     margin-inline: auto;
   }
 
+  /* Portrait: the photo on a cream square, edged by three black lines that
+     site.js bends into a looser shape and back. */
+  .portrait {
+    display: block;
+    width: min(100%, 24rem);
+    height: auto;
+    margin-inline: auto;
+    overflow: visible;
+  }
+
+  .portrait-bg {
+    fill: #e0d8c8;
+  }
+
+  .portrait-lines path {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 5;
+    stroke-linejoin: miter;
+  }
+
   /* Sunburst: one filled circle per ring, biggest first, all sharing a centre
      that sits on the top edge of the waves, as it does on the poster. */
   .sunburst {
@@ -775,30 +796,49 @@
     max-width: 48rem;
   }
 
+  /* Blog and portfolio cards: one boxed unit, image flush on top, text inside. */
   .post-card {
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
     height: 100%;
+    border: 2px solid var(--ink);
+    background: var(--off-white);
+    transition: background-color 0.2s ease;
+  }
+
+  .post-card:hover {
+    background: color-mix(in srgb, var(--off-white), white 60%);
+  }
+
+  .post-card:has(a:focus-visible) {
+    outline: 3px solid var(--brand);
+    outline-offset: 3px;
+  }
+
+  .post-card .thumb {
+    overflow: hidden;
+    border-block-end: 2px solid var(--ink);
   }
 
   .post-card img {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    border-radius: var(--radius);
     background: var(--wash);
     transition: transform 0.3s ease;
   }
 
-  .post-card .thumb {
-    overflow: hidden;
-    border-radius: var(--radius);
-  }
-
   .post-card:hover img {
     transform: scale(1.03);
+  }
+
+  .post-card .text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: clamp(1.25rem, 1rem + 1vw, 1.75rem);
   }
 
   .post-card h3 {
@@ -811,15 +851,13 @@
   }
 
   /* Whole card is the click target */
-  .post-card h3 a::after,
-  .feature-card h2 a::after {
+  .post-card h3 a::after {
     content: "";
     position: absolute;
     inset: 0;
   }
 
-  .post-card h3 a:hover,
-  .feature-card h2 a:hover {
+  .post-card h3 a:hover {
     color: var(--brand);
   }
 
@@ -846,53 +884,8 @@
     transition: translate 0.2s ease;
   }
 
-  :is(.post-card, .feature-card):hover .more::after {
+  .post-card:hover .more::after {
     translate: 3px 0;
-  }
-
-  .feature-card {
-    position: relative;
-    display: grid;
-    gap: clamp(1.5rem, 1rem + 2vw, 3rem);
-    overflow: hidden;
-  }
-
-  .feature-card .thumb img {
-    width: 100%;
-    height: 100%;
-    min-height: 13rem;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-  }
-
-  .feature-card .body {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0.75rem;
-  }
-
-  .feature-card h2 {
-    font-size: clamp(1.4375rem, 1.1375rem + 1.2vw, 1.9375rem);
-  }
-
-  .feature-card h2 a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  @media (width >= 48rem) {
-    .feature-card {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    .feature-card .thumb {
-      order: 2;
-    }
-
-    .feature-card .thumb img {
-      aspect-ratio: auto;
-    }
   }
 
   /* ---- Home page panels ---- */
@@ -936,6 +929,22 @@
   /* Darkens where it overlaps the shape beneath, like overprinted ink. */
   .shape .blend {
     mix-blend-mode: multiply;
+  }
+
+  /* Each shape slides a few units and back, very slowly. */
+  .shape .drift {
+    animation: shape-drift var(--dur, 11s) ease-in-out var(--wait, 0s) infinite alternate;
+  }
+
+  @keyframes shape-drift {
+    from { transform: translate(0, 0); }
+    to   { transform: translate(var(--dx, 0), var(--dy, 0)); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .shape .drift {
+      animation: none;
+    }
   }
 
   /* ---- Showreel / video ---- */
@@ -1933,6 +1942,15 @@
     display: grid;
     align-content: start;
     gap: 2rem;
+  }
+
+  /* Keep the details visible beside the CV on desktop, clear of the sticky header. */
+  @media (width >= 48rem) {
+    .cv-aside {
+      position: sticky;
+      inset-block-start: calc(var(--header-h) + 2rem);
+      align-self: start;
+    }
   }
 
   .cv-details {

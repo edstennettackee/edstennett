@@ -132,6 +132,7 @@ _inputs:
         - triangle
         - squares
         - arch
+        - trio
   tab_content_section:
     comment: You must only have one item
   feature_video_url:

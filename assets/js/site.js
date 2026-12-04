@@ -347,6 +347,117 @@
         calm.addEventListener('change', nudge);
     }
 
+    // Portrait frame: the lines around the [data-frame] photo go from a square to a loose shape and back.
+    // The markup has them square, so that is what shows without this script or with reduced motion.
+    // The cream fill follows the outer line. The photo's clip follows the inner one.
+    var frameEls = document.querySelectorAll('[data-frame]');
+
+    if (frameEls.length && 'IntersectionObserver' in window) {
+        var FRAME_CYCLE = 14;   // seconds from square, to loose, to square again
+        var FRAME_POINTS = 240; // points around each line. A multiple of 8 keeps the corners.
+        var ROUND = 0.55;       // how far the corners round off at the loosest, 0 to 1
+        var LAG = 0.2;          // how far each line trails the one outside it, in radians
+        // Per term: a = bulge in viewBox units, n = bumps around the line, w = speed in radians per second.
+        var BULGES = [
+            { a: 16, n: 2, w: 0.35 },
+            { a: 11, n: 3, w: -0.5 },
+            { a: 6, n: 5, w: 0.7 }
+        ];
+
+        var still2 = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var frames = [];
+        var framing = false;
+
+        frameEls.forEach(function (svg, index) {
+            var lines = [];
+            svg.querySelectorAll('[data-frame-line]').forEach(function (path) {
+                lines.push({ path: path, half: +path.getAttribute('data-frame-line'), square: path.getAttribute('d') });
+            });
+            if (!lines.length) return;
+            var fill = svg.querySelector('[data-frame-fill]');
+            var clip = svg.querySelector('[data-frame-clip]');
+            frames.push({
+                el: svg, lines: lines, fill: fill, clip: clip,
+                fillSquare: fill && fill.getAttribute('d'),
+                clipSquare: clip && clip.getAttribute('d'),
+                offset: index * 5, visible: false
+            });
+        });
+
+        var outline = function (half, k, t, lag) {
+            var d = '';
+            for (var i = 0; i < FRAME_POINTS; i++) {
+                var angle = Math.PI * 2 * i / FRAME_POINTS - Math.PI * 3 / 4;
+                var c = Math.cos(angle);
+                var s = Math.sin(angle);
+                var square = half / Math.max(Math.abs(c), Math.abs(s));
+                var r = square + (half - square) * ROUND * k;
+                for (var j = 0; j < BULGES.length; j++) {
+                    var term = BULGES[j];
+                    r += k * term.a * Math.sin(term.n * angle + t * term.w + lag * (j + 1));
+                }
+                d += (i ? 'L' : 'M') + (200 + r * c).toFixed(1) + ' ' + (200 + r * s).toFixed(1);
+            }
+            return d + 'Z';
+        };
+
+        var reshape = function (frame, t) {
+            var k = Math.pow(Math.sin(Math.PI * (t + frame.offset) / FRAME_CYCLE), 2);
+            if (k < 0.002) {
+                frame.lines.forEach(function (line) { line.path.setAttribute('d', line.square); });
+                if (frame.fill) frame.fill.setAttribute('d', frame.fillSquare);
+                if (frame.clip) frame.clip.setAttribute('d', frame.clipSquare);
+                return;
+            }
+            frame.lines.forEach(function (line, n) {
+                line.path.setAttribute('d', outline(line.half, k, t, n * LAG));
+            });
+            var outer = frame.lines[0];
+            var inner = frame.lines[frame.lines.length - 1];
+            if (frame.fill) frame.fill.setAttribute('d', outline(outer.half, k, t, 0));
+            if (frame.clip) frame.clip.setAttribute('d', outline(inner.half, k, t, (frame.lines.length - 1) * LAG));
+        };
+
+        var flatten = function () {
+            frames.forEach(function (frame) { reshape(frame, -frame.offset); });
+        };
+
+        var turnFrames = function (now) {
+            var any = false;
+            if (!still2.matches) {
+                frames.forEach(function (frame) {
+                    if (frame.visible) {
+                        reshape(frame, now / 1000);
+                        any = true;
+                    }
+                });
+            }
+            framing = any;
+            if (framing) requestAnimationFrame(turnFrames);
+        };
+
+        var startFrames = function () {
+            if (still2.matches) {
+                flatten();
+            } else if (!framing) {
+                framing = true;
+                requestAnimationFrame(turnFrames);
+            }
+        };
+
+        var frameSeen = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                frames.forEach(function (frame) {
+                    if (frame.el === entry.target) frame.visible = entry.isIntersecting;
+                });
+            });
+            startFrames();
+        });
+
+        frames.forEach(function (frame) { frameSeen.observe(frame.el); });
+        still2.addEventListener('change', startFrames);
+    }
+
     // Rings: the circles around the showreel's play button ripple like the hero's waves.
     // Each [data-ring] path starts as a circle of that radius. With reduced motion they are drawn once and held.
     var ringSvgs = document.querySelectorAll('[data-rings]');

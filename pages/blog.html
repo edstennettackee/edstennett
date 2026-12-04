@@ -19,7 +19,7 @@ accent_colour: '#7a5a9e'
 <section class="section-sm">
     <div class="wrapper">
         <h2 class="sr-only">All posts</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {%- for post in site.posts -%}
                 {% include resource_card.html resource=post %}
             {%- endfor -%}

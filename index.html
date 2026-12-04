@@ -37,8 +37,7 @@ first_panels:
                 new_tab: false
         panel_content_section:
             -
-                image: /assets/images/portfolio/nomio-website-home.jpg
-                alt: The Nomio homepage after the rebuild
+                shape: squares
                 image_subtext:
     -
         panel_text_section:
@@ -72,8 +71,7 @@ first_panels:
                 new_tab: false
         panel_content_section:
             -
-                image: /assets/images/portfolio/nomio-report-now-what.jpg
-                alt: Cover of the Now What? report
+                shape: arch
                 image_subtext:
     -
         panel_text_section:
@@ -90,8 +88,7 @@ first_panels:
                 new_tab: false
         panel_content_section:
             -
-                image: /assets/images/portfolio/nomio-events-breakfast-correm.jpg
-                alt: A Nomio breakfast for in-house lawyers at The Ivy Soho Brasserie
+                shape: trio
                 image_subtext:
 ---
 <section class="hero hero-full">
@@ -112,21 +109,5 @@ first_panels:
 <section class="section">
     <div class="wrapper">
         {% include panels.html panels=page.first_panels %}
-    </div>
-</section>
-
-{% include waves.html %}
-<section class="section">
-    <div class="wrapper">
-        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
-            <h2>Earlier work</h2>
-            <a class="btn" href="/portfolio/">All case studies</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {%- assign earlier_work = site.portfolio | sort: 'date' | reverse | slice: 3, 3 -%}
-            {%- for item in earlier_work -%}
-                {% include resource_card.html resource=item %}
-            {%- endfor -%}
-        </div>
     </div>
 </section>
