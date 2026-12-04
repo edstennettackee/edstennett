@@ -1,45 +1,35 @@
 ---
 title: Portfolio
-description: I've picked out a few pieces of work that I'm particularly proud of. Though not every story is one of success, each piece work shows some of what I can do. Unfortunately, I'm not able to share any client or internal work I did whilst at ACHiiVE.
-image: /assets/images/open_graph/og_main.png  
-permalink: /portfolio/       
+description: >-
+    Case studies from Nomio and from earlier roles at Seenit and Tusk. Each
+    one covers what I did, what happened, and what I learned.
+image: /assets/images/og-portfolio.png
+permalink: /portfolio/
+accent_colour: '#b5533c'
 ---
+<section class="hero">
+    {% include sunburst.html %}
+    <div class="wrapper">
+        <div class="stack">
+            <h1 class="headline">Work I'm proud of</h1>
+            <p class="lead editable">The newest case studies are from Nomio, where I lead go-to-market. The older ones cover brand and product work at Seenit and Tusk. Not every story is a success, and I've written up what I learned from each.</p>
+            <div class="flex flex-wrap gap-3 mt-6">
+                <a class="btn btn-primary editable" href="#portfolio">Explore portfolio</a>
+            </div>
+        </div>
+    </div>
+    {% include waves.html %}
+</section>
 
-<section class="min-640 pad-40">
+<section class="section-sm" id="portfolio">
     <div class="wrapper">
-        <div class="row middle-md">
-            <div class="col-xs-12 col-md-6">
-                <div id="title-height-container">
-                    <h1 class="headline">Some of my latest work</h1> 
-                </div>
-                <p class="body-2 editable">
-                	I've picked out a few pieces of work that I'm particularly proud of. Though not every story is one of success, each piece work shows some of what I can do. Unfortunately, I'm not able to share any client or internal work I did whilst at ACHiiVE.
-                </p>
-                <div class="button-group">
-                    <a class="button brand editable" href="#portfolio">Explore portfolio</a>
-                    <a class="button ghost-brand editable" href="/contact/">Request CV</a>
-                </div>
-            </div>
-            <div class="col-md-6 col-xs-12 desktop-only">
-                <div class="header-img">
-                    <img src="/assets/images/graphics/work-graphic.svg" alt="Graphic of stationary" />
-                </div>
-            </div>
+        <div class="grid grid-cols-1 gap-8">
+            {%- assign portfolio_items = site.portfolio | sort: 'date' | reverse -%}
+            {%- for portfolio_item in portfolio_items -%}
+                {% include featured_card.html resource=portfolio_item %}
+            {%- endfor -%}
         </div>
     </div>
 </section>
-<section class="pad-64" id="portfolio">
-    <div class="wrapper">
-        <div class="row">
-            {% for portfolio_item in site.portfolio %}
-            <div class="col-xs-12 col-md-10 col-md-offset-1">
-                {% include featured_card.html 
-                    image_position='side'
-                    resource=portfolio_item
-                %}
-            </div>
-            {% endfor %}
-        </div>
-    </div>
-</section>
+
 {% include showreel.html %}

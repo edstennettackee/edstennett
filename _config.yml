@@ -2,9 +2,19 @@
 
 title: Ed Stennett
 future: true
-description: I’m a product marketing manager at Seenit with 7 years experience working across brand, product and marketing. For the last 3 and a half years I’ve been working at Seenit, a small SaaS startup based in London.
+description: I’m Head of Growth at Nomio, the contract data layer for in-house legal teams. I lead go-to-market, from positioning and the website to research reports and events. Before Nomio I spent almost 7 years at Seenit.
 baseurl: "" 
 url: "https://edstennett.com"
+
+# SEO (jekyll-seo-tag): author and Person entity.
+# Add more profile URLs under social.links to include them in "sameAs".
+author:
+  name: Ed Stennett
+social:
+  type: Person
+  name: Ed Stennett
+  links:
+    - https://www.linkedin.com/in/ed-stennett/
 
 # Build settings
 plugins:
@@ -22,6 +32,7 @@ exclude:
   - "*.gem"
   - LICENSE
   - README.md
+  - LINKEDIN.md
   - vendor
 
 permalink: /blog/:categories/:title/
@@ -54,9 +65,6 @@ defaults:
     values:
       layout: "blog"
       _content_type: "blog-post"
-      footer_banner:
-          footer_banner_content: newsletter_signup_form
-          seenit_colour: light-blue
       _options:
         image: 
           uploads_dir: "/assets/images/blog/"
@@ -84,6 +92,8 @@ defaults:
     values:
       _content_type: "blog-post"
       layout: "portfolio"
+      seo:
+        type: CreativeWork
       _options:
         image: 
           uploads_dir: "/assets/images/portfolio/"

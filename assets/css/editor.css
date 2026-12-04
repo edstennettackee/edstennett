@@ -1,0 +1,32 @@
+/* Styles for the CloudCannon editor: lets editors pick these classes. */
+
+p.quote-image {
+  border-radius: 0;
+}
+
+p.quote-text {
+  font-size: 2rem;
+}
+
+p.quote-author {
+  font-size: 1.25rem;
+}
+
+img.larger-image {
+  width: calc(100% + 5rem);
+  max-width: calc(100% + 5rem);
+  margin-inline: -2.5rem;
+}
+
+p.caption-text {
+  color: #5b6b75;
+  font-size: 0.8em;
+}
+
+p.caption-text a {
+  color: inherit;
+}
+
+div[align="center"] {
+  margin-block: 1.5rem;
+}

@@ -1,0 +1,146 @@
+# The CV on the About page (pages/about.html) is built from this file.
+# Edit it here or in CloudCannon under Data, and the About page updates.
+
+profile:
+  - >-
+    I lead go-to-market at Nomio, the contract data layer for in-house legal
+    teams. I'm the only marketer, so the work runs from positioning and the
+    website through to research reports and events.
+  - >-
+    I started out as a designer and moved into product marketing at Seenit,
+    where I went on to lead the marketing team. I still build most things
+    myself, which now means working with AI agents in Cursor and Claude Code.
+
+details:
+  - label: Role
+    value: Head of Growth, Nomio
+  - label: Based
+    value: London, UK
+  - label: Email
+    value: hello@edstennett.com
+    url: mailto:hello@edstennett.com
+  - label: LinkedIn
+    value: linkedin.com/in/ed-stennett
+    url: https://www.linkedin.com/in/ed-stennett/
+
+experience:
+  - company: Nomio
+    url: https://nomio.com
+    location: London
+    dates: Nov 2023 to present
+    about: The contract data layer for in-house legal teams.
+    roles:
+      - title: Head of Growth
+        dates: Aug 2025 to present
+        description: >-
+          I lead the go-to-market function. My target is net new ARR, across
+          new business and expansion.
+      - title: Head of Marketing
+        dates: Apr 2024 to Aug 2025
+        description: Joined full-time to run marketing as a team of one.
+      - title: Head of Marketing (Consultant)
+        dates: Nov 2023 to Apr 2024
+        description: Freelance, ahead of joining full-time.
+    projects:
+      - label: Rebuilt nomio.com on Astro and CloudCannon in two and a half days
+        url: /portfolio/nomio-website/
+      - label: Wrote three research reports from interviews with in-house legal teams
+        url: /portfolio/nomio-research-reports/
+      - label: Ran 17 breakfasts, dinners, panels, and webinars in 2026
+        url: /portfolio/nomio-events/
+      - label: Positioned Nomio as the contract data layer for in-house legal teams
+        url:
+
+  - company: Seenit
+    url:
+    location: London
+    dates: Aug 2017 to Apr 2024
+    about: A video SaaS startup, named in the Wired Top 100.
+    roles:
+      - title: Head of Marketing
+        dates: May 2022 to Apr 2024
+        description: >-
+          I managed the team and its budget, and hired into it. My target was
+          marketing-sourced ARR.
+      - title: Marketing Lead
+        dates: May 2021 to May 2022
+        description: Set up Seenit's marketing team from scratch.
+      - title: Product Marketing Manager
+        dates: Jun 2019 to May 2021
+        description: Responsible for all brand and product marketing.
+      - title: Product and Marketing Designer
+        dates: Aug 2017 to Jun 2019
+        description: UI and UX design for the web platform and the iOS and Android apps.
+    projects:
+      - label: Led the Seenit rebrand
+        url: /portfolio/seenit-rebrand/
+      - label: Designed and launched the new marketing site
+        url: /portfolio/seenit-website/
+      - label: Migrated the company from Salesforce to HubSpot
+        url: /portfolio/crm-migration/
+      - label: Took Seenit Stellar to market
+        url: /portfolio/seenit-stellar-gtm/
+      - label: Launched the iOS and Android capture apps
+        url: /portfolio/seenit-app-go-to-market/
+
+  - company: Tusk
+    url:
+    location: Oxford
+    dates: Nov 2016 to Dec 2019
+    about: A startup I worked on alongside my day job.
+    roles:
+      - title: Product, Marketing, and Design
+        dates: Nov 2016 to Dec 2019
+        description: >-
+          Developed the brand from scratch, from bus shelters and pitch decks
+          through to the design of the web app.
+    projects:
+      - label: Took Tusk Tasks to market
+        url: /portfolio/tusk-go-to-market/
+      - label: Launched the uWork brand and product
+        url: /portfolio/building-a-brand-from-scratch/
+
+  - company: ACHiiVE
+    url:
+    location: Winchester
+    dates: Jan 2014 to Aug 2017
+    about: A Winchester agency working with some of the world's largest pharmaceutical companies.
+    roles:
+      - title: Creative Director
+        dates: Aug 2016 to Aug 2017
+        description: Led all technical projects, managing the software and project management teams.
+      - title: Project and Design Manager
+        dates: Aug 2014 to Aug 2016
+        description: >-
+          Led project management for international events. Led all creative
+          work, mostly user interface and print design.
+      - title: Learning and Development Coordinator
+        dates: Jan 2014 to Aug 2014
+        description: Project management and coordination for events, with a large focus on print design.
+    projects: []
+
+writing:
+  - label: 'Now What? Why the hard part of legal AI starts after you''ve bought it'
+    meta: Nomio report, October 2026
+    url: https://nomio.com/blog/now-what
+  - label: 'Ready or Not? Why in-house legal teams aren''t ready for the AI they''re being sold'
+    meta: Nomio report, July 2026
+    url: https://nomio.com/blog/ready-or-not
+  - label: The (Actual) State of In-House 2026
+    meta: Nomio report, February 2026
+    url: https://nomio.com/blog/the-9-biggest-challenges-facing-in-house-lawyers-in-2025-and-how-to-tackle-them
+  - label: How Nomio migrated from Webflow to CloudCannon in 2.5 days
+    meta: CloudCannon customer story
+    url: https://cloudcannon.com/customers/nomio/
+
+speaking:
+  - label: House of Counsel Breakfast Panel
+    meta: Dublin, December 2026
+  - label: How to run an in-house legal team like a business
+    meta: Webinar host, December 2026
+  - label: 'Lean GC Rendez-Vous: The Legal AI Hype Gap'
+    meta: London, November 2026
+  - label: Hiring and training juniors in 2027
+    meta: Webinar host, November 2026
+  - label: 'Ready or Not? How to actually embed legal AI'
+    meta: Webinar host, October 2026

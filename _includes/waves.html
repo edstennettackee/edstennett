@@ -1,0 +1,6 @@
+{%- comment -%}
+    Moving wave lines. Used at the bottom of a hero and as the divider between sections.
+    Optional: lines=6 sets how many black lines to draw (the default is 4, heroes set their own).
+    Drawn by assets/js/site.js, sized by assets/css/main.css (.waves).
+{%- endcomment -%}
+<div class="waves" data-waves aria-hidden="true"{% if include.lines %} style="--lines: {{ include.lines }}"{% endif %}></div>

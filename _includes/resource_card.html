@@ -1,14 +1,16 @@
-{% if include.resource.path contains '_posts' %}
+{%- if include.resource.path contains '_posts' -%}
     {%- assign type = 'Blog' -%}
-{% endif %}
-<div class="borderless-card">
-    <div class="responsive-content {{include.image_aspect | default: 'wide'}}">
-        <img class="responsive-inner lazyload" data-src="{{include.resource.image}}" alt="{{include.resource.title}}"/>
-    </div>
-    <div class="card-content">
-        <h3 class="subheader">{{include.resource.title}}</h3>
-        <p class="overline txt-grey">{{type}} • {{include.resource.date | date: "%-d %b %y"}}{% if include.resource.duration %} • {{include.resource.duration}}{% endif %}</p>
-        <p class="body-2">{{include.resource.description}}</p>
-        <a class="button ghost-brand editable" href="{{include.resource.url}}">Read more</a>
-    </div>
-</div>
+{%- endif -%}
+<article class="post-card">
+    {%- if include.resource.image -%}
+        <div class="thumb">
+            <img src="{{ include.resource.image }}" alt="" loading="lazy">
+        </div>
+    {%- endif -%}
+    <p class="meta">{% if type %}{{ type }} &middot; {% endif %}{{ include.resource.date | date: "%-d %b %Y" }}{% if include.resource.duration %} &middot; {{ include.resource.duration }}{% endif %}</p>
+    <h3><a href="{{ include.resource.url }}">{{ include.resource.title }}</a></h3>
+    {%- if include.resource.description -%}
+        <p>{{ include.resource.description | strip | truncatewords: 28 }}</p>
+    {%- endif -%}
+    <span class="more" aria-hidden="true">Read more</span>
+</article>

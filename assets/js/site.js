@@ -1,0 +1,426 @@
+// Small enhancements: mobile menu, video dialog, header colours and the moving waves. No dependencies.
+(function () {
+    'use strict';
+
+    // Mobile menu
+    var toggle = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('site-nav');
+
+    if (toggle && nav) {
+        var setOpen = function (open) {
+            toggle.setAttribute('aria-expanded', String(open));
+            if (open) {
+                nav.setAttribute('data-open', '');
+            } else {
+                nav.removeAttribute('data-open');
+            }
+        };
+
+        toggle.addEventListener('click', function () {
+            setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+        });
+
+        nav.addEventListener('click', function (e) {
+            if (e.target.closest('a')) setOpen(false);
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+                setOpen(false);
+                toggle.focus();
+            }
+        });
+    }
+
+    // Video dialog: any link with class "play-video" opens its href in a modal
+    var links = document.querySelectorAll('a.play-video');
+
+    if (links.length && typeof HTMLDialogElement === 'function') {
+        var dialog = document.createElement('dialog');
+        dialog.className = 'video-dialog';
+        dialog.setAttribute('aria-label', 'Video');
+        dialog.innerHTML =
+            '<button class="close" type="button" aria-label="Close video">&times;</button>' +
+            '<div class="frame"></div>';
+        document.body.appendChild(dialog);
+
+        var frame = dialog.querySelector('.frame');
+
+        var close = function () {
+            if (dialog.open) dialog.close();
+        };
+
+        dialog.querySelector('.close').addEventListener('click', close);
+
+        // Click on the backdrop closes the dialog
+        dialog.addEventListener('click', function (e) {
+            if (e.target === dialog) close();
+        });
+
+        // Remove the iframe on close so the video stops playing
+        dialog.addEventListener('close', function () {
+            frame.innerHTML = '';
+        });
+
+        links.forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                var url = new URL(link.href);
+                url.searchParams.set('autoplay', '1');
+                var iframe = document.createElement('iframe');
+                iframe.src = url.toString();
+                iframe.title = 'Video player';
+                iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                iframe.allowFullscreen = true;
+                frame.appendChild(iframe);
+                dialog.showModal();
+            });
+        });
+    }
+
+    // Header: clear with off-white text over the sunburst, solid paper from the hero's waves down.
+    // A marker sits where the waves begin. The header turns solid once the marker slides under it.
+    var header = document.querySelector('.site-header');
+    var hero = document.querySelector('main > .hero:first-child');
+
+    if (header && hero && 'IntersectionObserver' in window) {
+        var marker = document.createElement('span');
+        marker.setAttribute('aria-hidden', 'true');
+        marker.style.cssText = 'position:absolute;left:0;width:1px;height:1px;pointer-events:none;' +
+            'bottom:calc(var(--waves-h) - 2 * var(--s))';
+        hero.appendChild(marker);
+
+        new IntersectionObserver(function (entries) {
+            var entry = entries[0];
+            header.classList.toggle('is-solid', !entry.isIntersecting && entry.boundingClientRect.top <= header.offsetHeight);
+        }, { rootMargin: '-' + header.offsetHeight + 'px 0px 0px 0px' }).observe(marker);
+    }
+
+    // Waves: every [data-waves] element gets a canvas of slowly moving black lines.
+    // Sizes come from CSS (.waves): --lines, --amp, --fill, --wave-ink, --wave-paper.
+    var waveEls = document.querySelectorAll('[data-waves]');
+
+    if (waveEls.length) {
+        // Each line edge is a sum of three sine waves. Per term:
+        // a = swing, in line thicknesses. l = wavelength, in line thicknesses.
+        // p = how far the wave shifts from one edge to the next, which makes lines swell and pinch.
+        // w = speed, in radians per second. Negative runs right to left.
+        // Keep the sum of a * p under 1, or neighbouring lines can cross.
+        var TERMS = [
+            { a: 3.0, l: 104, p: 0.05, w: 0.2 },
+            { a: 1.3, l: 47, p: 0.16, w: -0.29 },
+            { a: 0.5, l: 23, p: 0.28, w: 0.37 }
+        ];
+        var SWING = 4.8; // total of a, the space kept clear above and below the lines
+        var TAU = Math.PI * 2;
+
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var waves = [];
+        var running = false;
+
+        var measure = function (wave) {
+            var el = wave.el;
+            var css = getComputedStyle(el);
+            var dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+            wave.w = el.clientWidth;
+            wave.h = el.clientHeight;
+            wave.lines = parseInt(css.getPropertyValue('--lines'), 10) || 4;
+            wave.amp = parseFloat(css.getPropertyValue('--amp')) || 1;
+            wave.fill = parseFloat(css.getPropertyValue('--fill')) === 0;
+            wave.ink = css.getPropertyValue('--wave-ink').trim() || '#000';
+            wave.paper = css.getPropertyValue('--wave-paper').trim() || '#fff';
+
+            // Edges: two per line, plus the top of the paper when the wave is filled
+            wave.edges = wave.lines * 2 + (wave.fill ? 1 : 0);
+            wave.s = wave.h / (wave.edges - 1 + 2 * SWING * wave.amp);
+
+            wave.canvas.width = Math.round(wave.w * dpr);
+            wave.canvas.height = Math.round(wave.h * dpr);
+            wave.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+
+        var draw = function (wave, t) {
+            var ctx = wave.ctx;
+            var s = wave.s;
+            if (!wave.w || !wave.h || !s) return;
+
+            var step = Math.max(4, s / 2);
+            var cols = Math.ceil(wave.w / step) + 2;
+            var top = SWING * wave.amp * s;
+            var e, c, i;
+
+            // Reuse the same arrays every frame. Rebuild them only when the size changes.
+            if (!wave.ys || wave.ys.length !== wave.edges || wave.ys[0].length !== cols) {
+                wave.ys = [];
+                for (e = 0; e < wave.edges; e++) wave.ys.push(new Float32Array(cols));
+            }
+            var ys = wave.ys;
+
+            for (e = 0; e < wave.edges; e++) {
+                var row = ys[e];
+                for (c = 0; c < cols; c++) {
+                    var x = (c - 1) * step;
+                    var y = 0;
+                    for (i = 0; i < TERMS.length; i++) {
+                        var term = TERMS[i];
+                        y += term.a * Math.sin(TAU * x / (term.l * s) + e * term.p + t * term.w + wave.seed * (i + 1));
+                    }
+                    row[c] = top + e * s + y * wave.amp * s;
+                }
+            }
+
+            var trace = function (row, forward) {
+                for (var n = 0; n < cols; n++) {
+                    var k = forward ? n : cols - 1 - n;
+                    ctx.lineTo((k - 1) * step, row[k]);
+                }
+            };
+
+            ctx.clearRect(0, 0, wave.w, wave.h);
+
+            var first = 0;
+            if (wave.fill) {
+                // Paper from the top edge down, covering the sunburst behind
+                ctx.beginPath();
+                ctx.moveTo(-step, wave.h + 1);
+                trace(ys[0], true);
+                ctx.lineTo(wave.w + step, wave.h + 1);
+                ctx.closePath();
+                ctx.fillStyle = wave.paper;
+                ctx.fill();
+                first = 1;
+            }
+
+            ctx.fillStyle = wave.ink;
+            for (e = first; e + 1 < wave.edges; e += 2) {
+                ctx.beginPath();
+                ctx.moveTo(-step, ys[e][0]);
+                trace(ys[e], true);
+                trace(ys[e + 1], false);
+                ctx.closePath();
+                ctx.fill();
+            }
+        };
+
+        var paint = function (now) {
+            var any = false;
+            for (var i = 0; i < waves.length; i++) {
+                if (waves[i].visible) {
+                    draw(waves[i], now / 1000);
+                    any = true;
+                }
+            }
+            running = any && !still.matches;
+            if (running) requestAnimationFrame(paint);
+        };
+
+        var kick = function () {
+            if (!running) {
+                running = true;
+                requestAnimationFrame(paint);
+            }
+        };
+
+        var seen = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                entry.target.wave.visible = entry.isIntersecting;
+            });
+            kick();
+        }, { rootMargin: '100px 0px' }) : null;
+
+        var sized = 'ResizeObserver' in window ? new ResizeObserver(function (entries) {
+            entries.forEach(function (entry) {
+                measure(entry.target.wave);
+                draw(entry.target.wave, performance.now() / 1000);
+            });
+        }) : null;
+
+        waveEls.forEach(function (el, index) {
+            var canvas = document.createElement('canvas');
+            el.appendChild(canvas);
+            var wave = {
+                el: el,
+                canvas: canvas,
+                ctx: canvas.getContext('2d'),
+                seed: index * 1.7,
+                visible: !seen
+            };
+            el.wave = wave;
+            waves.push(wave);
+            measure(wave);
+            draw(wave, performance.now() / 1000);
+            if (seen) seen.observe(el);
+            if (sized) sized.observe(el);
+        });
+
+        still.addEventListener('change', kick);
+        kick();
+    }
+
+    // Shapes: the black lines in each [data-shape] graphic go from straight to wavy and back.
+    // The markup has them straight, so that is what shows without this script or with reduced motion.
+    var shapeEls = document.querySelectorAll('[data-shape]');
+
+    if (shapeEls.length && 'IntersectionObserver' in window) {
+        var CYCLE = 12;      // seconds from straight, to wavy, to straight again
+        var SWELL = 7;       // how far a line bends at its waviest, in viewBox units
+        var LENGTH = 170;    // wavelength, in viewBox units
+        var DRIFT = 0.8;     // how fast the wave travels along the line, in radians per second
+        var SHIFT = 0.5;     // how far each line lags the one before it, in radians
+        var STEP = 6;
+
+        var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var shapes = [];
+        var moving = false;
+
+        shapeEls.forEach(function (svg, index) {
+            var lines = [];
+            svg.querySelectorAll('.lines path').forEach(function (path) {
+                var m = /M\s*([\d.]+)[\s,]+([\d.]+)\s*H\s*([\d.]+)/.exec(path.getAttribute('d'));
+                if (m) lines.push({ path: path, x1: +m[1], y: +m[2], x2: +m[3], straight: path.getAttribute('d') });
+            });
+            if (lines.length) shapes.push({ el: svg, lines: lines, offset: index * 4.3, visible: false });
+        });
+
+        var bend = function (shape, t) {
+            var swell = SWELL * Math.pow(Math.sin(Math.PI * (t + shape.offset) / CYCLE), 2);
+            shape.lines.forEach(function (line, n) {
+                if (swell < 0.05) {
+                    line.path.setAttribute('d', line.straight);
+                    return;
+                }
+                var d = '';
+                for (var x = line.x1; x < line.x2 + STEP; x += STEP) {
+                    var px = Math.min(x, line.x2);
+                    var py = line.y + swell * Math.sin(Math.PI * 2 * px / LENGTH + t * DRIFT + n * SHIFT);
+                    d += (d ? 'L' : 'M') + px.toFixed(1) + ' ' + py.toFixed(1);
+                }
+                line.path.setAttribute('d', d);
+            });
+        };
+
+        var settle = function () {
+            shapes.forEach(function (shape) {
+                shape.lines.forEach(function (line) {
+                    line.path.setAttribute('d', line.straight);
+                });
+            });
+        };
+
+        var tick = function (now) {
+            var any = false;
+            if (!calm.matches) {
+                shapes.forEach(function (shape) {
+                    if (shape.visible) {
+                        bend(shape, now / 1000);
+                        any = true;
+                    }
+                });
+            }
+            moving = any;
+            if (moving) requestAnimationFrame(tick);
+        };
+
+        var nudge = function () {
+            if (calm.matches) {
+                settle();
+            } else if (!moving) {
+                moving = true;
+                requestAnimationFrame(tick);
+            }
+        };
+
+        var watching = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                shapes.forEach(function (shape) {
+                    if (shape.el === entry.target) shape.visible = entry.isIntersecting;
+                });
+            });
+            nudge();
+        });
+
+        shapes.forEach(function (shape) {
+            watching.observe(shape.el);
+        });
+
+        calm.addEventListener('change', nudge);
+    }
+
+    // Rings: the circles around the showreel's play button ripple like the hero's waves.
+    // Each [data-ring] path starts as a circle of that radius. With reduced motion they are drawn once and held.
+    var ringSvgs = document.querySelectorAll('[data-rings]');
+
+    if (ringSvgs.length && 'IntersectionObserver' in window) {
+        // Per term: a = swing in viewBox units, n = bumps around the ring,
+        // p = lag from one ring to the next, w = speed in radians per second.
+        var RIPPLES = [
+            { a: 9, n: 3, p: 0.5, w: 0.3 },
+            { a: 5, n: 5, p: 0.9, w: -0.42 }
+        ];
+        var POINTS = 120;
+
+        var quiet = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var groups = [];
+        var rippling = false;
+
+        ringSvgs.forEach(function (svg) {
+            var box = svg.viewBox.baseVal;
+            var rings = [];
+            svg.querySelectorAll('[data-ring]').forEach(function (path) {
+                rings.push({ path: path, r: +path.getAttribute('data-ring') });
+            });
+            if (rings.length) groups.push({ el: svg, rings: rings, cx: box.x + box.width / 2, cy: box.y + box.height / 2, visible: false });
+        });
+
+        var ripple = function (group, t) {
+            group.rings.forEach(function (ring, k) {
+                var d = '';
+                for (var i = 0; i < POINTS; i++) {
+                    var angle = Math.PI * 2 * i / POINTS;
+                    var r = ring.r;
+                    for (var j = 0; j < RIPPLES.length; j++) {
+                        var term = RIPPLES[j];
+                        r += term.a * Math.sin(term.n * angle + k * term.p + t * term.w);
+                    }
+                    d += (i ? 'L' : 'M') + (group.cx + r * Math.cos(angle)).toFixed(1) + ' ' + (group.cy + r * Math.sin(angle)).toFixed(1);
+                }
+                ring.path.setAttribute('d', d + 'Z');
+            });
+        };
+
+        var turn = function (now) {
+            var any = false;
+            groups.forEach(function (group) {
+                if (group.visible) {
+                    ripple(group, now / 1000);
+                    any = true;
+                }
+            });
+            rippling = any && !quiet.matches;
+            if (rippling) requestAnimationFrame(turn);
+        };
+
+        var start = function () {
+            if (!rippling) {
+                rippling = true;
+                requestAnimationFrame(turn);
+            }
+        };
+
+        var inView = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                groups.forEach(function (group) {
+                    if (group.el === entry.target) group.visible = entry.isIntersecting;
+                });
+            });
+            start();
+        });
+
+        groups.forEach(function (group) {
+            inView.observe(group.el);
+        });
+
+        quiet.addEventListener('change', start);
+    }
+})();

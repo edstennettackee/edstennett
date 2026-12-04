@@ -1,0 +1,157 @@
+# CloudCannon global configuration.
+# Reference: https://cloudcannon.com/documentation/articles/configuration-file-reference/
+#
+# This file replaces the legacy CloudCannon keys that used to live in _config.yml
+# (cloudcannon, _options, _comments, _array_structures, _content_type) and the
+# per-collection _defaults.md files (now in .cloudcannon/schemas/).
+# Keep Jekyll settings in _config.yml and CloudCannon settings here.
+
+timezone: Europe/London
+
+paths:
+  uploads: /assets/images/
+
+markdown:
+  engine: kramdown
+
+# Collections --------------------------------------------------------------
+
+collections_config:
+  pages:
+    path: ""
+    glob:
+      - index.html
+      - 404.html
+      - pages/*.html
+    name: Pages
+    icon: wysiwyg
+    url: /[slug]/
+    _enabled_editors:
+      - visual
+      - source
+  posts:
+    path: _posts
+    glob:
+      - "!_defaults.md"
+    name: Blog posts
+    singular_name: Blog post
+    icon: post_add
+    url: /blog/[slug]/
+    sort:
+      key: date
+      order: descending
+    paths:
+      uploads: /assets/images/blog/
+    create:
+      path: "[relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}.[ext]"
+    schemas:
+      default:
+        path: .cloudcannon/schemas/post.md
+        name: Blog post
+        icon: post_add
+  portfolio:
+    path: _portfolio
+    name: Portfolio
+    singular_name: Portfolio item
+    icon: work
+    url: /portfolio/[slug]/
+    paths:
+      uploads: /assets/images/portfolio/
+    create:
+      path: "[relative_base_path]/{title|slugify}.[ext]"
+    schemas:
+      default:
+        path: .cloudcannon/schemas/portfolio.md
+        name: Portfolio item
+        icon: work
+  legal:
+    path: _legal
+    name: Legal
+    singular_name: Legal document
+    icon: gavel
+    url: /legal/[slug]/
+    schemas:
+      default:
+        path: .cloudcannon/schemas/legal.md
+        name: Legal document
+        icon: gavel
+  data:
+    path: _data
+    name: Data
+    icon: database
+    disable_url: true
+    disable_add: true
+    _enabled_editors:
+      - data
+
+# Rich text editor ---------------------------------------------------------
+# Applies to every Markdown "content" editor (posts, portfolio, legal).
+
+_editables:
+  content:
+    format: p h2 h3 h4 h5 h6 pre div
+    bold: true
+    italic: true
+    underline: true
+    strike: true
+    link: true
+    code: true
+    blockquote: true
+    numberedlist: true
+    bulletedlist: true
+    image: true
+    embed: true
+    left: txt-left
+    center: txt-center
+
+# Inputs -------------------------------------------------------------------
+
+_inputs:
+  image:
+    type: image
+    comment: Used for the social share image and as the header image.
+  date:
+    type: datetime
+  description:
+    type: textarea
+    comment: Shown in search results and social shares.
+  duration:
+    comment: For example, "3 min read".
+  permalink:
+    comment: DON'T CHANGE UNLESS YOU KNOW WHAT YOU'RE DOING!
+  panel_text_section:
+    comment: You must only have one of each type
+  panel_content_section:
+    comment: You must only have one item
+  shape:
+    type: select
+    comment: An abstract graphic to show instead of an image.
+    options:
+      values:
+        - circles
+        - triangle
+        - squares
+        - arch
+  tab_content_section:
+    comment: You must only have one item
+  feature_video_url:
+    comment: Display a video at the top of the post instead of the image
+  service_cards:
+    comment: Maximum 3. Any over 3 won't be used.
+
+# Structures ---------------------------------------------------------------
+# Used by the navigation data file (_data/navigation.yml).
+
+_structures:
+  sub_columns:
+    style: modal
+    values:
+      - label: Submenu
+        icon: list
+        value:
+          heading:
+          links:
+            - label:
+              url:
+              new_tab: false
+          social_icons: false

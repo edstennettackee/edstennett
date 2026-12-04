@@ -1,14 +1,12 @@
 ---
 title: Seenit Stellar go-to-market
-description: >-
-  I led on the GTM for our new product codenamed Seenit Stellar. The project
-  involved all things Product Marketing, from competitive analysis and research,
-  through to landing page design and messaging frameworks.
+description: 'I led on the GTM for our new product codenamed Seenit Stellar, from competitive analysis and research to landing page design and messaging frameworks.'
 image: /assets/images/portfolio/stellar-access-big.png
+date: 2020-05-15
 company: Seenit
 ---
 
-## TL:DR;
+## TL;DR
 
 I led on the GTM for our new product codenamed Seenit Stellar. The project involved all things Product Marketing, from competitive analysis and research, through to landing page design and messaging frameworks. You can still access the waitlist page I designed and built through a [staging site we keep operational.](https://haloed-table.cloudvent.net/stellar/)
 
@@ -22,7 +20,7 @@ We put together a GTM squad to help with some of the projects that would be requ
 
 ### Research
 
-Working closely with a the Product team, two research projects were kicked off. The first to uncover the biggest pain that stellar can solve for our customers, and the second to identify the best target market to launch Stellar marketing efforts towards.
+Working closely with the Product team, two research projects were kicked off. The first to uncover the biggest pain that stellar can solve for our customers, and the second to identify the best target market to launch Stellar marketing efforts towards.
 
 Some of the areas explored included:
 
@@ -41,9 +39,9 @@ Stellar would be available as an Alpha product around mid 2020 and available for
 
 Leads that signed up to the waitlist would join a nurture list. We'd send them a regular newsletter with [product updates,](https://www.seenit.io/releases) [case studies,](https://www.seenit.io/case-studies/how-beautystack-gave-their-community-a-voice/) [blogs,](https://www.seenit.io/blog/storytelling/humanise-the-consumer/) and relevant news to keep them excited about Stellar. Leads could 'jump the queue' by sharing Stellar to other users.
 
-<div class="cms-embed" data-cms-embed="PGlmcmFtZSBzcmM9Imh0dHBzOi8vcGxheWVyLnZpbWVvLmNvbS92aWRlby80ODU5NDI0NzM/Y29sb3I9MTIxMjEyJnRpdGxlPTAmYnlsaW5lPTAiIHdpZHRoPSI2NDAiIGhlaWdodD0iMzYwIiBmcmFtZWJvcmRlcj0iMCIgYWxsb3c9ImF1dG9wbGF5OyBmdWxsc2NyZWVuOyBwaWN0dXJlLWluLXBpY3R1cmUiIGFsbG93ZnVsbHNjcmVlbj48L2lmcmFtZT4="><iframe src="https://player.vimeo.com/video/485942473?color=121212&amp;title=0&amp;byline=0" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe></div>
+<div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iU2Vlbml0IC0gU3RlbGxhciBPY3RvYmVyIHJlbGVhc2Ugcm91bmQtdXAiIHNyYz0iaHR0cHM6Ly9wbGF5ZXIudmltZW8uY29tL3ZpZGVvLzQ4NTk0MjQ3Mz9jb2xvcj0xMjEyMTImdGl0bGU9MCZieWxpbmU9MCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSIzNjAiIGZyYW1lYm9yZGVyPSIwIiBhbGxvdz0iYXV0b3BsYXk7IGZ1bGxzY3JlZW47IHBpY3R1cmUtaW4tcGljdHVyZSIgYWxsb3dmdWxsc2NyZWVuPjwvaWZyYW1lPg=="><iframe title="Seenit - Stellar October release round-up" src="https://player.vimeo.com/video/485942473?color=121212&amp;title=0&amp;byline=0" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe></div>
 
-<div><div><img class="larger-image" width="3122" height="1866" src="/assets/images/portfolio/stellar-gtm-homepage.png" /></div></div>
+<div><div><img alt="Seenit Stellar landing page design" class="larger-image" width="3122" height="1866" src="/assets/images/portfolio/stellar-gtm-homepage.png" /></div></div>
 
 ### Multi-channel marketing
 
@@ -51,7 +49,7 @@ In the midst of a global pandemic, marketing Stellar was a little different than
 
 * PPC
 * Google Display
-* Youtube Ads
+* YouTube Ads
 * Facebook Ads
 * PR
 * LinkedIn Ads
@@ -67,23 +65,23 @@ We worked with CS to set up 'North Star' sessions with all of our subscription c
 
 The [waitlist](https://haloed-table.cloudvent.net/stellar/) went live in May 2020, alongside the Seenit rebrand. I created a couple of videos alongside the landing page to post across social.
 
-<div class="cms-embed" data-cms-embed="PGlmcmFtZSBjbGFzcz0ibGFyZ2VyLXZpZGVvIiB3aWR0aD0iNTYwIiBoZWlnaHQ9IjMxNSIgc3JjPSJodHRwczovL3d3dy55b3V0dWJlLmNvbS9lbWJlZC9JWG5IZi11R1NxYyIgZnJhbWVib3JkZXI9IjAiIGFsbG93PSJhY2NlbGVyb21ldGVyOyBhdXRvcGxheTsgY2xpcGJvYXJkLXdyaXRlOyBlbmNyeXB0ZWQtbWVkaWE7IGd5cm9zY29wZTsgcGljdHVyZS1pbi1waWN0dXJlIiBhbGxvd2Z1bGxzY3JlZW4+PC9pZnJhbWU+"><iframe class="larger-video" width="560" height="315" src="https://www.youtube.com/embed/IXnHf-uGSqc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iU3RlbGxhciBzb2NpYWwgdmlkZW8gMSIgY2xhc3M9Imxhcmdlci12aWRlbyIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIzMTUiIHNyYz0iaHR0cHM6Ly93d3cueW91dHViZS5jb20vZW1iZWQvSVhuSGYtdUdTcWMiIGZyYW1lYm9yZGVyPSIwIiBhbGxvdz0iYWNjZWxlcm9tZXRlcjsgYXV0b3BsYXk7IGNsaXBib2FyZC13cml0ZTsgZW5jcnlwdGVkLW1lZGlhOyBneXJvc2NvcGU7IHBpY3R1cmUtaW4tcGljdHVyZSIgYWxsb3dmdWxsc2NyZWVuPjwvaWZyYW1lPg=="><iframe title="Stellar social video 1" class="larger-video" width="560" height="315" src="https://www.youtube.com/embed/IXnHf-uGSqc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 
-<div class="cms-embed" data-cms-embed="PGlmcmFtZSBjbGFzcz0ibGFyZ2VyLXZpZGVvIiB3aWR0aD0iNTYwIiBoZWlnaHQ9IjMxNSIgc3JjPSJodHRwczovL3d3dy55b3V0dWJlLmNvbS9lbWJlZC82N0Zlc2o2Z3p6NCIgZnJhbWVib3JkZXI9IjAiIGFsbG93PSJhY2NlbGVyb21ldGVyOyBhdXRvcGxheTsgY2xpcGJvYXJkLXdyaXRlOyBlbmNyeXB0ZWQtbWVkaWE7IGd5cm9zY29wZTsgcGljdHVyZS1pbi1waWN0dXJlIiBhbGxvd2Z1bGxzY3JlZW4+PC9pZnJhbWU+"><iframe class="larger-video" width="560" height="315" src="https://www.youtube.com/embed/67Fesj6gzz4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iU3RlbGxhciBzb2NpYWwgdmlkZW8gMiIgY2xhc3M9Imxhcmdlci12aWRlbyIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIzMTUiIHNyYz0iaHR0cHM6Ly93d3cueW91dHViZS5jb20vZW1iZWQvNjdGZXNqNmd6ejQiIGZyYW1lYm9yZGVyPSIwIiBhbGxvdz0iYWNjZWxlcm9tZXRlcjsgYXV0b3BsYXk7IGNsaXBib2FyZC13cml0ZTsgZW5jcnlwdGVkLW1lZGlhOyBneXJvc2NvcGU7IHBpY3R1cmUtaW4tcGljdHVyZSIgYWxsb3dmdWxsc2NyZWVuPjwvaWZyYW1lPg=="><iframe title="Stellar social video 2" class="larger-video" width="560" height="315" src="https://www.youtube.com/embed/67Fesj6gzz4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 
 ## Results
 
 * 536% increase in MQLs after launch
 * 77\.4% increase in website sessions
 * 100,000 YouTube views for our What is Seenit video
-* The Stellar waitlist was our second most view page 30 days after launch, accounting for 18.39% of traffic
+* The Stellar waitlist was our second most viewed page 30 days after launch, accounting for 18.39% of traffic
 * 11% conversion rate from waitlist sign up to creating an account
 
 ## Learning
 
-* I wouldn't have a waiting list again. It doesn't lend itself too well in the B2B SAAS world. We had huge numbers of irrelevant leads come through.
+* I wouldn't have a waiting list again. It doesn't lend itself too well in the B2B SaaS world. We had huge numbers of irrelevant leads come through.
 * Gather more information. Leads could sign up to the waiting list with just an email address. As a result we had large numbers of leads we simply knew nothing about. This was pretty useless when analysing trends and looking to refine messaging.
-* Review ad performance earlier. As an example, PPC was an extremely successful channel for us on the face of it - the agency we worked with were delighted. Drilling into the data, the conversation rate from waitlist sign up to getting onto the product was extremely poor.
+* Review ad performance earlier. As an example, PPC was an extremely successful channel for us on the face of it - the agency we worked with were delighted. Drilling into the data, the conversion rate from waitlist sign up to getting onto the product was extremely poor.
 * Set up a dashboard with OKRs and email it to key stakeholders weekly from the start. I didn't do this until a few weeks after launch.
 * Segment your sign ups. Identify who could be a 'sneezer' for you early on.
 * Focus on delighting a small number of ideal customers early on that can work closely with the product team, rather than trying to get as many customers as possible. Bring in people that can help act as Customer Success Managers for these customers.

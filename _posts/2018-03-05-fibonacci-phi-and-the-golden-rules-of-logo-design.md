@@ -1,30 +1,27 @@
 ---
-title: 'Fibonacci, Phi, and the golden rules of logo design.'
-description: >-
-  Over the last week, I've been lucky enough to work on an enormously exciting
-  rebrand project that gave me an opportunity to get my hands into an area of
-  design I haven't touched for over a year: (re)branding.
+title: 'Fibonacci, Phi, and the golden rules of logo design'
+description: 'Over the last week, I’ve been lucky enough to work on an enormously exciting rebrand project that got me back into (re)branding.'
 tags:
   - Design
 date: 2018-03-05 12:30:00
 image: /assets/images/blog/05-03-18-sketch.png
 duration: 3 min read
 ---
-#### Over the last week, I've been lucky enough to work on an enormously exciting rebrand project that gave me an opportunity to get my hands into an area of design I haven't touched for over a year: (re)branding.
+## Over the last week, I've been lucky enough to work on an enormously exciting rebrand project that gave me an opportunity to get my hands into an area of design I haven't touched for over a year: (re)branding.
 
-Given the rebrand is still ongoing, I am unable to talk in too much detail about the project, but I can give an insight to the logo design process and how I used the designer's favourite irrational number; the Golden Ratio.
+Given the rebrand is still ongoing, I am unable to talk in too much detail about the project, but I can give an insight into the logo design process and how I used the designer's favourite irrational number; the Golden Ratio.
 
 The Golden Ratio has a value of ~1.61803… and it describes the perfectly symmetrical relationship between two proportions. The Golden Ratio, or Phi Φ (the 21st number of the Greek alphabet), and the Fibonacci sequence are intimately connected. Fibonacci numbers are characterised by the fact that every number after the first two is the sum of the two preceding ones:
 
-<div align="center"><h4>0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144...</h4></div>
+<div align="center"><p class="lead">0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144...</p></div>
 
 Dividing each number by the previous number gives:
 
-<div align="center"><h4>1 / 1 = 1, 2 / 1 = 2, 3 / 2 = 1.5, and so on up to 144 / 89 = 1.6179&hellip;.</h4></div>
+<div align="center"><p class="lead">1 / 1 = 1, 2 / 1 = 2, 3 / 2 = 1.5, and so on up to 144 / 89 = 1.6179&hellip;.</p></div>
 
 The resulting sequence is:
 
-<div align="center"><h4>1, 2, 1.5, 1.666..., 1.6, 1.625, 1.615&hellip;, 1.619&hellip;, 1.6176&hellip;, 1.6181&hellip;, 1.6179&hellip;</h4></div>
+<div align="center"><p class="lead">1, 2, 1.5, 1.666..., 1.6, 1.625, 1.615&hellip;, 1.619&hellip;, 1.6176&hellip;, 1.6181&hellip;, 1.6179&hellip;</p></div>
 
 As the Fibonacci sequence tends towards infinity, the sum of dividing each number by the previous number tends towards Φ.
 

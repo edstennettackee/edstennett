@@ -1,41 +1,28 @@
 ---
 title: Blog
 description: >-
-    Subscribe to my mailing list for a newsletter (every so often) delivered
-    straight to your inbox.
-image: /assets/images/open_graph/og_blog.png
+    Articles and notes from Ed Stennett on design, product, and marketing.
+image: /assets/images/og-blog.png
 permalink: /blog/
+accent_colour: '#7a5a9e'
 ---
-<section class="pad-120"> 
+<section class="hero">
+    {% include sunburst.html %}
     <div class="wrapper">
-        <div class="row middle-xs">
-            <div class="col-xs-12 col-md-6">
-                <h1 class="headline editable">
-                	Some of my thoughts
-                </h1>
-                <p class="body-2 editable"></p>
-                {% include hubspot-form.html
-                    formId = 'd7fdd97c-b01c-48de-80d1-25eeaeb30d32'
-                    submitButtonClass = 'button brand small'
-                    cssClass='cta-form hide-labels margin-top-32'
-                %}
-            </div>
-            <div class="col-xs-12 col-md-6">
-                <div class="header-img">
-                    <img src="/assets/images/graphics/work-graphic.svg" alt="Graphic of stationary" />
-                </div>
-            </div>
+        <div class="stack">
+            <h1 class="headline editable">Some of my thoughts</h1>
         </div>
     </div>
+    {% include waves.html %}
 </section>
-<section>
+
+<section class="section-sm">
     <div class="wrapper">
-        <div class="row">
-            {% assign posts = site.posts %}
-            {%- assign sorted-posts = posts | sort: 'date' | reverse -%}
-            {% for post in sorted-posts %}
-                <div class='col-xs-12 col-md-6'>{% include resource_card.html resource=post %}</div>
-            {% endfor %}
+        <h2 class="sr-only">All posts</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+            {%- for post in site.posts -%}
+                {% include resource_card.html resource=post %}
+            {%- endfor -%}
         </div>
     </div>
 </section>

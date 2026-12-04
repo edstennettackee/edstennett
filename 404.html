@@ -1,27 +1,17 @@
 ---
+title: Page not found
 permalink: /404/
+sitemap: false
+description: 'The page you were looking for doesn''t exist. Head back to the homepage.'
 ---
-
-<section class="circle-group circle-clipped min-560">
-  <div class="circle circle-size-960 circle-colour-light-blue" style="right: -480px; top: -560px;"></div>
-  <div class="circle circle-size-560 circle-colour-light-purple" style="bottom: -280px; left: -280px;"></div>
-  <div class="wrapper">
-      <div class="row middle-md between-md">
-          <div class="col-xs-12 col-md-6">
-              <div id="title-height-container">
-                  <h1 class="headline">It's not you, it's me
-                  </h1>
-              </div>
-              <p class="body-2 editable">
-                I couldn't find that page. Head back to the homepage and please try again.
-              </p>
-              <a class="button brand editable" href="/resources/">Homepage</a>
-          </div>
-          <div class="col-md-5 col-xs-12">
-              <div class="header-img">
-                  <img src="/assets/images/graphics/404.svg" alt="404" style="width:100%;"/>
-              </div>
-          </div>
-      </div>
-  </div>
+<section class="hero">
+    {% include sunburst.html %}
+    <div class="wrapper">
+        <div class="stack">
+            <h1 class="headline">It's not you, it's me</h1>
+            <p class="lead">I couldn't find that page. Head back to the homepage and try again.</p>
+            <p class="mt-6"><a class="btn btn-primary" href="/">Go to the homepage</a></p>
+        </div>
+    </div>
+    {% include waves.html %}
 </section>

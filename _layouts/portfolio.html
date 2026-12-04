@@ -1,25 +1,43 @@
 ---
 layout: default
 ---
-<section class="pad-80">
+<section class="hero">
+    {% include sunburst.html %}
     <div class="wrapper">
-        <div class="row">
-            <div class="col-xs-12 col-sm-10 col-sm-offset-1 col-md-8 col-md-offset-2">
-                <div class="margin-bottom-24"><a href="/portfolio/">Portfolio</a> /</div>
-                <h1 class="headline">{{page.title}}</h1>
-                <p class="body-2">{{page.description}}</p>
-                <a class="button brand editable" href="#read-more">Read more</a>
-            </div>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/portfolio/">Portfolio</a> /</nav>
+        {%- if page.company -%}
+            <p class="overline">{{ page.company }}</p>
+        {%- endif -%}
+        <h1 class="headline">{{ page.title }}</h1>
+        <p class="lead">{{ page.description }}</p>
+        <p class="mt-6"><a class="btn btn-primary" href="#read-more">Read more</a></p>
+    </div>
+    {% include waves.html %}
+</section>
+
+<article class="section-sm" id="read-more">
+    <div class="wrapper wrapper-narrow">
+        {%- if page.image -%}
+            <img class="article-hero" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}">
+        {%- endif -%}
+        <div class="prose">
+            {{ content }}
+        </div>
+    </div>
+</article>
+
+{%- assign more_work = site.portfolio | sort: 'date' | reverse | where_exp: "item", "item.path != page.path" | slice: 0, 3 -%}
+{%- if more_work.size > 0 -%}
+{% include waves.html %}
+<section class="section section-wash">
+    <div class="wrapper">
+        <h2 class="mb-8">More case studies</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {%- for item in more_work -%}
+                {% include resource_card.html resource=item %}
+            {%- endfor -%}
         </div>
     </div>
 </section>
-<section class="pad-40 margin-bottom-80" id="read-more">
-    <div class="wrapper blog">
-        <div class="row">
-            <div class="col-xs-12 col-sm-10 col-sm-offset-1 col-md-8 col-md-offset-2 larger-images larger-videos rounded-images">
-                <img class="larger-image margin-top-0 lazyload" data-src="{{page.image}}" alt="{{page.title}}"/>
-                {{content}}
-            </div>
-        </div>
-    </div>
-</section>
+{%- endif -%}
+{% include breadcrumb-jsonld.html section="Portfolio" section_url="/portfolio/" %}

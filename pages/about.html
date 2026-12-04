@@ -1,0 +1,141 @@
+---
+title: About
+description: >-
+    Ed Stennett's CV. Head of Growth at Nomio, previously Head of Marketing at
+    Seenit. Career history, key projects, writing, and talks.
+image: /assets/images/og-main.png
+permalink: /about/
+---
+{%- comment -%}
+    A living CV. The content comes from _data/cv.yml, so update that file
+    (or Data in CloudCannon) and this page follows.
+{%- endcomment -%}
+{%- assign cv = site.data.cv -%}
+<section class="hero">
+    {% include sunburst.html %}
+    <div class="wrapper">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+            <div class="stack">
+                <p class="overline">About</p>
+                <h1 class="headline">Ed Stennett</h1>
+                <p class="lead">Head of Growth at Nomio. I lead go-to-market, and I still design and build most of it myself.</p>
+                <div class="flex flex-wrap gap-3 mt-6">
+                    <a class="btn btn-primary" href="#experience">Read my CV</a>
+                    <a class="btn" href="https://www.linkedin.com/in/ed-stennett/" target="_blank" rel="noopener me">LinkedIn</a>
+                </div>
+            </div>
+            <div class="hero-art hidden md:block">
+                <img class="rounded-lg" src="/assets/images/ed.jpg" alt="Ed Stennett" width="1200" height="1200">
+            </div>
+        </div>
+    </div>
+    {% include waves.html %}
+</section>
+
+<section class="section cv">
+    <div class="wrapper">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12">
+
+            <aside class="md:col-span-4 order-last md:order-first cv-aside" aria-label="Details">
+                <div class="cv-block">
+                    <h2 class="cv-label">Details</h2>
+                    <dl class="cv-details">
+                        {%- for item in cv.details -%}
+                            <div>
+                                <dt>{{ item.label }}</dt>
+                                <dd>{% if item.url %}<a href="{{ item.url }}"{% if item.url contains 'http' %} target="_blank" rel="noopener me"{% endif %}>{{ item.value }}</a>{% else %}{{ item.value }}{% endif %}</dd>
+                            </div>
+                        {%- endfor -%}
+                    </dl>
+                </div>
+            </aside>
+
+            <div class="md:col-span-8 cv-main">
+                <section class="cv-section" aria-labelledby="cv-profile">
+                    <h2 class="cv-label" id="cv-profile">Profile</h2>
+                    <div class="stack lead">
+                        {%- for paragraph in cv.profile -%}
+                            <p>{{ paragraph }}</p>
+                        {%- endfor -%}
+                    </div>
+                </section>
+
+                <section class="cv-section" id="experience" aria-labelledby="cv-experience">
+                    <h2 class="cv-label" id="cv-experience">Experience</h2>
+                    {%- for job in cv.experience -%}
+                        <article class="cv-job">
+                            <header class="cv-job-head">
+                                <h3>{% if job.url %}<a href="{{ job.url }}" target="_blank" rel="noopener">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}</h3>
+                                <p class="meta">{{ job.dates }} &middot; {{ job.location }}</p>
+                            </header>
+                            {%- if job.about -%}
+                                <p class="cv-job-about">{{ job.about }}</p>
+                            {%- endif -%}
+                            <ol class="cv-roles">
+                                {%- for role in job.roles -%}
+                                    <li>
+                                        <h4>{{ role.title }}</h4>
+                                        <p class="meta">{{ role.dates }}</p>
+                                        {%- if role.description -%}
+                                            <p>{{ role.description }}</p>
+                                        {%- endif -%}
+                                    </li>
+                                {%- endfor -%}
+                            </ol>
+                            {%- if job.projects.size > 0 -%}
+                                <div class="cv-projects">
+                                    <h4 class="cv-label">Key projects</h4>
+                                    <ul>
+                                        {%- for project in job.projects -%}
+                                            <li>{% if project.url %}<a href="{{ project.url }}">{{ project.label }}</a>{% else %}{{ project.label }}{% endif %}</li>
+                                        {%- endfor -%}
+                                    </ul>
+                                </div>
+                            {%- endif -%}
+                        </article>
+                    {%- endfor -%}
+                </section>
+
+                <section class="cv-section" aria-labelledby="cv-writing">
+                    <h2 class="cv-label" id="cv-writing">Writing and press</h2>
+                    <ul class="cv-list">
+                        {%- for item in cv.writing -%}
+                            <li>
+                                <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }}</a>
+                                <span class="meta">{{ item.meta }}</span>
+                            </li>
+                        {%- endfor -%}
+                    </ul>
+                </section>
+
+                <section class="cv-section" aria-labelledby="cv-speaking">
+                    <h2 class="cv-label" id="cv-speaking">Speaking and hosting</h2>
+                    <ul class="cv-list">
+                        {%- for item in cv.speaking -%}
+                            <li>
+                                <span>{{ item.label }}</span>
+                                <span class="meta">{{ item.meta }}</span>
+                            </li>
+                        {%- endfor -%}
+                    </ul>
+                    <p class="mt-6"><a class="btn" href="/portfolio/nomio-events/">See the event series</a></p>
+                </section>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% include waves.html %}
+<section class="section">
+    <div class="wrapper">
+        <div class="max-w-2xl stack">
+            <h2>Want to talk?</h2>
+            <p class="lead">Get in touch if you'd like to talk about go-to-market or building websites with AI agents.</p>
+            <div class="flex flex-wrap gap-3 mt-6">
+                <a class="btn btn-primary" href="/contact/">Get in touch</a>
+                <a class="btn" href="/portfolio/">Explore portfolio</a>
+            </div>
+        </div>
+    </div>
+</section>

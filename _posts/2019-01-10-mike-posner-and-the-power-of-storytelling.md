@@ -1,10 +1,6 @@
 ---
 title: Mike Posner and the power of storytelling
-description: >-
-  As a Product Designer I’m used to shifting pixels, kerning letter forms, and
-  asking users ‘what they expected when they pressed that button’. As a result,
-  words don’t come as naturally to me as others, but I saw a video this week
-  that I felt really captured what we are trying to say at Seenit.
+description: 'I saw a video this week that I felt really captured what we are trying to say at Seenit: Mike Posner on the power of storytelling.'
 tags:
   - Design
 date: 2019-01-10 08:20:00

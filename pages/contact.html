@@ -5,36 +5,190 @@ description: >-
   brief sent my way.
 image: /assets/images/og-contact.png
 permalink: /contact/
+accent_colour: '#4f6fa8'
 ---
-<section class="pad-120"> 
+<section class="hero">
+    {% include sunburst.html %}
     <div class="wrapper">
-        <div class="row middle-xs">
-            <div class="col-xs-12 col-md-6">
-                <h1 class="headline editable">
-                	Drop me a line
-                </h1>
-                <p class="body-2 editable">
-                	<p>I’m not actively looking to take on new clients, but I will consider every brief sent my way.</p><br /><a href="mailto:hello@edstennett.com">hello@edstennett.com</a>
-                </p>
-            </div>
-            <div class="col-xs-12 col-md-6">
-                <div class="header-img">
-                    <img src="/assets/images/graphics/inbox-graphic.svg" alt="Graphic of inbox" />
-                </div>
-            </div>
+        <div class="stack">
+            <h1 class="headline editable">Drop me a line</h1>
+            <p class="lead editable">I’m not actively looking to take on new clients, but I will consider every brief sent my way.</p>
+            <p class="lead"><a href="mailto:hello@edstennett.com">hello@edstennett.com</a></p>
         </div>
     </div>
+    {% include waves.html %}
 </section>
-<section>
-    <div class="wrapper">
-        <div class="row">
-            <div class="col-xs-12 col-md-8 col-md-offset-2">
-                {% include hubspot-form.html
-                    formId = '4419696e-7ea2-4f94-92c6-823fb89cf172'
-                    submitButtonClass = 'button brand small'
-                    cssClass='cta-form hide-labels margin-top-32'
-                %}
+
+<section class="section-sm">
+    <div class="wrapper wrapper-narrow">
+        <form id="contact-form" class="contact-form" action="https://formsubmit.co/hello@edstennett.com" method="POST" novalidate>
+            <div class="cf-field" data-field="name">
+                <div class="cf-shell">
+                    <input class="cf-input" type="text" id="contact-name" name="name" placeholder=" " autocomplete="name" required aria-describedby="contact-name-error" />
+                    <label class="cf-label" for="contact-name">Name<span aria-hidden="true">*</span></label>
+                </div>
+                <div class="cf-collapse" id="contact-name-error"><div class="cf-collapse__inner"><p class="cf-error"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M8 4.2v4.4M8 11.2v.1" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg><span></span></p></div></div>
             </div>
-        </div>
+            <div class="cf-field" data-field="email">
+                <div class="cf-shell">
+                    <input class="cf-input" type="email" id="contact-email" name="email" placeholder=" " autocomplete="email" required aria-describedby="contact-email-error" />
+                    <label class="cf-label" for="contact-email">Email<span aria-hidden="true">*</span></label>
+                </div>
+                <div class="cf-collapse" id="contact-email-error"><div class="cf-collapse__inner"><p class="cf-error"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M8 4.2v4.4M8 11.2v.1" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg><span></span></p></div></div>
+            </div>
+            <div class="cf-field" data-field="message">
+                <div class="cf-shell">
+                    <textarea class="cf-input" id="contact-message" name="message" rows="6" placeholder=" " required aria-describedby="contact-message-error"></textarea>
+                    <label class="cf-label" for="contact-message">Message<span aria-hidden="true">*</span></label>
+                </div>
+                <div class="cf-collapse" id="contact-message-error"><div class="cf-collapse__inner"><p class="cf-error"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M8 4.2v4.4M8 11.2v.1" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg><span></span></p></div></div>
+            </div>
+
+            <!-- FormSubmit settings -->
+            <input type="hidden" name="_subject" value="New message from edstennett.com" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="https://edstennett.com/contact/?sent=1" />
+            <!-- Honeypot: bots fill this in, people never see it -->
+            <input type="text" name="_honey" class="contact-form-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="cf-collapse cf-status" id="contact-form-status" role="status" aria-live="polite"><div class="cf-collapse__inner"><p class="cf-status__text"></p></div></div>
+
+            <button type="submit" class="cf-submit">
+                <span class="cf-submit__label">Send message</span>
+                <span class="cf-submit__icon" aria-hidden="true">
+                    <svg class="cf-submit__arrow" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span class="cf-submit__spinner"></span>
+                </span>
+            </button>
+        </form>
+        <script>
+            (function () {
+                var form = document.getElementById('contact-form');
+                var status = document.getElementById('contact-form-status');
+                var statusText = status.querySelector('.cf-status__text');
+                var button = form.querySelector('.cf-submit');
+                var fields = Array.prototype.slice.call(form.querySelectorAll('.cf-field'));
+
+                var messages = {
+                    name: { missing: 'Please tell me your name.' },
+                    email: { missing: 'Please enter your email address.', invalid: 'That email doesn’t look quite right.' },
+                    message: { missing: 'Please write a short message.' }
+                };
+
+                function problem(field) {
+                    var input = field.querySelector('.cf-input');
+                    var key = field.getAttribute('data-field');
+                    var value = input.value.trim();
+                    if (!value) return messages[key].missing;
+                    if (input.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) return messages[key].invalid;
+                    return '';
+                }
+
+                function showError(field, text, delay) {
+                    var input = field.querySelector('.cf-input');
+                    var shell = field.querySelector('.cf-shell');
+                    var collapse = field.querySelector('.cf-collapse');
+                    field.querySelector('.cf-error span').textContent = text;
+                    collapse.style.transitionDelay = delay + 'ms';
+                    input.setAttribute('aria-invalid', 'true');
+                    if (!field.classList.contains('has-error')) {
+                        field.classList.add('has-error');
+                    }
+                    // Restart the shake animation, even if it's already been played
+                    shell.classList.remove('is-shaking');
+                    void shell.offsetWidth;
+                    shell.style.animationDelay = delay + 'ms';
+                    shell.classList.add('is-shaking');
+                }
+
+                function clearError(field) {
+                    var collapse = field.querySelector('.cf-collapse');
+                    collapse.style.transitionDelay = '0ms';
+                    field.querySelector('.cf-input').removeAttribute('aria-invalid');
+                    field.classList.remove('has-error');
+                }
+
+                function setStatus(type, html) {
+                    status.classList.remove('is-open', 'is-success', 'is-error');
+                    void status.offsetWidth;
+                    statusText.innerHTML = html;
+                    status.classList.add(type === 'success' ? 'is-success' : 'is-error', 'is-open');
+                }
+
+                function hideStatus() {
+                    status.classList.remove('is-open');
+                }
+
+                fields.forEach(function (field) {
+                    var input = field.querySelector('.cf-input');
+                    input.addEventListener('input', function () {
+                        if (!field.classList.contains('has-error')) return;
+                        var text = problem(field);
+                        if (!text) {
+                            clearError(field);
+                        } else {
+                            // Keep the message accurate while they type, without re-triggering the shake
+                            field.querySelector('.cf-error span').textContent = text;
+                        }
+                    });
+                    input.addEventListener('blur', function () {
+                        if (input.value.trim() && problem(field)) showError(field, problem(field), 0);
+                    });
+                });
+
+                if (window.location.search.indexOf('sent=1') !== -1) {
+                    setStatus('success', 'Thanks! Your message has been sent. 🎉');
+                }
+
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    hideStatus();
+
+                    var firstInvalid = null;
+                    var count = 0;
+                    fields.forEach(function (field) {
+                        var text = problem(field);
+                        if (text) {
+                            showError(field, text, count * 90);
+                            count++;
+                            if (!firstInvalid) firstInvalid = field.querySelector('.cf-input');
+                        } else {
+                            clearError(field);
+                        }
+                    });
+
+                    if (firstInvalid) {
+                        firstInvalid.focus();
+                        return;
+                    }
+
+                    button.disabled = true;
+                    button.classList.add('is-loading');
+
+                    fetch('https://formsubmit.co/ajax/hello@edstennett.com', {
+                        method: 'POST',
+                        headers: { 'Accept': 'application/json' },
+                        body: new FormData(form)
+                    })
+                        .then(function (res) { return res.json(); })
+                        .then(function (data) {
+                            if (data.success === true || data.success === 'true') {
+                                form.reset();
+                                setStatus('success', 'Thanks! Your message has been sent. 🎉');
+                            } else {
+                                throw new Error(data.message || 'Failed');
+                            }
+                        })
+                        .catch(function () {
+                            setStatus('error', 'Sorry, something went wrong. Please email me directly at <a href="mailto:hello@edstennett.com">hello@edstennett.com</a>.');
+                        })
+                        .finally(function () {
+                            button.disabled = false;
+                            button.classList.remove('is-loading');
+                        });
+                });
+            })();
+        </script>
     </div>
 </section>

@@ -1,60 +1,19 @@
 ---
 header_nav:
   - label: About
-    url: /#about
+    url: /about/
     new_tab: false
-    sub_menu:
-      show_sub_menu: false
-      primary_column:
-        heading:
-        text:
-        button_label:
-        button_url:
-      sub_columns:
-        - heading:
-          links:
-            - label:
-              url:
-              new_tab: false
-          social_icons: false
   - label: Portfolio
     url: /portfolio/
     new_tab: false
-    sub_menu:
-      show_sub_menu: false
-      primary_column:
-        heading:
-        text:
-        button_label:
-        button_url:
-      sub_columns:
-        - heading:
-          links:
-            - label:
-              url:
-              new_tab: false
-          social_icons: false
   - label: Blog
     url: /blog/
     new_tab: false
-    sub_menu:
-      show_sub_menu: false
-      primary_column:
-        heading:
-        text:
-        button_label:
-        button_url:
-      sub_columns:
-        - heading:
-          links:
-            - label:
-              url:
-              new_tab: false
-          social_icons: false
 header_cta:
   label: Contact
   url: /contact/
   new_tab: false
+# The latest blog posts are added to the footer automatically.
 footer_nav:
   - heading: Home
     links:
@@ -62,34 +21,44 @@ footer_nav:
         url: /
         new_tab: false
       - label: About
-        url: /#about
+        url: /about/
         new_tab: false
+      - label: Contact
+        url: /contact/
+        new_tab: false
+      - label: LinkedIn
+        url: https://www.linkedin.com/in/ed-stennett/
+        new_tab: true
   - heading: Portfolio
     links:
+      - label: Nomio website rebuild
+        url: /portfolio/nomio-website/
+        new_tab: false
+      - label: Research reports
+        url: /portfolio/nomio-research-reports/
+        new_tab: false
+      - label: Event series
+        url: /portfolio/nomio-events/
+        new_tab: false
       - label: Seenit rebrand
         url: /portfolio/seenit-rebrand/
         new_tab: false
       - label: Tusk Tasks GTM
         url: /portfolio/tusk-go-to-market/
         new_tab: false
-      - label: Website launch
+      - label: Seenit website
         url: /portfolio/seenit-website/
         new_tab: false
       - label: CRM migration
         url: /portfolio/crm-migration/
         new_tab: false
-  - heading: Blog
-    links:
-      - label: Mike Posner and the power of storytelling
-        url: /blog/mike-posner-storytelling/
+      - label: Seenit Stellar GTM
+        url: /portfolio/seenit-stellar-gtm/
         new_tab: false
-      - label: To define is to limit
-        url: /blog/to-define-is-to-limit/
+      - label: Seenit app launch
+        url: /portfolio/seenit-app-go-to-market/
         new_tab: false
-      - label: A study in colour
-        url: /blog/a-study-in-colour/
-        new_tab: false
-      - label: Golden rules of logo design
-        url: /blog/tusk-logo-design/
+      - label: Launching uWork
+        url: /portfolio/building-a-brand-from-scratch/
         new_tab: false
 ---

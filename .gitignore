@@ -1,6 +1,9 @@
 .bundle
 .sass-cache
+.jekyll-cache
+.jekyll-metadata
 _site
+vendor/bundle
 Gemfile.lock
 .DS_Store
 
