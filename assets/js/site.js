@@ -130,6 +130,7 @@
             wave.fill = parseFloat(css.getPropertyValue('--fill')) === 0;
             wave.ink = css.getPropertyValue('--wave-ink').trim() || '#000';
             wave.paper = css.getPropertyValue('--wave-paper').trim() || '#fff';
+            wave.base = css.getPropertyValue('--wave-base').trim() || wave.paper;
 
             // Edges: two per line, plus the top of the paper when the wave is filled
             wave.edges = wave.lines * 2 + (wave.fill ? 1 : 0);
@@ -188,6 +189,15 @@
                 ctx.lineTo(wave.w + step, wave.h + 1);
                 ctx.closePath();
                 ctx.fillStyle = wave.paper;
+                ctx.fill();
+
+                // Solid base under the lowest line, which can differ from the paper (black above the footer)
+                ctx.beginPath();
+                ctx.moveTo(-step, wave.h + 1);
+                trace(ys[wave.edges - 1], true);
+                ctx.lineTo(wave.w + step, wave.h + 1);
+                ctx.closePath();
+                ctx.fillStyle = wave.base;
                 ctx.fill();
                 first = 1;
             }
@@ -347,21 +357,21 @@
         calm.addEventListener('change', nudge);
     }
 
-    // Portrait frame: the lines around the [data-frame] photo go from a square to a loose shape and back.
-    // The markup has them square, so that is what shows without this script or with reduced motion.
-    // The cream fill follows the outer line. The photo's clip follows the inner one.
+    // Portrait frame: the line around the [data-frame] photo goes from a square to a loose shape and back.
+    // The markup has it square, so that is what shows without this script or with reduced motion.
+    // The cream fill and the photo's clip follow the line.
     var frameEls = document.querySelectorAll('[data-frame]');
 
     if (frameEls.length && 'IntersectionObserver' in window) {
-        var FRAME_CYCLE = 14;   // seconds from square, to loose, to square again
+        var FRAME_CYCLE = 28;   // seconds from square, to loose, to square again
         var FRAME_POINTS = 240; // points around each line. A multiple of 8 keeps the corners.
-        var ROUND = 0.55;       // how far the corners round off at the loosest, 0 to 1
+        var ROUND = 0.2;        // how far the corners round off at the loosest, 0 to 1
         var LAG = 0.2;          // how far each line trails the one outside it, in radians
         // Per term: a = bulge in viewBox units, n = bumps around the line, w = speed in radians per second.
         var BULGES = [
-            { a: 16, n: 2, w: 0.35 },
-            { a: 11, n: 3, w: -0.5 },
-            { a: 6, n: 5, w: 0.7 }
+            { a: 6, n: 2, w: 0.15 },
+            { a: 4, n: 3, w: -0.2 },
+            { a: 2, n: 5, w: 0.3 }
         ];
 
         var still2 = window.matchMedia('(prefers-reduced-motion: reduce)');

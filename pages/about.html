@@ -26,21 +26,19 @@ permalink: /about/
             </div>
             <div class="hero-art hidden md:block">
                 {%- comment -%}
-                    The portrait sits on a cream square. Three black lines trace its edge.
-                    assets/js/site.js bends them from a square into a loose shape and back,
-                    and the photo is clipped to the innermost line. Each line starts as a
-                    square path, which is what shows without the script.
+                    The portrait sits on a cream square. A black line traces its edge.
+                    assets/js/site.js bends it from a square into a loose shape and back,
+                    and the photo is clipped to the line. It starts as a square path,
+                    which is what shows without the script.
                 {%- endcomment -%}
                 <svg class="portrait" viewBox="0 0 400 400" data-frame role="img" aria-label="Ed Stennett">
                     <defs>
-                        <clipPath id="portrait-clip"><path data-frame-clip d="M48 48H352V352H48Z"/></clipPath>
+                        <clipPath id="portrait-clip"><path data-frame-clip d="M20 20H380V380H20Z"/></clipPath>
                     </defs>
                     <path class="portrait-bg" data-frame-fill d="M20 20H380V380H20Z"/>
                     <image href="/assets/images/ed-cutout.webp" x="-20" y="14" width="440" height="440" clip-path="url(#portrait-clip)" preserveAspectRatio="xMidYMid slice"/>
                     <g class="portrait-lines">
                         <path data-frame-line="180" d="M20 20H380V380H20Z"/>
-                        <path data-frame-line="166" d="M34 34H366V366H34Z"/>
-                        <path data-frame-line="152" d="M48 48H352V352H48Z"/>
                     </g>
                 </svg>
             </div>
