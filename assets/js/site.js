@@ -468,6 +468,137 @@
         still2.addEventListener('change', startFrames);
     }
 
+    // Post images: each image in a post gets a black line and a square that drifts a few pixels.
+    // Without this script, or without ResizeObserver, the CSS border stays. With reduced motion the square holds still.
+    var picEls = document.querySelectorAll('.post .prose img, .post .article-hero');
+
+    if (picEls.length && 'IntersectionObserver' in window && 'ResizeObserver' in window) {
+        var PIC_LINE = 4;     // line width in px
+        var PIC_DRIFT = 0.004; // how far the edges move, as a share of the shorter side
+        var PIC_MIN = 1;      // smallest and largest drift in px
+        var PIC_MAX = 2;
+        var PIC_STEPS = 20;   // points along each edge
+        var SVG_NS = 'http://www.w3.org/2000/svg';
+
+        var stillPics = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var pics = [];
+        var drifting = false;
+
+        picEls.forEach(function (img, index) {
+            if (img.closest('.frame')) return;
+            var wrap = document.createElement('span');
+            wrap.className = 'frame' +
+                (img.classList.contains('article-hero') ? ' frame--hero' : '') +
+                (img.classList.contains('larger-image') ? ' frame--wide' : '');
+            var svg = document.createElementNS(SVG_NS, 'svg');
+            var path = document.createElementNS(SVG_NS, 'path');
+            svg.setAttribute('class', 'frame-line');
+            svg.setAttribute('aria-hidden', 'true');
+            path.setAttribute('stroke-width', PIC_LINE);
+            svg.appendChild(path);
+            img.parentNode.insertBefore(wrap, img);
+            wrap.appendChild(img);
+            wrap.appendChild(svg);
+            pics.push({ wrap: wrap, img: img, svg: svg, path: path, w: 0, h: 0, phase: index * 2.3 + 1, visible: false });
+        });
+
+        var driftOf = function (pic) {
+            return Math.min(PIC_MAX, Math.max(PIC_MIN, Math.min(pic.w, pic.h) * PIC_DRIFT));
+        };
+
+        var drawPic = function (pic, t) {
+            if (!pic.w || !pic.h) return;
+            var max = driftOf(pic);
+            var a = stillPics.matches ? 0 : max;
+            var inset = max + PIC_LINE / 2;
+            var left = inset;
+            var top = inset;
+            var width = pic.w - 2 * inset;
+            var height = pic.h - 2 * inset;
+            var p = pic.phase;
+            var PI2 = Math.PI * 2;
+            var pts = [];
+            var add = function (x, y) {
+                var dx = a * (0.6 * Math.sin(1.3 * PI2 * y / pic.h + t * 0.25 + p) + 0.4 * Math.sin(2.1 * PI2 * x / pic.w - t * 0.17 + p * 2));
+                var dy = a * (0.6 * Math.sin(1.1 * PI2 * x / pic.w + t * 0.2 + p * 3) + 0.4 * Math.sin(1.9 * PI2 * y / pic.h - t * 0.23 + p));
+                pts.push([x + dx, y + dy]);
+            };
+            for (var i = 0; i < PIC_STEPS; i++) add(left + width * i / PIC_STEPS, top);
+            for (i = 0; i < PIC_STEPS; i++) add(left + width, top + height * i / PIC_STEPS);
+            for (i = 0; i < PIC_STEPS; i++) add(left + width * (1 - i / PIC_STEPS), top + height);
+            for (i = 0; i < PIC_STEPS; i++) add(left, top + height * (1 - i / PIC_STEPS));
+
+            var d = '';
+            var clip = '';
+            pts.forEach(function (pt, n) {
+                var x = pt[0].toFixed(1);
+                var y = pt[1].toFixed(1);
+                d += (n ? 'L' : 'M') + x + ' ' + y;
+                clip += (n ? ',' : '') + x + 'px ' + y + 'px';
+            });
+            pic.path.setAttribute('d', d + 'Z');
+            pic.img.style.clipPath = 'polygon(' + clip + ')';
+        };
+
+        var sizePic = function (pic) {
+            pic.w = pic.wrap.clientWidth;
+            pic.h = pic.wrap.clientHeight;
+            pic.svg.setAttribute('width', pic.w);
+            pic.svg.setAttribute('height', pic.h);
+            pic.svg.setAttribute('viewBox', '0 0 ' + pic.w + ' ' + pic.h);
+        };
+
+        var turnPics = function (now) {
+            var any = false;
+            if (!stillPics.matches) {
+                pics.forEach(function (pic) {
+                    if (pic.visible) {
+                        drawPic(pic, now / 1000);
+                        any = true;
+                    }
+                });
+            }
+            drifting = any;
+            if (drifting) requestAnimationFrame(turnPics);
+        };
+
+        var startPics = function () {
+            var now = performance.now() / 1000;
+            pics.forEach(function (pic) { drawPic(pic, now); });
+            if (!stillPics.matches && !drifting) {
+                drifting = true;
+                requestAnimationFrame(turnPics);
+            }
+        };
+
+        var picSeen = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                pics.forEach(function (pic) {
+                    if (pic.wrap === entry.target) pic.visible = entry.isIntersecting;
+                });
+            });
+            startPics();
+        });
+
+        var picSized = new ResizeObserver(function (entries) {
+            entries.forEach(function (entry) {
+                pics.forEach(function (pic) {
+                    if (pic.wrap === entry.target) {
+                        sizePic(pic);
+                        drawPic(pic, performance.now() / 1000);
+                    }
+                });
+            });
+        });
+
+        pics.forEach(function (pic) {
+            sizePic(pic);
+            picSeen.observe(pic.wrap);
+            picSized.observe(pic.wrap);
+        });
+        stillPics.addEventListener('change', startPics);
+    }
+
     // Rings: the circles around the showreel's play button ripple like the hero's waves.
     // Each [data-ring] path starts as a circle of that radius. With reduced motion they are drawn once and held.
     var ringSvgs = document.querySelectorAll('[data-rings]');

@@ -1688,7 +1688,8 @@
 
   /* Wider-than-text images: full-bleed on phones, a little wider on desktop */
   .prose .larger-image,
-  .prose .larger-video {
+  .prose .larger-video,
+  .prose .frame--wide {
     --bleed: var(--gutter);
     width: calc(100% + 2 * var(--bleed));
     max-width: none;
@@ -1698,7 +1699,8 @@
 
   @media (width >= 48rem) {
     .prose .larger-image,
-    .prose .larger-video {
+    .prose .larger-video,
+    .prose .frame--wide {
       --bleed: 0rem;
       border-radius: var(--radius);
     }
@@ -1706,7 +1708,8 @@
 
   @media (width >= 64rem) {
     .prose .larger-image,
-    .prose .larger-video {
+    .prose .larger-video,
+    .prose .frame--wide {
       --bleed: 3rem;
     }
   }
@@ -1753,6 +1756,54 @@
     width: 100%;
     margin-block-end: 2.5rem;
     border-radius: var(--radius-lg);
+  }
+
+  /* Post images: a black line round every one. site.js wraps each image in a .frame,
+     clips it to a square that drifts a few pixels, and draws the line on top.
+     Without the script the image keeps a plain square border. */
+  .post .prose img,
+  .post .article-hero {
+    border: 4px solid var(--ink);
+  }
+
+  .frame {
+    position: relative;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .post .frame > img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+    border: 0;
+  }
+
+  .frame.frame--hero {
+    width: 100%;
+    margin-block-end: 2.5rem;
+  }
+
+  .frame.frame--hero > img,
+  .frame.frame--wide > img {
+    width: 100%;
+  }
+
+  .frame-line {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  .frame-line path {
+    fill: none;
+    stroke: var(--ink);
+    stroke-linejoin: miter;
   }
 }
 
