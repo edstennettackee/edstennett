@@ -28,9 +28,9 @@ In early 2020, after months of hard work and graft, the new Seenit identity was 
 
 We started to talk about the visual identity in 2019. Working with the CEO we began by attempting to nail our company mission, values, and vision.
 
-I've learned from experience that when it comes to brand, rather than jumping straight into logos, colours, and layouts, starting with research will make the entire process smoother and yield a better final result.
+I’ve learned from experience that when it comes to brand, rather than jumping straight into logos, colours, and layouts, starting with research will make the entire process smoother and yield a better final result.
 
-I wanted to get some external help to do this project justice. I pitched internally to get some additional budget to work with an agency to help with our Brand Positioning. Ultimately, it's not something we had enough in-house experience to do. Several agencies pitched over a period of two weeks and we ended up working with Symphony Talent.
+I wanted to get some external help to do this project justice. I pitched internally to get some additional budget to work with an agency to help with our Brand Positioning. Ultimately, it’s not something we had enough in-house experience to do. Several agencies pitched over a period of two weeks and we ended up working with Symphony Talent.
 
 ### Research and discovery
 
@@ -54,7 +54,7 @@ We worked closely with Symphony Talent to take the discovery report and create a
 
 Using the new framework, I got to work doodling. From a range of logo mockups to poster mockups, I printed these out and put them around the office. Working closely with the CEO, we put together a range of designs. Some good, some dreadful, this was the phase I enjoyed the most.
 
-I've included a select few mockups below to give an idea of some of the designs I tried.
+I’ve included a select few mockups below to give an idea of some of the designs I tried.
 
 ![Seenit rebrand concept 1](/assets/images/portfolio/seenit_rebrand-concept-1.png){: .larger-image width="2452" height="1226"}
 
@@ -70,7 +70,7 @@ After settling on a logomark, I found during my research a company with a simila
 
 <div><img alt="Early Seenit logomark explored during the rebrand" class="larger-image" width="1520" height="666" src="/assets/images/portfolio/seenit_rebrand-mid-logo.png" /></div>
 
-I briefed Floating Elements, an agency I'd used before, to look at developing a new logo and animations. They produced a new logo that felt fresh, simple, and inherently ‘Seenit.’ It was then a case of developing a new design system and a strong, scalable brand identity.
+I briefed Floating Elements, an agency I’d used before, to look at developing a new logo and animations. They produced a new logo that felt fresh, simple, and inherently ‘Seenit.’ It was then a case of developing a new design system and a strong, scalable brand identity.
 
 <div><img alt="The new Seenit logo designed by Floating Elements" class="larger-image" width="2256" height="1074" src="/assets/images/portfolio/seenit_rebrand-logo-designs.png" /></div>
 
@@ -110,18 +110,18 @@ We worked with a PR agency to put together a [press release](https://www.seenit.
 
 ## Results
 
-A rebrand can add a certain intangible value to your company. It can be hard to gauge whether the project has been a success, beyond just looking at comments, impressions, and web analytics. Here are a few initial highlights of a project I'm personally very proud of.
+A rebrand can add a certain intangible value to your company. It can be hard to gauge whether the project has been a success, beyond just looking at comments, impressions, and web analytics. Here are a few initial highlights of a project I’m personally very proud of.
 
 * 283% increase in LinkedIn followers on the Seenit company page in the 30 days after launch
 * 584% increase in MQLs 30 days after launch
 * 133\.3% increase in SQLs 30 days after launch
-* 198% increase in 'Marketing Touched' pipeline value 30 days after launch
+* 198% increase in ‘Marketing Touched’ pipeline value 30 days after launch
 * 95% increase in web traffic 30 days after launch
-* FY 2020 had we achieved our record number of 'Marketing Touched' closed/won deals
+* FY 2020 had we achieved our record number of ‘Marketing Touched’ closed/won deals
 * FY 2020 we achieved our highest ever ARR
 * FY 2020 we exceeded our New Business sales target. Please note, these were **not** adjusted post Covid.
 
-Though the rebrand cannot be directly responsible for all of these results, it's nice to look back on the project and see some impressive numbers immediately after the launch. We received huge numbers of positive comments and messages from our community, investors, and the wider team.
+Though the rebrand cannot be directly responsible for all of these results, it’s nice to look back on the project and see some impressive numbers immediately after the launch. We received huge numbers of positive comments and messages from our community, investors, and the wider team.
 
 As someone that tries to post once a month or so on LinkedIn, announcing the rebrand was my most liked post to date.
 
@@ -131,11 +131,11 @@ As someone that tries to post once a month or so on LinkedIn, announcing the reb
 
 ## Learning
 
-As a product marketing person, I'm a big fan of 'retro-ing' projects. For the next rebrand project I do, here's some of my learnings:
+As a product marketing person, I’m a big fan of ‘retro-ing’ projects. For the next rebrand project I do, here’s some of my learnings:
 
-* I'd work closely with a shit-hot copywriter instead of an agency. Agencies can be great, but they are expensive and at times overly prescriptive. In a smaller company, I don't think this always works well. I think putting together a messaging squad with an external copywriter, a UX or research guru, and some marketing people would yield better results, faster.
+* I’d work closely with a shit-hot copywriter instead of an agency. Agencies can be great, but they are expensive and at times overly prescriptive. In a smaller company, I don’t think this always works well. I think putting together a messaging squad with an external copywriter, a UX or research guru, and some marketing people would yield better results, faster.
 * Run it as an agile project, releasing parts of the brand and testing earlier. A big launch is great, but running this as a waterfall project meant the whole thing morphed into something enormous. You can still do a launch video and campaign with an agile project.
-* Set up a squad and Jira board. It's a huge project and having a dedicated squad with regular-ish standup meetings and a board to keep people accountable would have helped enormously. Basics like peer review and scoping can be missed without.
+* Set up a squad and Jira board. It’s a huge project and having a dedicated squad with regular-ish standup meetings and a board to keep people accountable would have helped enormously. Basics like peer review and scoping can be missed without.
 * Use Abstract and Zeplin to manage design and review assets.
-* Ditch the brand guidelines and stick to a Notion page that we can share externally. A 100 page InDesign document looks great. It's a pain to manage, hard to update, and offers no real benefit beyond looking kind of cool. This was my mistake. Working with brands in the past, I'd been exposed to 10s of brand guideline documents, often in the 100s of pages long. These presumably work well for large corporates, but for Seenit this was overkill. It wasn't particularly easy to use - a Notion page could be spun up in a couple of hours and maintained by anyone.
-* Spend a little more time on the final animation. I love After Effects. I've done a 5 day course on it and everything. I think I even have a certificate. The final output video is cool and something I'm proud of, but it's a little unrefined. Peer review and more time would have helped.
+* Ditch the brand guidelines and stick to a Notion page that we can share externally. A 100 page InDesign document looks great. It’s a pain to manage, hard to update, and offers no real benefit beyond looking kind of cool. This was my mistake. Working with brands in the past, I’d been exposed to 10s of brand guideline documents, often in the 100s of pages long. These presumably work well for large corporates, but for Seenit this was overkill. It wasn’t particularly easy to use - a Notion page could be spun up in a couple of hours and maintained by anyone.
+* Spend a little more time on the final animation. I love After Effects. I’ve done a 5 day course on it and everything. I think I even have a certificate. The final output video is cool and something I’m proud of, but it’s a little unrefined. Peer review and more time would have helped.

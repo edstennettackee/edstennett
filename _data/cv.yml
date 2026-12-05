@@ -4,7 +4,7 @@
 profile:
   - >-
     I lead go-to-market at Nomio, the contract data layer for in-house legal
-    teams. I'm the only marketer, so the work runs from positioning and the
+    teams. I’m the only marketer, so the work runs from positioning and the
     website through to research reports and events.
   - >-
     I started out as a designer and moved into product marketing at Seenit,
@@ -64,7 +64,7 @@ experience:
           marketing-sourced ARR.
       - title: Marketing Lead
         dates: May 2021 to May 2022
-        description: Set up Seenit's marketing team from scratch.
+        description: Set up Seenit’s marketing team from scratch.
       - title: Product Marketing Manager
         dates: Jun 2019 to May 2021
         description: Responsible for all brand and product marketing.
@@ -104,7 +104,7 @@ experience:
     url:
     location: Winchester
     dates: Jan 2014 to Aug 2017
-    about: A Winchester agency working with some of the world's largest pharmaceutical companies.
+    about: A Winchester agency working with some of the world’s largest pharmaceutical companies.
     roles:
       - title: Creative Director
         dates: Aug 2016 to Aug 2017
@@ -120,10 +120,10 @@ experience:
     projects: []
 
 writing:
-  - label: 'Now What? Why the hard part of legal AI starts after you''ve bought it'
+  - label: 'Now What? Why the hard part of legal AI starts after you’ve bought it'
     meta: Nomio report, October 2026
     url: https://nomio.com/blog/now-what
-  - label: 'Ready or Not? Why in-house legal teams aren''t ready for the AI they''re being sold'
+  - label: 'Ready or Not? Why in-house legal teams aren’t ready for the AI they’re being sold'
     meta: Nomio report, July 2026
     url: https://nomio.com/blog/ready-or-not
   - label: The (Actual) State of In-House 2026

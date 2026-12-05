@@ -1,5 +1,5 @@
 ---
-title: Boys don't cry
+title: Boys don’t cry
 description: 'I went to the gym on a Wednesday after work. I did shoulders. I’d been going a fair bit and felt better for it.'
 tags:
 - Personal

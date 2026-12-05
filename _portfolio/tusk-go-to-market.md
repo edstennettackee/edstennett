@@ -11,7 +11,7 @@ company: Tusk Tasks
 
 ## TL;DR
 
-Tusk (formerly uWork) was the biggest personal project I have ever taken on. It gave me invaluable experience working with other designers and developers to build a product from just an idea. Working in my spare evenings and weekends, I was responsible for creating and maintaining the brand, product design, marketing, and go to market for the company. Though the company failed to achieve product-market fit and ceased to exist in 2019, I'm very proud to have worked on Tusk and sad to this day it didn't work out.
+Tusk (formerly uWork) was the biggest personal project I have ever taken on. It gave me invaluable experience working with other designers and developers to build a product from just an idea. Working in my spare evenings and weekends, I was responsible for creating and maintaining the brand, product design, marketing, and go to market for the company. Though the company failed to achieve product-market fit and ceased to exist in 2019, I’m very proud to have worked on Tusk and sad to this day it didn’t work out.
 
 ## Background
 
@@ -19,9 +19,9 @@ After launching uWork, we were forced into a rebrand due to pressure from a comp
 
 **uTask, Flock, Acorn…**
 
-Over the first few weeks, we took a step back in order to choose a new name that would form the basis of the brand. 100s of names were suggested, some good, some awful, but we finally agreed on Tusk. We liked it as it was similar to Task, but we replaced the 'a' with a 'u' to reference the University students that will be doing the Tasks, plus Narwhals are cool.
+Over the first few weeks, we took a step back in order to choose a new name that would form the basis of the brand. 100s of names were suggested, some good, some awful, but we finally agreed on Tusk. We liked it as it was similar to Task, but we replaced the ‘a’ with a ‘u’ to reference the University students that will be doing the Tasks, plus Narwhals are cool.
 
-The logomark was designed using a Fibonacci sequence of circles, arranged to create a Narwhal we call 'Nelly'. We used this same principle across our whole brand, using Fibonacci circles laid in a 12 column grid to create a bold, colourful, geometric brand.
+The logomark was designed using a Fibonacci sequence of circles, arranged to create a Narwhal we call ‘Nelly’. We used this same principle across our whole brand, using Fibonacci circles laid in a 12 column grid to create a bold, colourful, geometric brand.
 
 <div><img alt="Tusk logomark built from a Fibonacci sequence of circles to form a narwhal" class="larger-image" width="1992" height="1050" src="/assets/images/portfolio/tusk-logo-design.png" /></div>
 
@@ -29,7 +29,7 @@ The logomark was designed using a Fibonacci sequence of circles, arranged to cre
 
 I put together designs for a ‘north star’ concept to act as a general direction for the platform and visual style, before breaking down larger ideas into deliverables. I was responsible for not just designing the user-interface design of the product and defining the roadmap, but also all things marketing materials. From photo shoots to bus shelters, I learned a lot.
 
-Here's a selection of some of the bits I put together.
+Here’s a selection of some of the bits I put together.
 
 <div><img alt="Tusk Tasks marketing photo of a person ironing" class="larger-image" width="2000" height="1054" src="/assets/images/portfolio/tusk-ironing.jpg" /></div>
 
@@ -47,7 +47,7 @@ Here's a selection of some of the bits I put together.
 
 ## Delivery
 
-We decided to launch our MVP product in beta. Students could sign up to complete tasks with their ac.uk email address and tasks could be listed in Winchester only. We wanted to treat the launch as a bit of a closed beta where we could test listing, completing, and paying for tasks. Winchester was chosen simply because that's where the majority of the team were based at the time.
+We decided to launch our MVP product in beta. Students could sign up to complete tasks with their ac.uk email address and tasks could be listed in Winchester only. We wanted to treat the launch as a bit of a closed beta where we could test listing, completing, and paying for tasks. Winchester was chosen simply because that’s where the majority of the team were based at the time.
 
 With launch bugs ironed out, Tusk was launched in Winchester and Oxford a few months later.
 
@@ -64,7 +64,7 @@ There was huge disagreement and fallout about the strategy post-launch. One view
 Though we saw initial success with tasks being listed and students signing up, we struggled with two areas:
 
 * Finding users to list tasks.
-* Keeping users on the platform. Tasks like 'gardening' would be listed once, the lister would find someone that did a good job, exchange numbers, and pay with cash. There was nothing tying them to the product. Given we made money by taking a cut of the fee, this was a huge problem. Products like eBay still have this issue and there's no simple solution.
+* Keeping users on the platform. Tasks like ‘gardening’ would be listed once, the lister would find someone that did a good job, exchange numbers, and pay with cash. There was nothing tying them to the product. Given we made money by taking a cut of the fee, this was a huge problem. Products like eBay still have this issue and there’s no simple solution.
 
 In late 2018 I stepped away from Tusk along with a few other members. The company ceased to exist in early 2019.
 
@@ -72,7 +72,7 @@ In late 2018 I stepped away from Tusk along with a few other members. The compan
 
 90% of startups fail. Tusk is a startup that failed. To this day I think our product was really impressive. You could sign up, verify who you were with ID, and list a task in minutes. We had people of all ages listing tasks, paying for tasks, and leaving feedback without problem. It was very simple to use, and having seen things from the lister and tasker perspective, I thought the product was great. With more time, we could have solved some of the issues listed above, but fundamentally I think we needed to focus on one area for longer.
 
-* Research. It's easy to get swept away with ideas for features and pretty designs, but we didn't spend enough time identifying our minimum viable audience.
-* Focus. Focusing on one market initially would have helped with our marketing strategy. We could have developed tighter messaging and keeping our limited marketing spend super tight in one area. Focus would have helped us identify our 'sneezers' and try to prove product market fit.
+* Research. It’s easy to get swept away with ideas for features and pretty designs, but we didn’t spend enough time identifying our minimum viable audience.
+* Focus. Focusing on one market initially would have helped with our marketing strategy. We could have developed tighter messaging and keeping our limited marketing spend super tight in one area. Focus would have helped us identify our ‘sneezers’ and try to prove product market fit.
 * Going all in. We were a small team all working part time. We had people at university in their finals who then went onto get very demanding jobs. To make a startup like this work, you need to have people working full time, all in.
 * You learn from your failures and boy did I learn a lot with Tusk. I worked with some incredibly talented people. All the engineers on the project went onto land incredible first jobs out of university and it was clear how capable they were. I learnt a huge amount from them and I just wish I could do it all again.

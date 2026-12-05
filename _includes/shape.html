@@ -3,12 +3,12 @@
     Use: {% include shape.html name="circles" %}
     Names: circles, triangle, squares, arch, trio.
 
-    Colours come from the page's sunburst palette (.shape in assets/css/main.css).
-    r1 is the lightest ring and r8 the darkest. "blend" darkens whatever the shape overlaps.
+    Colours come from the page’s sunburst palette (.shape in assets/css/main.css).
+    r1 is the lightest ring and r8 the darkest. “blend” darkens whatever the shape overlaps.
     Each shape drifts a few units and back. --dx and --dy set how far, --dur how long,
     and --wait where in the cycle it starts, so no two shapes move together.
     The lines are drawn straight here. assets/js/site.js bends them into waves and back.
-    Each line is a path that starts "M x y" and runs "H x" to its end.
+    Each line is a path that starts “M x y” and runs “H x” to its end.
 {%- endcomment -%}
 <svg class="shape" viewBox="0 0 400 400" data-shape aria-hidden="true" focusable="false">
 {%- case include.name -%}

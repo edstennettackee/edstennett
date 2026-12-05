@@ -1,6 +1,6 @@
 ---
 title: Taking the Seenit capture app to market
-description: 'I worked on the update of Seenit''s iOS and Android capture apps. Working in a small product team, we used the Double Diamond design process.'
+description: 'I worked on the update of Seenit’s iOS and Android capture apps. Working in a small product team, we used the Double Diamond design process.'
 image: /assets/images/portfolio/seenit-app-mockup.jpg
 date: 2018-04-11
 company: Seenit
@@ -8,7 +8,7 @@ company: Seenit
 
 ## TL;DR
 
-I worked on the update of Seenit's iOS and Android capture apps. Working in a small product team, we used the Double Diamond design process. I was involved predominantly in the user-interface design and product marketing.
+I worked on the update of Seenit’s iOS and Android capture apps. Working in a small product team, we used the Double Diamond design process. I was involved predominantly in the user-interface design and product marketing.
 
 ## Background
 
@@ -24,7 +24,7 @@ After several rounds of iterations we were at a point where we felt we had enoug
 
 ## Execution
 
-As part of the new app we also wanted to update the user interface with a whole new library of components and a lighter look and feel. Apple's HIG recommended using one single key colour throughout to indicate interactivity throughout the app. A big focus of mine was to think of Seenit Capture as two different products split between iOS and Android. Throughout the design process, we closely followed HIG and Google's Material documentation, using common components throughout to offer a familiar user experience. I built an iOS and Android symbols library in Sketch to ensure consistency across design. This was added to Zeplin so that the Engineering team would always have a point of reference. When building these components, I also needed to consider how we themed the products for when we needed a white label version of the app. We used a simple, scalable colour theme that allowed us to very quickly and effectively white label Seenit Capture.
+As part of the new app we also wanted to update the user interface with a whole new library of components and a lighter look and feel. Apple’s HIG recommended using one single key colour throughout to indicate interactivity throughout the app. A big focus of mine was to think of Seenit Capture as two different products split between iOS and Android. Throughout the design process, we closely followed HIG and Google’s Material documentation, using common components throughout to offer a familiar user experience. I built an iOS and Android symbols library in Sketch to ensure consistency across design. This was added to Zeplin so that the Engineering team would always have a point of reference. When building these components, I also needed to consider how we themed the products for when we needed a white label version of the app. We used a simple, scalable colour theme that allowed us to very quickly and effectively white label Seenit Capture.
 
 <div><div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iQW5kcm9pZCBjb21wb25lbnQgbGlicmFyeSIgY2xhc3M9Imxhcmdlci12aWRlbyIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIzMTUiIHNyYz0iaHR0cHM6Ly93d3cueW91dHViZS5jb20vZW1iZWQvUExwOU0teFgtTkEiIGZyYW1lYm9yZGVyPSIwIiBhbGxvdz0iYWNjZWxlcm9tZXRlcjsgYXV0b3BsYXk7IGNsaXBib2FyZC13cml0ZTsgZW5jcnlwdGVkLW1lZGlhOyBneXJvc2NvcGU7IHBpY3R1cmUtaW4tcGljdHVyZSIgYWxsb3dmdWxsc2NyZWVuPjwvaWZyYW1lPg=="><iframe title="Android component library" class="larger-video" width="560" height="315" src="https://www.youtube.com/embed/PLp9M-xX-NA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div><p>&nbsp;</p></div>
 
@@ -40,7 +40,7 @@ We wanted to produce two videos. The first would be for social that we could use
 
 I started with a basic storyboard and the general direction I wanted the video to take. I fired up Illustrator, Sketch, and Xcode and began creating the various assets required. Once I had them ready, it was a simple case of animating everything in After Effects and stitching it all together in Premiere Pro.
 
-<div><div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iU2Vlbml0IGNhcHR1cmUgYXBwIGFubm91bmNlbWVudCB2aWRlbyIgY2xhc3M9Imxhcmdlci12aWRlbyIgc3JjPSJodHRwczovL3BsYXllci52aW1lby5jb20vdmlkZW8vNTE5ODcyODY4IiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgZnJhbWVib3JkZXI9IjAiIGFsbG93PSJhdXRvcGxheTsgZnVsbHNjcmVlbjsgcGljdHVyZS1pbi1waWN0dXJlIiBhbGxvd2Z1bGxzY3JlZW4+PC9pZnJhbWU+"><iframe title="Seenit capture app announcement video" class="larger-video" src="https://player.vimeo.com/video/519872868" width="640" height="480" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe></div><p>I followed a similar process for the 'Using the App Video' as before. The big difference was the inclusion of the voice over which meant getting a script nailed early on in the process so that I could animate to the voice. Once we had the voice over done, I tidied it up in Audition and then brought it into After Effects so that I could animate to the voice. I finally brought everything together in Premiere Pro. The video has been a success and is used in Sales and Training decks.</p></div>
+<div><div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iU2Vlbml0IGNhcHR1cmUgYXBwIGFubm91bmNlbWVudCB2aWRlbyIgY2xhc3M9Imxhcmdlci12aWRlbyIgc3JjPSJodHRwczovL3BsYXllci52aW1lby5jb20vdmlkZW8vNTE5ODcyODY4IiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgZnJhbWVib3JkZXI9IjAiIGFsbG93PSJhdXRvcGxheTsgZnVsbHNjcmVlbjsgcGljdHVyZS1pbi1waWN0dXJlIiBhbGxvd2Z1bGxzY3JlZW4+PC9pZnJhbWU+"><iframe title="Seenit capture app announcement video" class="larger-video" src="https://player.vimeo.com/video/519872868" width="640" height="480" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe></div><p>I followed a similar process for the ‘Using the App Video’ as before. The big difference was the inclusion of the voice over which meant getting a script nailed early on in the process so that I could animate to the voice. Once we had the voice over done, I tidied it up in Audition and then brought it into After Effects so that I could animate to the voice. I finally brought everything together in Premiere Pro. The video has been a success and is used in Sales and Training decks.</p></div>
 
 <div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iU2Vlbml0IC0gQXBwIFdhbGt0aHJvdWdoIDIwMTgiIGNsYXNzPSJsYXJnZXItdmlkZW8iIHNyYz0iaHR0cHM6Ly9wbGF5ZXIudmltZW8uY29tL3ZpZGVvLzI5NTc2MjUzOSIgd2lkdGg9IjY0MCIgaGVpZ2h0PSIzNjAiIGZyYW1lYm9yZGVyPSIwIiBhbGxvdz0iYXV0b3BsYXk7IGZ1bGxzY3JlZW47IHBpY3R1cmUtaW4tcGljdHVyZSIgYWxsb3dmdWxsc2NyZWVuPjwvaWZyYW1lPg=="><iframe title="Seenit - App Walkthrough 2018" class="larger-video" src="https://player.vimeo.com/video/295762539" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe></div>
 
@@ -69,8 +69,8 @@ I used the extensive Seenit iOS and Android Sketch symbol libraries to put toget
 
 ## Learning
 
-* Test with high fidelity prototypes. Encouraging a user to imagine what the full app would look like doesn't yield particularly useful results all the time
+* Test with high fidelity prototypes. Encouraging a user to imagine what the full app would look like doesn’t yield particularly useful results all the time
 * Use Abstract and Zeplin to manage design and review assets
 * Run Product Council and Design Feedback sessions early on to share design ideas
 * Run more remote user testing sessions early on
-* Work with a Go To Market squad. We didn't have a marketing team at the time and I ended up doing a fair chunk of the marketing and enablement work. Putting together a GTM squad would have helped share the load.
+* Work with a Go To Market squad. We didn’t have a marketing team at the time and I ended up doing a fair chunk of the marketing and enablement work. Putting together a GTM squad would have helped share the load.

@@ -5,10 +5,10 @@
 ## Case studies
 
 - [Rebuilding the Nomio website in two and a half days](https://edstennett.com/portfolio/nomio-website/): Moving nomio.com from Webflow to Astro and CloudCannon with AI agents.
-- [Interviewing in-house legal teams for three research reports](https://edstennett.com/portfolio/nomio-research-reports/): The interviews behind Ready or Not? and Now What?, Nomio's reports on legal AI.
+- [Interviewing in-house legal teams for three research reports](https://edstennett.com/portfolio/nomio-research-reports/): The interviews behind Ready or Not? and Now What?, Nomio’s reports on legal AI.
 - [Running an event series for in-house lawyers](https://edstennett.com/portfolio/nomio-events/): 17 breakfasts, dinners, panels, and webinars for Nomio in 2026.
 - [Creating an all-new brand](https://edstennett.com/portfolio/seenit-rebrand/): Leading the Seenit rebrand that went live in May 2020.
-- [Seenit Stellar go-to-market](https://edstennett.com/portfolio/seenit-stellar-gtm/): Go-to-market for Seenit's new product, from competitive analysis to messaging.
+- [Seenit Stellar go-to-market](https://edstennett.com/portfolio/seenit-stellar-gtm/): Go-to-market for Seenit’s new product, from competitive analysis to messaging.
 - [Seenit website](https://edstennett.com/portfolio/seenit-website/): Design, build, and CRO for the new Seenit marketing site.
 - [Migrating from Salesforce to HubSpot](https://edstennett.com/portfolio/crm-migration/): Moving every team in the company to a new CRM.
 - [Taking the Seenit capture app to market](https://edstennett.com/portfolio/seenit-app-go-to-market/): iOS and Android app update using the Double Diamond process.

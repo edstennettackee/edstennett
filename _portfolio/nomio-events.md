@@ -1,6 +1,6 @@
 ---
 title: Running an event series for in-house lawyers
-description: 'I run Nomio''s events for senior in-house lawyers. In 2026 that meant 17 breakfasts, dinners, panels, and webinars.'
+description: 'I run Nomio’s events for senior in-house lawyers. In 2026 that meant 17 breakfasts, dinners, panels, and webinars.'
 image: /assets/images/portfolio/nomio-events-breakfast-correm.jpg
 image_alt: A Nomio breakfast for in-house lawyers at The Ivy Soho Brasserie
 date: 2026-12-04 10:00:00
@@ -9,7 +9,7 @@ company: Nomio
 
 ## TL;DR
 
-I run Nomio's event series for senior in-house lawyers. The 2026 calendar had 17 events on it, including our first in Manchester and Dublin.
+I run Nomio’s event series for senior in-house lawyers. The 2026 calendar had 17 events on it, including our first in Manchester and Dublin.
 
 * 8 breakfasts
 * 2 dinners
@@ -21,7 +21,7 @@ The full list is on the [Nomio events page](https://nomio.com/events).
 
 ## Why events
 
-In-house lawyers are a small audience and they're hard to reach with advertising. They trust each other more than they trust vendors. Many work in teams of one or two, so they value time with people doing the same job.
+In-house lawyers are a small audience and they’re hard to reach with advertising. They trust each other more than they trust vendors. Many work in teams of one or two, so they value time with people doing the same job.
 
 A good event gives them that. It also gives us hours of honest conversation with the people we build for.
 
@@ -42,8 +42,8 @@ Registration runs through Luma, and every sign-up is approved before a place is 
 Each event has a topic that comes from our [research reports](/portfolio/nomio-research-reports/). The interviews tell me what in-house lawyers are worried about, and the events let us test those findings in a room.
 
 * The Quiet Failure of Legal AI, May
-* Your Contracts Aren't Ready For AI, June
-* Ready or Not? Why in-house legal teams aren't ready for the AI they're being sold, September
+* Your Contracts Aren’t Ready For AI, June
+* Ready or Not? Why in-house legal teams aren’t ready for the AI they’re being sold, September
 * The (actual) state of in-house legal, October
 * Building the lean legal function, November
 
@@ -57,7 +57,7 @@ We hosted two dinners at The Ivy Victoria in 2026. Each one was billed as an eve
 
 ## Working with partners
 
-Partners bring people we wouldn't reach on our own, and we do the same for them.
+Partners bring people we wouldn’t reach on our own, and we do the same for them.
 
 * A breakfast on the lean legal function with Kenzo Onumonu of Correm
 * Our first Manchester breakfast with Emma Lilley of Inhoco and Emma Levin of Inclusie Club
@@ -76,7 +76,7 @@ Partners bring people we wouldn't reach on our own, and we do the same for them.
 
 ## Webinars
 
-Webinars reach the people who can't get to London. Each one is a 45-minute panel on Zoom that I host.
+Webinars reach the people who can’t get to London. Each one is a 45-minute panel on Zoom that I host.
 
 * Ready or Not? How to actually embed legal AI, with Safelite and Wordsmith on the panel
 * Hiring and training juniors in 2027, with the Head of Legal at Metro Bank
@@ -93,6 +93,6 @@ Webinars reach the people who can't get to London. Each one is a 45-minute panel
 ## Learning
 
 * **Discussion beats presentation.** People come to talk to their peers. The talk only needs to start the conversation.
-* **Give every event a topic.** "Breakfast with a vendor" is a hard sell. A specific question that lawyers are already asking fills a room.
+* **Give every event a topic.** “Breakfast with a vendor” is a hard sell. A specific question that lawyers are already asking fills a room.
 * **Share the stage.** The best sessions are led by a general counsel or a legal operations lead.
 * **Keep it regular.** A monthly rhythm means people know another one is coming and bring a colleague next time.

@@ -37,7 +37,7 @@ Beginning with a large research project was key to identifying our minimum viabl
 
 Stellar would be available as an Alpha product around mid 2020 and available for customers to begin migrating around 2021. I wanted to set up a waitlist landing page where we could capture leads that were interested in trying out Stellar. There would be an option to apply to join our early access programme as a beta tester.
 
-Leads that signed up to the waitlist would join a nurture list. We'd send them a regular newsletter with [product updates,](https://www.seenit.io/releases) [case studies,](https://www.seenit.io/case-studies/how-beautystack-gave-their-community-a-voice/) [blogs,](https://www.seenit.io/blog/storytelling/humanise-the-consumer/) and relevant news to keep them excited about Stellar. Leads could 'jump the queue' by sharing Stellar to other users.
+Leads that signed up to the waitlist would join a nurture list. We’d send them a regular newsletter with [product updates,](https://www.seenit.io/releases) [case studies,](https://www.seenit.io/case-studies/how-beautystack-gave-their-community-a-voice/) [blogs,](https://www.seenit.io/blog/storytelling/humanise-the-consumer/) and relevant news to keep them excited about Stellar. Leads could ‘jump the queue’ by sharing Stellar to other users.
 
 <div class="cms-embed" data-cms-embed="PGlmcmFtZSB0aXRsZT0iU2Vlbml0IC0gU3RlbGxhciBPY3RvYmVyIHJlbGVhc2Ugcm91bmQtdXAiIHNyYz0iaHR0cHM6Ly9wbGF5ZXIudmltZW8uY29tL3ZpZGVvLzQ4NTk0MjQ3Mz9jb2xvcj0xMjEyMTImdGl0bGU9MCZieWxpbmU9MCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSIzNjAiIGZyYW1lYm9yZGVyPSIwIiBhbGxvdz0iYXV0b3BsYXk7IGZ1bGxzY3JlZW47IHBpY3R1cmUtaW4tcGljdHVyZSIgYWxsb3dmdWxsc2NyZWVuPjwvaWZyYW1lPg=="><iframe title="Seenit - Stellar October release round-up" src="https://player.vimeo.com/video/485942473?color=121212&amp;title=0&amp;byline=0" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe></div>
 
@@ -59,7 +59,7 @@ In the midst of a global pandemic, marketing Stellar was a little different than
 
 ### Commercial enablement
 
-We worked with CS to set up 'North Star' sessions with all of our subscription customers. These were one-hour long sessions where we could take customers through our 'North Star', a fully designed prototype, of where we wanted Seenit Stellar to be in ~2 years time. The idea of these sessions was to gather feedback and build excitement around a new and exciting product. Customer feedback would help to influence the roadmap, our messaging, and at what point their migration would happen.
+We worked with CS to set up ‘North Star’ sessions with all of our subscription customers. These were one-hour long sessions where we could take customers through our ‘North Star’, a fully designed prototype, of where we wanted Seenit Stellar to be in ~2 years time. The idea of these sessions was to gather feedback and build excitement around a new and exciting product. Customer feedback would help to influence the roadmap, our messaging, and at what point their migration would happen.
 
 ## Delivery
 
@@ -79,10 +79,10 @@ The [waitlist](https://haloed-table.cloudvent.net/stellar/) went live in May 202
 
 ## Learning
 
-* I wouldn't have a waiting list again. It doesn't lend itself too well in the B2B SaaS world. We had huge numbers of irrelevant leads come through.
+* I wouldn’t have a waiting list again. It doesn’t lend itself too well in the B2B SaaS world. We had huge numbers of irrelevant leads come through.
 * Gather more information. Leads could sign up to the waiting list with just an email address. As a result we had large numbers of leads we simply knew nothing about. This was pretty useless when analysing trends and looking to refine messaging.
 * Review ad performance earlier. As an example, PPC was an extremely successful channel for us on the face of it - the agency we worked with were delighted. Drilling into the data, the conversion rate from waitlist sign up to getting onto the product was extremely poor.
-* Set up a dashboard with OKRs and email it to key stakeholders weekly from the start. I didn't do this until a few weeks after launch.
-* Segment your sign ups. Identify who could be a 'sneezer' for you early on.
+* Set up a dashboard with OKRs and email it to key stakeholders weekly from the start. I didn’t do this until a few weeks after launch.
+* Segment your sign ups. Identify who could be a ‘sneezer’ for you early on.
 * Focus on delighting a small number of ideal customers early on that can work closely with the product team, rather than trying to get as many customers as possible. Bring in people that can help act as Customer Success Managers for these customers.
 * Work more closely with Marketing. I ended up running and managing all of the multi-channel marketing efforts and was stretched pretty thin.

@@ -46,5 +46,5 @@ Delivery was halted because of a letter from the lawyers at upWork who asked us 
 
 Take a look at [Tusk Tasks](/portfolio/tusk-go-to-market/) for more detail.
 
-* Check, check, and check again for companies with similar names. It seems obvious now that calling a company uWork would be problematic when there's already a company called upWork operating in a similar space. This was back in 2016, and upWork had been around for a year (they didn't IPO until late 2018) and weren't very well known. Looking back at this, it was clearly a huge mistake not to speak up, one I know I will not make again
+* Check, check, and check again for companies with similar names. It seems obvious now that calling a company uWork would be problematic when there’s already a company called upWork operating in a similar space. This was back in 2016, and upWork had been around for a year (they didn’t IPO until late 2018) and weren’t very well known. Looking back at this, it was clearly a huge mistake not to speak up, one I know I will not make again
 * This was a project that was done entirely in my spare time and so communication and setting an expectation was key

@@ -1662,7 +1662,7 @@
     display: block;
     width: auto;
     max-width: none;
-    margin: 0;
+    margin-inline: 0;
     padding: 0;
   }
 
@@ -1709,6 +1709,20 @@
   .prose > * + .larger-image,
   .prose div > * + .larger-image {
     margin-block-start: 2rem;
+  }
+
+  /* Image blocks (an img, or a wrapper that holds one) get more air than text.
+     The space goes above the image and below it, so a picture never sits on the sentence before it. */
+  .prose {
+    --image-gap: 2.5em;
+  }
+
+  .prose > * + :has(img) {
+    margin-block-start: var(--image-gap);
+  }
+
+  .prose > :has(img) + :not(:has(img)) {
+    margin-block-start: var(--image-gap);
   }
 
   .prose :is(table) {

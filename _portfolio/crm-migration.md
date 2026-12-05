@@ -10,7 +10,7 @@ company: Seenit
 
 ## TL;DR
 
-This isn't a particularly pretty piece of work. You won't see beautiful mockups on East London billboards, but hopefully you can appreciate the sheer amount of work required to move every team in the company to a new CRM. I led a project to migrate from Salesforce to HubSpot with a view to getting all teams in one place and simplify our processes. The migration was completed in January 2021.
+This isn’t a particularly pretty piece of work. You won’t see beautiful mockups on East London billboards, but hopefully you can appreciate the sheer amount of work required to move every team in the company to a new CRM. I led a project to migrate from Salesforce to HubSpot with a view to getting all teams in one place and simplify our processes. The migration was completed in January 2021.
 
 ## Background
 
@@ -34,7 +34,7 @@ The main goal of the project was simplification. If I wanted to get competitor i
 * Typeform
 * Delighted
 
-As the company grew, so did the number of tools. This makes sense. The issue we had was that the tools weren't talking together, so data became siloed. The basics of Product Marketing became harder to achieve.
+As the company grew, so did the number of tools. This makes sense. The issue we had was that the tools weren’t talking together, so data became siloed. The basics of Product Marketing became harder to achieve.
 
 <div><img alt="Diagram of the tools being connected during the Salesforce to HubSpot migration" class="larger-image" width="2305" height="1410" src="/assets/images/portfolio/migration-tools.png" /></div>
 
@@ -50,7 +50,7 @@ I began by migrating Customer Support who were using Intercom and Zendesk. Thoug
 
 ### Commercial
 
-Moving the commercial teams over proved trickier than simply syncing over everything in Salesforce. Chatter notes were used heavily - these didn't sync directly and required some fiddling with Data Loader in Salesforce. We also needed to migrate some Salesforce legacy notes and attachments. This was achieved by using TrueJay and a custom migration.
+Moving the commercial teams over proved trickier than simply syncing over everything in Salesforce. Chatter notes were used heavily - these didn’t sync directly and required some fiddling with Data Loader in Salesforce. We also needed to migrate some Salesforce legacy notes and attachments. This was achieved by using TrueJay and a custom migration.
 
 There were three major improvements that have enormously helped our commercial teams and company wide reporting.
 

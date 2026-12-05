@@ -37,7 +37,7 @@ If you email me directly, I receive your email address, your message and anythin
 
 Cloudflare sits in front of this site. It delivers pages and blocks abusive traffic. CloudCannon hosts the site files. When you load a page, these providers receive your IP address, your browser and device details and the page you asked for. They keep technical logs to secure and run their services.
 
-Cloudflare's dashboard can show me aggregate figures such as the number of requests. I don't use them to identify individual visitors.
+Cloudflare’s dashboard can show me aggregate figures such as the number of requests. I don’t use them to identify individual visitors.
 
 My legal basis is legitimate interests: running a working, secure website.
 
@@ -49,9 +49,9 @@ Some pages embed videos from YouTube and Vimeo. When a player loads, the provide
 
 This site links to other sites, including LinkedIn, Nomio and Seenit. Their own privacy policies apply once you leave.
 
-## What this site doesn't do
+## What this site doesn’t do
 
-This site has no user accounts, newsletter, advertising or analytics tools. It sets no tracking cookies of its own. I don't sell personal data.
+This site has no user accounts, newsletter, advertising or analytics tools. It sets no tracking cookies of its own. I don’t sell personal data.
 
 ## Who receives your data
 
@@ -80,7 +80,7 @@ Under UK data protection law you can ask me to:
 
 Email [hello@edstennett.com](mailto:hello@edstennett.com) to make a request. I will reply within one month.
 
-You can also complain to the Information Commissioner's Office (ICO). Use the [ICO complaints page](https://ico.org.uk/make-a-complaint/){: target="_blank" rel="noopener noreferrer"} or call 0303 123 1113.
+You can also complain to the Information Commissioner’s Office (ICO). Use the [ICO complaints page](https://ico.org.uk/make-a-complaint/){: target="_blank" rel="noopener noreferrer"} or call 0303 123 1113.
 
 ## Cookies
 

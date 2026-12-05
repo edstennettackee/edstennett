@@ -10,7 +10,7 @@ A cookie is a small file that a website stores in your browser. Similar technolo
 
 ## Cookies set by this site
 
-This site sets no cookies of its own. It doesn't use local storage or similar tools to track you. It has no analytics, advertising or marketing tools.
+This site sets no cookies of its own. It doesn’t use local storage or similar tools to track you. It has no analytics, advertising or marketing tools.
 
 Fonts, images and scripts all load from this site, so no outside font or script provider sees your visit.
 
@@ -23,7 +23,7 @@ Four case studies embed YouTube or Vimeo players that load with the page:
 - [Creating an all-new brand](/portfolio/seenit-rebrand/)
 - [Seenit Stellar go-to-market](/portfolio/seenit-stellar-gtm/)
 
-When these players load, YouTube or Vimeo can set cookies or similar identifiers and receive your IP address. I don't control what they store. Their policies explain it:
+When these players load, YouTube or Vimeo can set cookies or similar identifiers and receive your IP address. I don’t control what they store. Their policies explain it:
 
 - [Google cookie policy](https://policies.google.com/technologies/cookies){: target="_blank" rel="noopener noreferrer"} (covers YouTube)
 - [Vimeo cookie policy](https://vimeo.com/legal/privacy/cookies){: target="_blank" rel="noopener noreferrer"}
@@ -38,7 +38,7 @@ Cloudflare sits in front of this site to deliver pages and block abusive traffic
 
 ## Contact form
 
-The contact form on this site doesn't set cookies. It sends your message to FormSubmit. If your browser has JavaScript turned off, the form submits straight to FormSubmit's own pages. FormSubmit's [privacy policy](https://formsubmit.co/privacy){: target="_blank" rel="noopener noreferrer"} covers anything stored there.
+The contact form on this site doesn’t set cookies. It sends your message to FormSubmit. If your browser has JavaScript turned off, the form submits straight to FormSubmit’s own pages. FormSubmit’s [privacy policy](https://formsubmit.co/privacy){: target="_blank" rel="noopener noreferrer"} covers anything stored there.
 
 ## Managing cookies
 
