@@ -534,4 +534,168 @@
 
         quiet.addEventListener('change', start);
     }
+
+    // Follow card: hover a [data-follow] word and the card with that id trails the cursor.
+    // Keyboard focus and touch pin the card under the word instead.
+    // The card's shape, with its thick black border, bends a little. With reduced motion it stays square.
+    var followTriggers = document.querySelectorAll('[data-follow]');
+
+    followTriggers.forEach(function (trigger) {
+        var card = document.getElementById(trigger.getAttribute('data-follow'));
+        var svg = card && card.querySelector('.follow-card-shape');
+        if (!svg) return;
+
+        var fillPath = svg.querySelector('[data-card-fill]');
+        var edge = parseFloat(getComputedStyle(card).getPropertyValue('--edge')) || 12;
+        var CORNER_STEP = 8;  // px between points along an edge
+        // Per term: a = bulge in px, n = bumps around the card, w = speed in radians per second.
+        var WOBBLE = [
+            { a: 2.2, n: 2, w: 0.7 },
+            { a: 1.4, n: 3, w: -0.9 },
+            { a: 0.8, n: 5, w: 1.3 }
+        ];
+        var EASE = 0.22;      // how far the card moves toward the cursor each frame
+        var OFFSET_X = 18;    // card sits down and to the right of the cursor
+        var OFFSET_Y = 22;
+
+        var calmCard = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var width = 0;
+        var height = 0;
+        var x = 0;
+        var y = 0;
+        var goalX = 0;
+        var goalY = 0;
+        var shown = false;
+        var running = false;
+
+        // Points around a rectangle with half sizes a and b. Each moves along the outward normal.
+        var outline = function (a, b, lag, t) {
+            var perimeter = 4 * (a + b);
+            var corners = [[-a, -b], [a, -b], [a, b], [-a, b]];
+            var d = '';
+            var run = 0;
+            for (var side = 0; side < 4; side++) {
+                var from = corners[side];
+                var to = corners[(side + 1) % 4];
+                var len = Math.hypot(to[0] - from[0], to[1] - from[1]);
+                var steps = Math.max(1, Math.ceil(len / CORNER_STEP));
+                for (var i = 0; i < steps; i++) {
+                    var f = i / steps;
+                    var px = from[0] + (to[0] - from[0]) * f;
+                    var py = from[1] + (to[1] - from[1]) * f;
+                    var push = 0;
+                    if (!calmCard.matches) {
+                        var u = (run + len * f) / perimeter;
+                        for (var j = 0; j < WOBBLE.length; j++) {
+                            push += WOBBLE[j].a * Math.sin(Math.PI * 2 * WOBBLE[j].n * u + t * WOBBLE[j].w + lag * (j + 1));
+                        }
+                    }
+                    var nx = Math.pow(px / a, 3) / a;
+                    var ny = Math.pow(py / b, 3) / b;
+                    var norm = Math.hypot(nx, ny) || 1;
+                    d += (d ? 'L' : 'M') + (width / 2 + edge + px + push * nx / norm).toFixed(1) + ' ' + (height / 2 + edge + py + push * ny / norm).toFixed(1);
+                }
+                run += len;
+            }
+            return d + 'Z';
+        };
+
+        var shape = function (t) {
+            if (!width || !height) return;
+            svg.setAttribute('viewBox', '0 0 ' + (width + 2 * edge) + ' ' + (height + 2 * edge));
+            fillPath.setAttribute('d', outline(width / 2, height / 2, 0, t));
+        };
+
+        var measureCard = function () {
+            width = card.offsetWidth;
+            height = card.offsetHeight;
+            shape(performance.now() / 1000);
+        };
+
+        var place = function () {
+            card.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+        };
+
+        var frame = function (now) {
+            if (!shown) {
+                running = false;
+                return;
+            }
+            if (calmCard.matches) {
+                x = goalX;
+                y = goalY;
+            } else {
+                x += (goalX - x) * EASE;
+                y += (goalY - y) * EASE;
+            }
+            place();
+            shape(now / 1000);
+            requestAnimationFrame(frame);
+        };
+
+        // Keep the card on screen: flip to the other side of the cursor near an edge
+        var aim = function (px, py) {
+            var gx = px + OFFSET_X;
+            var gy = py + OFFSET_Y;
+            if (gx + width + edge > window.innerWidth) gx = px - OFFSET_X - width;
+            if (gy + height + edge > window.innerHeight) gy = py - OFFSET_Y - height;
+            goalX = Math.max(edge, gx);
+            goalY = Math.max(edge, gy);
+        };
+
+        var show = function (px, py) {
+            measureCard();
+            aim(px, py);
+            if (!shown) {
+                x = goalX;
+                y = goalY;
+                place();
+            }
+            shown = true;
+            card.classList.add('is-visible');
+            trigger.setAttribute('aria-expanded', 'true');
+            if (!running) {
+                running = true;
+                requestAnimationFrame(frame);
+            }
+        };
+
+        var hide = function () {
+            shown = false;
+            card.classList.remove('is-visible');
+            trigger.removeAttribute('aria-expanded');
+        };
+
+        var pin = function () {
+            var box = trigger.getBoundingClientRect();
+            show(box.left, box.bottom - OFFSET_Y + 8);
+        };
+
+        trigger.addEventListener('pointerenter', function (e) {
+            if (e.pointerType !== 'touch') show(e.clientX, e.clientY);
+        });
+        trigger.addEventListener('pointermove', function (e) {
+            if (e.pointerType === 'touch') return;
+            if (shown) aim(e.clientX, e.clientY);
+        });
+        trigger.addEventListener('pointerleave', function (e) {
+            if (e.pointerType !== 'touch' && !trigger.matches(':focus-visible')) hide();
+        });
+        trigger.addEventListener('focus', function () {
+            if (!trigger.matches(':hover')) pin();
+        });
+        trigger.addEventListener('blur', hide);
+        trigger.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') hide();
+        });
+        window.addEventListener('scroll', function () {
+            if (shown && document.activeElement === trigger && !trigger.matches(':hover')) pin();
+        }, { passive: true });
+
+        if ('ResizeObserver' in window) {
+            new ResizeObserver(function () {
+                if (shown) measureCard();
+            }).observe(card);
+        }
+    });
 })();

@@ -95,8 +95,8 @@ first_panels:
     {% include sunburst.html %}
     <div class="wrapper">
         <div class="stack">
-            <h1 class="headline">A hands-on head of growth based in London</h1>
-            <p class="lead editable">Hands-on is a fancy way of saying I actually do stuff. I have 12 years of marketing experience, specialising in brand, websites, positioning, and content. I currently lead the go-to-market team at <a href="https://nomio.com" target="_blank" rel="noopener">Nomio</a>.</p>
+            <h1 class="headline">A <span class="follow-trigger" data-follow="hands-on-note" tabindex="0" aria-describedby="hands-on-note">hands-on<sup aria-hidden="true">*</sup></span> head of growth based in London</h1>
+            <p class="lead editable">I have 12 years of marketing experience, specialising in brand, websites, positioning, and content. I currently lead the go-to-market team at <a href="https://nomio.com" target="_blank" rel="noopener">Nomio</a>.</p>
             <div class="flex flex-wrap gap-3 mt-6">
                 <a class="btn btn-primary editable" href="/portfolio/">Explore portfolio</a>
                 <a class="btn editable" href="/about/">About me</a>
@@ -104,6 +104,12 @@ first_panels:
         </div>
     </div>
     {% include waves.html %}
+    <div class="follow-card" id="hands-on-note" role="tooltip">
+        <svg class="follow-card-shape" aria-hidden="true">
+            <path data-card-fill d=""/>
+        </svg>
+        <p>Hands-on is a fancy way of saying I actually do stuff.</p>
+    </div>
 </section>
 
 <section class="section">
