@@ -65,12 +65,7 @@
     {% include waves.html %}
     <footer class="site-footer">
         <div class="wrapper">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                <div class="col-span-2 md:col-span-1">
-                    <a class="logo" href="{{ site.baseurl }}/" aria-label="Ed Stennett, home">
-                        <img src="{{ site.baseurl }}/assets/images/logo.svg" alt="Ed Stennett" width="141" height="39" loading="lazy">
-                    </a>
-                </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
                 {%- for col in site.data.navigation.footer_nav -%}
                     <div>
                         <h2 class="footer-heading">{{ col.heading }}</h2>
@@ -95,7 +90,7 @@
                 <p><a href="/legal/privacy-policy/">Privacy policy</a> &middot; <a href="/legal/cookie-policy/">Cookie policy</a></p>
             </div>
             <div class="footer-wordmark">
-                <img src="{{ site.baseurl }}/assets/images/logo-wordmark.svg" alt="" width="1410" height="146" loading="lazy">
+                <img src="{{ site.baseurl }}/assets/images/logo-wordmark.svg" alt="" width="1410" height="153" loading="lazy">
             </div>
         </div>
     </footer>

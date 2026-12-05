@@ -819,7 +819,7 @@
 
   .logo img {
     width: auto;
-    height: 1.625rem;
+    height: 2rem;
   }
 
   .nav-toggle {
@@ -1476,14 +1476,6 @@
     font-size: var(--text-sm);
     background: var(--ink);
     color: var(--off-white);
-  }
-
-  .site-footer .logo img {
-    filter: brightness(0) invert(1);
-  }
-
-  .site-footer .logo img {
-    height: 1.5rem;
   }
 
   .footer-heading {
