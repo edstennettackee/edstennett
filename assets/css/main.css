@@ -1534,6 +1534,45 @@
     color: inherit;
   }
 
+  /* Fourth footer column: the E mark, then copyright, address, phone and email. */
+  .footer-contact {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .footer-contact > * {
+    min-width: 0;
+  }
+
+  .footer-contact p,
+  .footer-contact address {
+    margin: 0;
+    font-style: normal;
+  }
+
+  .footer-contact a {
+    color: var(--off-white);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-contact a:is(:hover, :focus-visible) {
+    text-decoration: underline;
+  }
+
+  .footer-mark {
+    display: block;
+    width: 2.25rem;
+    margin-block-end: 1.25rem;
+    color: var(--off-white);
+  }
+
+  .footer-mark svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
   /* The big wordmark at the very bottom of the footer */
   .footer-wordmark {
     margin-block-start: 3rem;
@@ -1556,6 +1595,7 @@
     }
 
     .footer-links a,
+    .footer-contact a,
     .sub-footer a {
       display: inline-block;
       padding-block: 0.6875rem;

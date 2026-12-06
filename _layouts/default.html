@@ -6,7 +6,12 @@
     <script>document.documentElement.classList.add('js');</script>
     <link rel="preload" href="{{ site.baseurl }}/assets/fonts/serrif-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ site.baseurl }}/assets/fonts/saans-var.woff2" as="font" type="font/woff2" crossorigin>
+    {%- if page.url == '/' -%}
+    {% seo title=false %}
+    <title>{{ page.title | markdownify | strip_html | strip }}</title>
+    {%- else -%}
     {% seo %}
+    {%- endif -%}
     {%- if page.url == '/' or page.url == '/about/' -%}
     <script type="application/ld+json">
     {
@@ -65,7 +70,7 @@
     {% include waves.html %}
     <footer class="site-footer">
         <div class="wrapper">
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
                 {%- for col in site.data.navigation.footer_nav -%}
                     <div>
                         <h2 class="footer-heading">{{ col.heading }}</h2>
@@ -84,9 +89,21 @@
                         {%- endfor -%}
                     </ul>
                 </div>
+                <div class="footer-contact">
+                    <a class="footer-mark" href="{{ site.baseurl }}/" aria-label="Ed Stennett, home">
+                        <svg viewBox="0 0 1115 1466" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 1466V0H1087V248H296V573H1032V820H296V1219H1115V1466Z"/></svg>
+                    </a>
+                    <p>&copy; {{ site.time | date: '%Y' }} Ed Stennett</p>
+                    <address>
+                        194 Cotteralls<br>
+                        Hemel Hempstead<br>
+                        HP1 1JW
+                    </address>
+                    <p><a href="tel:+447730167578">07730167578</a></p>
+                    <p><a href="mailto:hello@edstennett.com">hello@edstennett.com</a></p>
+                </div>
             </div>
             <div class="sub-footer">
-                <p>&copy; {{ site.time | date: '%Y' }} Ed Stennett</p>
                 <p><a href="/legal/privacy-policy/">Privacy policy</a> &middot; <a href="/legal/cookie-policy/">Cookie policy</a></p>
             </div>
             <div class="footer-wordmark">
