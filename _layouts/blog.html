@@ -4,20 +4,22 @@ layout: default
 <article class="section post">
     <div class="wrapper wrapper-narrow">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/blog/">Blog</a> /</nav>
-        <h1 class="headline">{{ page.title }}</h1>
+        <h1 class="headline" data-editable="text" data-prop="title">{{ page.title }}</h1>
         <div class="article-meta">
             <img src="/assets/images/ed-thumb.jpg" alt="" width="40" height="40">
             <strong>Ed Stennett</strong>
-            <span>{{ page.date | date: "%-d %B %Y" }}{% if page.duration %} &middot; {{ page.duration }}{% endif %}</span>
+            <span>Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.last_modified_at %} &middot; Last updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif %}{% if page.duration.size > 0 %} &middot; {{ page.duration }}{% endif %}</span>
         </div>
-        {%- if page.feature_video_url -%}
+        <p class="archive-note">I wrote this in {{ page.date | date: "%Y" }}, when I was a product designer at Seenit. I’m now Head of Growth at Nomio. I’ve left the post as I wrote it.</p>
+        {%- if page.feature_video_url.size > 0 -%}
             <iframe class="larger-video" src="{{ page.feature_video_url }}" title="{{ page.title }}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        {%- elsif page.image -%}
-            <img class="article-hero" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}">
+        {%- elsif page.image.size > 0 -%}
+            <img class="article-hero" data-editable="image" data-prop-src="image" data-prop-alt="image_alt" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}"{% if page.image_width != blank and page.image_height != blank %} width="{{ page.image_width }}" height="{{ page.image_height }}"{% endif %} fetchpriority="high">
         {%- endif -%}
-        <div class="prose">
+        <div class="prose" data-editable="text" data-prop="@content">
             {{ content }}
         </div>
+        {% include author-bio.html %}
     </div>
 </article>
 

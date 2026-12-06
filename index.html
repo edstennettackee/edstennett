@@ -4,102 +4,53 @@ description: 'Ed Stennett is a hands-on head of growth based in London, with 13 
 image: /assets/images/og-main.png
 sun_colour: '#fa8e92'
 sky_colour: '#243f4f'
-first_panels:
-    -
-        panel_text_section:
-            -
-                overline: Brand
-            -
-                header: I build brands from scratch
-            -
-                panel_text_html: >-
-                    <p>I started out as a designer. I led the Seenit rebrand in 2020 and created the Tusk identity, which ran from the logo to bus shelter ads.</p>
-            -
-                label: See the Seenit rebrand
-                link: /portfolio/seenit-rebrand/
-                new_tab: false
-        panel_content_section:
-            -
-                shape: circles
-                image_subtext:
-    -
-        panel_text_section:
-            -
-                overline: Websites
-            -
-                header: I design and build websites
-            -
-                panel_text_html: >-
-                    <p>I do the design and the build myself. I rebuilt the 300-page Nomio site on Astro and CloudCannon in two and a half days, using AI agents in Cursor and Claude Code.</p>
-            -
-                label: Read the case study
-                link: /portfolio/nomio-website/
-                new_tab: false
-        panel_content_section:
-            -
-                shape: squares
-                image_subtext:
-    -
-        panel_text_section:
-            -
-                overline: Positioning
-            -
-                header: I work out how to explain a product
-            -
-                panel_text_html: >-
-                    <p>I decide who a product is for and write the messaging that sells it. I positioned Nomio as the contract data layer for in-house legal teams, and I took Seenit Stellar to market.</p>
-            -
-                label: See the Stellar launch
-                link: /portfolio/seenit-stellar-gtm/
-                new_tab: false
-        panel_content_section:
-            -
-                shape: triangle
-                image_subtext:
-    -
-        panel_text_section:
-            -
-                overline: Content
-            -
-                header: I turn interviews into research reports
-            -
-                panel_text_html: >-
-                    <p>I interview people and write up what they tell me. For two Nomio reports on legal AI I spoke to 53 in-house lawyers and legal operations people.</p>
-            -
-                label: Read the case study
-                link: /portfolio/nomio-research-reports/
-                new_tab: false
-        panel_content_section:
-            -
-                shape: arch
-                image_subtext:
-    -
-        panel_text_section:
-            -
-                overline: Events
-            -
-                header: I plan and host events
-            -
-                panel_text_html: >-
-                    <p>I set the topic, brief the speakers, and host on the day. I ran 17 events for Nomio in 2026, including breakfasts, dinners, partner panels, and webinars.</p>
-            -
-                label: Read the case study
-                link: /portfolio/nomio-events/
-                new_tab: false
-        panel_content_section:
-            -
-                shape: trio
-                image_subtext:
+lead: I have 13 years of marketing experience, specialising in brand, websites, positioning, and content. I currently lead the go-to-market team at [Nomio](https://nomio.com).
+panels:
+  - overline: Brand
+    header: I build brands from scratch
+    text: I started out as a designer. I led the Seenit rebrand in 2020 and created the Tusk identity, which ran from the logo to bus shelter ads.
+    button_label: See the Seenit rebrand
+    button_link: /portfolio/seenit-rebrand/
+    new_tab: false
+    shape: circles
+  - overline: Websites
+    header: I design and build websites
+    text: I do the design and the build myself. I rebuilt the 300-page Nomio site on Astro and CloudCannon in two and a half days, using AI agents in Cursor and Claude Code.
+    button_label: Read the case study
+    button_link: /portfolio/nomio-website/
+    new_tab: false
+    shape: squares
+  - overline: Positioning
+    header: I work out how to explain a product
+    text: I decide who a product is for and write the messaging that sells it. I positioned Nomio as the contract data layer for in-house legal teams, and I took Seenit Stellar to market.
+    button_label: See the Stellar launch
+    button_link: /portfolio/seenit-stellar-gtm/
+    new_tab: false
+    shape: triangle
+  - overline: Content
+    header: I turn interviews into research reports
+    text: I interview people and write up what they tell me. For two Nomio reports on legal AI I spoke to 53 in-house lawyers and legal operations people.
+    button_label: Read the case study
+    button_link: /portfolio/nomio-research-reports/
+    new_tab: false
+    shape: arch
+  - overline: Events
+    header: I plan and host events
+    text: I set the topic, brief the speakers, and host on the day. I ran 17 events for Nomio in 2026, including breakfasts, dinners, partner panels, and webinars.
+    button_label: Read the case study
+    button_link: /portfolio/nomio-events/
+    new_tab: false
+    shape: trio
 ---
 <section class="hero hero-full">
     {% include sunburst.html %}
     <div class="wrapper">
         <div class="stack">
             <h1 class="headline">A <span class="follow-trigger" data-follow="hands-on-note" tabindex="0" aria-describedby="hands-on-note">hands-on<sup aria-hidden="true">*</sup></span> head of growth based in London</h1>
-            <p class="lead editable">I have 13 years of marketing experience, specialising in brand, websites, positioning, and content. I currently lead the go-to-market team at <a href="https://nomio.com" target="_blank" rel="noopener">Nomio</a>.</p>
+            <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' }}</div>
             <div class="flex flex-wrap gap-3 mt-6">
-                <a class="btn btn-primary editable" href="/portfolio/">Explore portfolio</a>
-                <a class="btn editable" href="/about/">About me</a>
+                <a class="btn btn-primary" href="/portfolio/">Explore portfolio</a>
+                <a class="btn" href="/about/">About me</a>
             </div>
         </div>
     </div>
@@ -114,6 +65,6 @@ first_panels:
 
 <section class="section">
     <div class="wrapper">
-        {% include panels.html panels=page.first_panels %}
+        {% include panels.html panels=page.panels %}
     </div>
 </section>

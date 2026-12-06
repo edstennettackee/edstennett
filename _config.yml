@@ -1,9 +1,10 @@
-# Site settings
+# Jekyll settings. CloudCannon settings (collections, inputs, editors) live in
+# cloudcannon.config.yml and .cloudcannon/schemas/.
 
 title: Ed Stennett
 future: true
 description: I’m Head of Growth at Nomio, the contract data layer for in-house legal teams. I lead go-to-market, from positioning and the website to research reports and events. Before Nomio I spent almost 7 years at Seenit.
-baseurl: "" 
+baseurl: ""
 url: "https://edstennett.com"
 
 # SEO (jekyll-seo-tag): author and Person entity.
@@ -21,7 +22,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 
-# Exclude from processing.
+# Keep these files out of the published site.
 exclude:
   - .sass-cache/
   - .jekyll-cache/
@@ -33,6 +34,8 @@ exclude:
   - LICENSE
   - README.md
   - LINKEDIN.md
+  - CLAUDE.md
+  - cloudcannon.config.yml
   - vendor
 
 permalink: /blog/:categories/:title/
@@ -53,134 +56,24 @@ defaults:
       path: ""
     values:
       layout: "default"
-      _content_type: "site-page"
-      image:  
-      _options:
-        image: 
-          uploads_dir: "/assets/images/"
   -
     scope:
       path: ""
       type: "posts"
     values:
       layout: "blog"
-      _content_type: "blog-post"
-      _options:
-        image: 
-          uploads_dir: "/assets/images/blog/"
-        content:
-          uploads_dir: "/assets/images/blog/"
-          styles: /assets/css/editor.css
-          format: p h2 h3 h4 h5 h6 pre div
-          bold: true
-          italic: true
-          underline: true
-          strike: true
-          link: true
-          code: true
-          blockquote: true
-          numberedlist: true
-          bulletedlist: true
-          image: true
-          embed: true
-          left: txt-left
-          center: txt-center
   -
     scope:
       path: ""
       type: "portfolio"
     values:
-      _content_type: "blog-post"
       layout: "portfolio"
       seo:
         type: CreativeWork
-      _options:
-        image: 
-          uploads_dir: "/assets/images/portfolio/"
-        content:
-          uploads_dir: "/assets/images/portfolio/"
-          styles: /assets/css/editor.css
-          format: p h2 h3 h4 h5 h6 pre div
-          bold: true
-          italic: true
-          underline: true
-          strike: true
-          link: true
-          code: true
-          blockquote: true
-          numberedlist: true
-          bulletedlist: true
-          image: true
-          embed: true
-          left: txt-left
-          center: txt-center
   -
     scope:
       path: ""
       type: "legal"
     values:
       layout: "legal_page"
-      _content_type: "site-page"
-      sitemap: false      
-
-
-# ****** Start of CloudCannon Settings ******
-
-cloudcannon:
-  data: true
-
-_array_structures:
-  sub_columns:
-    style: modal
-    values:
-      - label: Submenu
-        icon: list
-        value:
-          heading:
-          links:
-            - label:
-              url:
-              new_tab: false
-          social_icons: false
-      - label: Latest Customer Videos
-        icon: videocam
-        value:
-          latest_customer_videos: true
-        
-# Input options
-
-seenit_colours:
-  'brand': Brand
-  'white': White
-  'wash' : Wash
-  'dark-blue': Dark Blue
-  'light-blue': Light Blue
-  'dark-pink': Dark Pink
-  'light-pink': Light Pink
-  'light-purple': Light Purple
-  'dark-purple': Dark Purple
-  'dark-yellow': Dark Yellow
-  'light-yellow': Light Yellow
-  'dark-orange': Dark Orange
-  'light-orange': Light Orange
-  'dark-green': Dark Green
-  'light-green': Light Green
-  'dark-navy': Dark Navy
-  'light-navy': Light Navy
-
-logo_colours:
-  'colour': Colour
-  'dark': Dark
-  'light': Light
-
-# Comments
-
-_comments:
-  permalink: DON'T CHANGE UNLESS YOU KNOW WHAT YOU'RE DOING!
-  panel_text_section: You must only have one of each type
-  panel_content_section: You must only have one item
-  tab_content_section: You must only have one item
-  feature_video_url: Display a video at the top of the post instead of the image
-  service_cards: Maximum 3 - any over 3 won't be used
-  
-# ****** End of CloudCannon Settings ******
+      sitemap: false

@@ -1,0 +1,22 @@
+{%- comment -%}
+  The one Person entity for the whole site, used on the homepage and the About page.
+  The @id lets other markup (ProfilePage, FAQPage) point at it instead of repeating it.
+  Update the role and employer here when they change, and in _data/cv.yml.
+{%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ site.url | append: "/#person" | jsonify }},
+  "name": "Ed Stennett",
+  "url": {{ site.url | append: "/" | jsonify }},
+  "image": {{ site.url | append: "/assets/images/ed.jpg" | jsonify }},
+  "jobTitle": "Head of Growth",
+  "description": {{ site.description | jsonify }},
+  "worksFor": { "@type": "Organization", "name": "Nomio", "url": "https://nomio.com" },
+  "alumniOf": [{ "@type": "Organization", "name": "Seenit" }],
+  "homeLocation": { "@type": "Place", "name": "London, UK" },
+  "knowsAbout": ["Go-to-market", "Product marketing", "Brand design", "Positioning and messaging", "Website design and build", "Research reports", "Events for in-house legal teams"]{% if site.social.links.size > 0 %},
+  "sameAs": {{ site.social.links | jsonify }}{% endif %}
+}
+</script>

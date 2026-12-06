@@ -3,9 +3,9 @@ layout: default
 ---
 <article class="section">
     <div class="wrapper wrapper-narrow">
-        <h1 class="headline">{{ page.title }}</h1>
+        <h1 class="headline" data-editable="text" data-prop="title">{{ page.title }}</h1>
         <p class="text-muted mb-6">Last updated: {{ page.date | date: "%-d %B %Y" }}</p>
-        <div class="prose">
+        <div class="prose" data-editable="text" data-prop="@content">
             {{ content }}
         </div>
     </div>

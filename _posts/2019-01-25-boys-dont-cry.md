@@ -4,6 +4,9 @@ description: 'I went to the gym on a Wednesday after work. I did shoulders. I’
 tags:
 - Personal
 date:   2019-01-25 08:20:00 +0000
+last_modified_at: 2026-12-05
+image_width: 800
+image_height: 800
 image: /assets/images/blog/25-01-19-boys-dont-cry.jpg
 duration: 3 min read
 ---

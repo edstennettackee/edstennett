@@ -3,6 +3,9 @@ title: Seenit Stellar go-to-market
 description: 'I led on the GTM for our new product codenamed Seenit Stellar, from competitive analysis and research to landing page design and messaging frameworks.'
 image: /assets/images/portfolio/stellar-access-big.png
 date: 2020-05-15
+last_modified_at: 2026-12-05
+image_width: 1200
+image_height: 885
 company: Seenit
 ---
 

@@ -3,6 +3,9 @@ title: Taking the Seenit capture app to market
 description: 'I worked on the update of Seenit’s iOS and Android capture apps. Working in a small product team, we used the Double Diamond design process.'
 image: /assets/images/portfolio/seenit-app-mockup.jpg
 date: 2018-04-11
+last_modified_at: 2026-12-05
+image_width: 2000
+image_height: 1333
 company: Seenit
 ---
 

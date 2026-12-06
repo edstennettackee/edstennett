@@ -1,16 +1,21 @@
 ---
 title: Blog
+seo_title: 'Blog: design, product, and storytelling'
 description: >-
-    Articles and notes from Ed Stennett on design, product, and marketing.
+    Posts on UI design, colour, logo design, passwords, and storytelling,
+    written in 2018 and 2019 when I was a product designer at Seenit.
 image: /assets/images/og-blog.png
 permalink: /blog/
 accent_colour: '#7a5a9e'
+headline: Some of my thoughts
+lead: Posts I wrote in 2018 and 2019, when I was a product designer at Seenit. They cover UI design, colour, logo design, and storytelling.
 ---
 <section class="hero">
     {% include sunburst.html %}
     <div class="wrapper">
         <div class="stack">
-            <h1 class="headline editable">Some of my thoughts</h1>
+            <h1 class="headline" data-editable="text" data-prop="headline">{{ page.headline }}</h1>
+            <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify }}</div>
         </div>
     </div>
     {% include waves.html %}

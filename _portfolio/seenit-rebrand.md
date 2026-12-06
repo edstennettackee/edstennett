@@ -3,6 +3,10 @@ title: Creating an all-new brand
 description: 'I led the Seenit rebrand that went live in May 2020. The launch saw an immediate increase in traffic, MQLs, SQLs, and pipeline.'
 image: /assets/images/portfolio/mockup-1.jpg
 date: 2020-05-01
+last_modified_at: 2026-12-05
+image_width: 2500
+image_height: 1669
+seo_title: 'Seenit rebrand: creating an all-new brand'
 company: Seenit
 ---
 

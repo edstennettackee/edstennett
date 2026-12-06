@@ -1,0 +1,47 @@
+{%- comment -%}
+    Questions and answers for the About page, with ProfilePage and FAQPage structured data.
+    The answers live in _data/cv.yml under faq, so edit them there.
+    Each answer should work on its own, without the rest of the page around it.
+{%- endcomment -%}
+{%- assign cv = site.data.cv -%}
+<section class="cv-section" aria-labelledby="cv-faq">
+    <h2 class="cv-label" id="cv-faq">Questions about Ed Stennett</h2>
+    <div class="cv-faq">
+        {%- for item in cv.faq -%}
+            <div>
+                <h3>{{ item.question }}</h3>
+                <p>{{ item.answer }}</p>
+            </div>
+        {%- endfor -%}
+    </div>
+    {%- if page.last_modified_at -%}
+        <p class="meta mt-6">Last updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time></p>
+    {%- endif -%}
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": {{ site.url | append: "/about/#profile" | jsonify }},
+      "url": {{ site.url | append: "/about/" | jsonify }},
+      "name": "About Ed Stennett",
+      "dateModified": {{ page.last_modified_at | default: site.time | date_to_xmlschema | jsonify }},
+      "mainEntity": { "@id": {{ site.url | append: "/#person" | jsonify }} }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for item in cv.faq %}
+        {
+          "@type": "Question",
+          "name": {{ item.question | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | jsonify }} }
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+  ]
+}
+</script>

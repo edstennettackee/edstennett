@@ -4,6 +4,9 @@ description: 'I run Nomio’s events for senior in-house lawyers. In 2026 that m
 image: /assets/images/portfolio/nomio-events-breakfast-correm.jpg
 image_alt: A Nomio breakfast for in-house lawyers at The Ivy Soho Brasserie
 date: 2026-12-04 10:00:00
+last_modified_at: 2026-12-05
+image_width: 1200
+image_height: 900
 company: Nomio
 ---
 

@@ -1,18 +1,18 @@
 {%- if include.resource.path contains '_posts' -%}
     {%- assign type = 'Blog' -%}
-{%- elsif include.resource.company -%}
+{%- elsif include.resource.company.size > 0 -%}
     {%- assign type = include.resource.company -%}
 {%- endif -%}
 <article class="post-card">
-    {%- if include.resource.image -%}
+    {%- if include.resource.image.size > 0 -%}
         <div class="thumb">
             <img src="{{ include.resource.image }}" alt="" loading="lazy">
         </div>
     {%- endif -%}
     <div class="text">
-        <p class="meta">{% if type %}{{ type }} &middot; {% endif %}{{ include.resource.date | date: "%-d %b %Y" }}{% if include.resource.duration %} &middot; {{ include.resource.duration }}{% endif %}</p>
+        <p class="meta">{% if type %}{{ type }} &middot; {% endif %}{{ include.resource.date | date: "%-d %b %Y" }}{% if include.resource.duration.size > 0 %} &middot; {{ include.resource.duration }}{% endif %}</p>
         <h3><a href="{{ include.resource.url }}">{{ include.resource.title }}</a></h3>
-        {%- if include.resource.description -%}
+        {%- if include.resource.description.size > 0 -%}
             <p>{{ include.resource.description | strip | truncatewords: 28, '…' }}</p>
         {%- endif -%}
         <span class="more" aria-hidden="true">Read more</span>

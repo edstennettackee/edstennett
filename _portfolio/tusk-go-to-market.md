@@ -6,6 +6,9 @@ description: >-
   company
 image: /assets/images/portfolio/18-07-18-tusk-cooking.jpg
 date: 2018-07-18
+last_modified_at: 2026-12-05
+image_width: 2000
+image_height: 1336
 company: Tusk Tasks
 ---
 

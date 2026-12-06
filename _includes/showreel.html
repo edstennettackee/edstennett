@@ -2,12 +2,12 @@
 <section class="section">
     <div class="wrapper">
         <div class="max-w-2xl mx-auto text-center stack">
-            <p class="overline editable">All in all</p>
-            <h2 class="editable">Watch my showreel</h2>
-            <p class="lead editable">I’ve put together a short showreel with some select pieces of work.</p>
+            <p class="overline" data-editable="text" data-prop="showreel.overline">{{ page.showreel.overline }}</p>
+            <h2 data-editable="text" data-prop="showreel.title">{{ page.showreel.title }}</h2>
+            <div class="lead" data-editable="text" data-prop="showreel.text">{{ page.showreel.text | markdownify }}</div>
         </div>
         <div class="mt-8 max-w-4xl mx-auto">
-            <a class="play-video play-rings" href="https://www.youtube.com/embed/n6bUE4ASjtc" aria-label="Play showreel">
+            <a class="play-video play-rings" href="{{ page.showreel.video_url }}" aria-label="Play showreel">
                 {%- comment -%}
                     A play button inside four rings. The rings are drawn as plain circles here.
                     assets/js/site.js makes them ripple, the way the hero’s waves do.

@@ -4,6 +4,10 @@ description: 'I interviewed 53 in-house lawyers and legal operations people for 
 image: /assets/images/portfolio/nomio-report-ready-or-not.jpg
 image_alt: Cover of the Ready or Not? report
 date: 2026-12-04 11:00:00
+last_modified_at: 2026-12-05
+image_width: 1600
+image_height: 727
+seo_title: Three Nomio research reports on legal AI
 company: Nomio
 ---
 

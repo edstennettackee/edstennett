@@ -4,6 +4,10 @@ description: 'Three common user problems that product teams face globally, using
 tags:
   - Product
 date: 2018-02-22 12:30:00
+last_modified_at: 2026-12-05
+image_width: 1000
+image_height: 667
+seo_title: Three problems product teams face with users
 image: /assets/images/blog/22-02-18-hero.jpg
 duration: 10 min read
 ---
@@ -23,7 +27,7 @@ At the time Facebook had 175 million active users. To date, Facebook has just su
 
 Several years before this, eBay had a similar problem as they looked to follow in the footsteps of Google and clean up their image, going from a sunset yellow background to white.
 
-<div align="center"><img class="img-fluid" alt="ebay yellow" src="{{site.baseurl}}/assets/images/blog/22-02-18-ebay.jpg" /></div>
+<div align="center"><img class="img-fluid" alt="ebay yellow" src="{{site.baseurl}}/assets/images/blog/22-02-18-ebay.jpg" width="450" height="347" /></div>
 
 Overnight, the yellow was gone and was replaced by a white background. The result; eBay received thousands upon thousands of complaints, hate letters, support tickets, emails and phone calls against the change. For what was perceived by eBay as a very simple, low risk change, turned out to be a nightmare. The yellow background returned and peace was restored.
 

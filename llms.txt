@@ -1,23 +1,35 @@
+---
+layout: null
+sitemap: false
+---
 # Ed Stennett
 
-> Personal site of Ed Stennett, Head of Growth at Nomio, the contract data layer for in-house legal teams. He leads go-to-market there. Previously he spent almost seven years at Seenit, a London SaaS startup, where he went from designer to Head of Marketing.
+> Ed Stennett is Head of Growth at Nomio, the contract data layer for in-house legal teams. He leads go-to-market there, from positioning and the website to research reports and events. He has 13 years of marketing experience in brand, websites, positioning, and content, and is based in London. Before Nomio he spent almost seven years at Seenit, a video SaaS startup, where he went from designer to Head of Marketing.
+
+## Key facts
+
+- Role: Head of Growth at Nomio (since August 2025). Joined Nomio as a consultant in November 2023.
+- Experience: 13 years in marketing. Specialises in brand, websites, positioning, and content.
+- Previously: Head of Marketing at Seenit (2017 to 2024). Before that, ACHiiVE (2014 to 2017), latterly as Creative Director.
+- Contact: hello@edstennett.com or [LinkedIn](https://www.linkedin.com/in/ed-stennett/).
+- Last updated: {{ site.time | date: "%-d %B %Y" }}.
 
 ## Case studies
+{% assign case_studies = site.portfolio | sort: "date" | reverse %}
+{% for item in case_studies %}
+- [{{ item.title }}]({{ site.url }}{{ item.url }}): {{ item.description | strip | replace: "
+", " " }} ({{ item.company }}, {{ item.date | date: "%B %Y" }})
+{%- endfor %}
 
-- [Rebuilding the Nomio website in two and a half days](https://edstennett.com/portfolio/nomio-website/): Moving nomio.com from Webflow to Astro and CloudCannon with AI agents.
-- [Interviewing in-house legal teams for three research reports](https://edstennett.com/portfolio/nomio-research-reports/): The interviews behind Ready or Not? and Now What?, Nomio’s reports on legal AI.
-- [Running an event series for in-house lawyers](https://edstennett.com/portfolio/nomio-events/): 17 breakfasts, dinners, panels, and webinars for Nomio in 2026.
-- [Creating an all-new brand](https://edstennett.com/portfolio/seenit-rebrand/): Leading the Seenit rebrand that went live in May 2020.
-- [Seenit Stellar go-to-market](https://edstennett.com/portfolio/seenit-stellar-gtm/): Go-to-market for Seenit’s new product, from competitive analysis to messaging.
-- [Seenit website](https://edstennett.com/portfolio/seenit-website/): Design, build, and CRO for the new Seenit marketing site.
-- [Migrating from Salesforce to HubSpot](https://edstennett.com/portfolio/crm-migration/): Moving every team in the company to a new CRM.
-- [Taking the Seenit capture app to market](https://edstennett.com/portfolio/seenit-app-go-to-market/): iOS and Android app update using the Double Diamond process.
-- [Tusk Tasks go-to-market](https://edstennett.com/portfolio/tusk-go-to-market/): Brand, product design, and marketing for a startup built in spare time.
-- [Launching the uWork brand and product](https://edstennett.com/portfolio/building-a-brand-from-scratch/): The first brand and product work for uWork, later Tusk.
+## About
 
-## Other
+- [About Ed Stennett]({{ site.url }}/about/): CV with career history, key projects, writing, speaking, and answers to common questions.
+- [Contact]({{ site.url }}/contact/): Email and contact form.
 
-- [About](https://edstennett.com/about/): CV with career history, key projects, writing, and talks.
-- [LinkedIn](https://www.linkedin.com/in/ed-stennett/)
-- [Blog](https://edstennett.com/blog/): Posts on design, product, and storytelling from 2018 and 2019.
-- [Contact](https://edstennett.com/contact/): hello@edstennett.com
+## Blog
+
+Posts Ed wrote in 2018 and 2019 as a product designer at Seenit. They are kept as originally written.
+{% for post in site.posts %}{% unless post.sitemap == false %}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description | strip | replace: "
+", " " | truncatewords: 30 }}
+{%- endunless %}{% endfor %}

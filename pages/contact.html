@@ -1,18 +1,20 @@
 ---
 title: Contact
 description: >-
-  I’m not actively looking to take on new clients, but I will consider every
-  brief sent my way.
+  Get in touch with Ed Stennett about go-to-market, brand, or building websites
+  with AI agents. Email hello@edstennett.com or use the form.
 image: /assets/images/og-contact.png
 permalink: /contact/
 accent_colour: '#4f6fa8'
+headline: Drop me a line
+lead: I’m not actively looking to take on new clients, but I will consider every brief sent my way.
 ---
 <section class="hero">
     {% include sunburst.html %}
     <div class="wrapper">
         <div class="stack">
-            <h1 class="headline editable">Drop me a line</h1>
-            <p class="lead editable">I’m not actively looking to take on new clients, but I will consider every brief sent my way.</p>
+            <h1 class="headline" data-editable="text" data-prop="headline">{{ page.headline }}</h1>
+            <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify }}</div>
             <p class="lead"><a href="mailto:hello@edstennett.com">hello@edstennett.com</a></p>
         </div>
     </div>

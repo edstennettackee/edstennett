@@ -14,6 +14,12 @@ profile:
 details:
   - label: Role
     value: Head of Growth, Nomio
+  - label: Experience
+    value: 13 years in marketing
+  - label: Specialisms
+    value: Brand, websites, positioning, and content
+  - label: Previously
+    value: Head of Marketing, Seenit (2017 to 2024)
   - label: Based
     value: London, UK
   - label: Email
@@ -144,3 +150,30 @@ speaking:
     meta: Webinar host, November 2026
   - label: 'Ready or Not? How to actually embed legal AI'
     meta: Webinar host, October 2026
+
+# Each answer should make sense on its own. They feed the Questions section on
+# the About page and its FAQ structured data, so keep them factual.
+faq:
+  - question: Who is Ed Stennett?
+    answer: >-
+      Ed Stennett is Head of Growth at Nomio, the contract data layer for
+      in-house legal teams. He leads go-to-market, from positioning and the
+      website to research reports and events. He has 13 years of marketing
+      experience and is based in London.
+  - question: What did Ed Stennett do before Nomio?
+    answer: >-
+      He spent almost seven years at Seenit, a video SaaS startup, from August
+      2017 to April 2024. He joined as a product and marketing designer and
+      left as Head of Marketing. At Seenit he led the 2020 rebrand and moved
+      the company from Salesforce to HubSpot. Before that he worked at ACHiiVE,
+      a Winchester agency, from 2014 to 2017.
+  - question: What has Ed Stennett built at Nomio?
+    answer: >-
+      He rebuilt nomio.com on Astro and CloudCannon in two and a half days
+      using AI agents, wrote three research reports from interviews with
+      in-house legal teams, and ran 17 breakfasts, dinners, panels, and
+      webinars in 2026.
+  - question: How can I contact Ed Stennett?
+    answer: >-
+      Email hello@edstennett.com, use the form on the contact page, or message
+      him on LinkedIn at linkedin.com/in/ed-stennett.

@@ -5,11 +5,12 @@ layout: default
     {% include sunburst.html %}
     <div class="wrapper">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/portfolio/">Portfolio</a> /</nav>
-        {%- if page.company -%}
+        {%- if page.company.size > 0 -%}
             <p class="overline">{{ page.company }}</p>
         {%- endif -%}
-        <h1 class="headline">{{ page.title }}</h1>
-        <p class="lead">{{ page.description }}</p>
+        <h1 class="headline" data-editable="text" data-prop="title">{{ page.title }}</h1>
+        <p class="lead" data-editable="text" data-prop="description">{{ page.description }}</p>
+        <p class="meta article-dates">Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.last_modified_at %} &middot; Last updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif %}</p>
         <p class="mt-6"><a class="btn btn-primary" href="#read-more">Read more</a></p>
     </div>
     {% include waves.html %}
@@ -17,12 +18,13 @@ layout: default
 
 <article class="section-sm post" id="read-more">
     <div class="wrapper wrapper-narrow">
-        {%- if page.image -%}
-            <img class="article-hero" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}">
+        {%- if page.image.size > 0 -%}
+            <img class="article-hero" data-editable="image" data-prop-src="image" data-prop-alt="image_alt" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}"{% if page.image_width != blank and page.image_height != blank %} width="{{ page.image_width }}" height="{{ page.image_height }}"{% endif %} fetchpriority="high">
         {%- endif -%}
-        <div class="prose">
+        <div class="prose" data-editable="text" data-prop="@content">
             {{ content }}
         </div>
+        {% include author-bio.html %}
     </div>
 </article>
 

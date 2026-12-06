@@ -4,6 +4,10 @@ description: 'I moved nomio.com from Webflow to Astro and CloudCannon, with AI a
 image: /assets/images/portfolio/nomio-website-home.jpg
 image_alt: The Nomio homepage after the rebuild
 date: 2026-12-04 12:00:00
+last_modified_at: 2026-12-05
+image_width: 1600
+image_height: 883
+seo_title: Rebuilding the Nomio website in 2.5 days
 company: Nomio
 ---
 

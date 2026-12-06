@@ -1,10 +1,16 @@
 ---
 title: About
+seo_title: 'About Ed Stennett: Head of Growth at Nomio'
 description: >-
     Ed Stennett’s CV. Head of Growth at Nomio, previously Head of Marketing at
     Seenit. Career history, key projects, writing, and talks.
 image: /assets/images/og-main.png
 permalink: /about/
+last_modified_at: 2026-12-06
+headline: Ed Stennett
+lead: Head of Growth at Nomio. I lead go-to-market, and I still design and build most of it myself.
+cta_heading: Want to talk?
+cta_text: Get in touch if you’d like to talk about go-to-market or building websites with AI agents.
 ---
 {%- comment -%}
     A living CV. The content comes from _data/cv.yml, so update that file
@@ -17,8 +23,8 @@ permalink: /about/
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div class="stack">
                 <p class="overline">About</p>
-                <h1 class="headline">Ed Stennett</h1>
-                <p class="lead">Head of Growth at Nomio. I lead go-to-market, and I still design and build most of it myself.</p>
+                <h1 class="headline" data-editable="text" data-prop="headline">{{ page.headline }}</h1>
+                <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify }}</div>
                 <div class="flex flex-wrap gap-3 mt-6">
                     <a class="btn btn-primary" href="#experience">Read my CV</a>
                     <a class="btn" href="https://www.linkedin.com/in/ed-stennett/" target="_blank" rel="noopener me">LinkedIn</a>
@@ -135,6 +141,8 @@ permalink: /about/
                     </ul>
                     <p class="mt-6"><a class="btn" href="/portfolio/nomio-events/">See the event series</a></p>
                 </section>
+
+                {% include about-faq.html %}
             </div>
 
         </div>
@@ -145,8 +153,8 @@ permalink: /about/
 <section class="section">
     <div class="wrapper">
         <div class="max-w-2xl stack">
-            <h2>Want to talk?</h2>
-            <p class="lead">Get in touch if you’d like to talk about go-to-market or building websites with AI agents.</p>
+            <h2 data-editable="text" data-prop="cta_heading">{{ page.cta_heading }}</h2>
+            <div class="lead" data-editable="text" data-prop="cta_text">{{ page.cta_text | markdownify }}</div>
             <div class="flex flex-wrap gap-3 mt-6">
                 <a class="btn btn-primary" href="/contact/">Get in touch</a>
                 <a class="btn" href="/portfolio/">Explore portfolio</a>

@@ -5,6 +5,9 @@ description: >-
   all teams in one place and simplify our processes.
 image: /assets/images/portfolio/crm_migration-complete.png
 date: 2021-01-01
+last_modified_at: 2026-12-05
+image_width: 2262
+image_height: 1170
 company: Seenit
 ---
 

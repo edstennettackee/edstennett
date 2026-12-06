@@ -1,10 +1,12 @@
-# CloudCannon global configuration.
+# CloudCannon configuration.
 # Reference: https://cloudcannon.com/documentation/articles/configuration-file-reference/
 #
-# This file replaces the legacy CloudCannon keys that used to live in _config.yml
-# (cloudcannon, _options, _comments, _array_structures, _content_type) and the
-# per-collection _defaults.md files (now in .cloudcannon/schemas/).
 # Keep Jekyll settings in _config.yml and CloudCannon settings here.
+# New-file templates live in .cloudcannon/schemas/.
+#
+# The Visual Editor works through editable regions in the layouts (data-editable
+# and data-prop attributes). Every region reads from front matter, the Markdown
+# body (@content), or a data file, so editors never touch HTML.
 
 timezone: Europe/London
 
@@ -14,81 +16,13 @@ paths:
 markdown:
   engine: kramdown
 
-# Collections --------------------------------------------------------------
-
-collections_config:
-  pages:
-    path: ""
-    glob:
-      - index.html
-      - 404.html
-      - pages/*.html
-    name: Pages
-    icon: wysiwyg
-    url: /[slug]/
-    _enabled_editors:
-      - visual
-      - source
-  posts:
-    path: _posts
-    glob:
-      - "!_defaults.md"
-    name: Blog posts
-    singular_name: Blog post
-    icon: post_add
-    url: /blog/[slug]/
-    sort:
-      key: date
-      order: descending
-    paths:
-      uploads: /assets/images/blog/
-    create:
-      path: "[relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}.[ext]"
-    schemas:
-      default:
-        path: .cloudcannon/schemas/post.md
-        name: Blog post
-        icon: post_add
-  portfolio:
-    path: _portfolio
-    name: Portfolio
-    singular_name: Portfolio item
-    icon: work
-    url: /portfolio/[slug]/
-    paths:
-      uploads: /assets/images/portfolio/
-    create:
-      path: "[relative_base_path]/{title|slugify}.[ext]"
-    schemas:
-      default:
-        path: .cloudcannon/schemas/portfolio.md
-        name: Portfolio item
-        icon: work
-  legal:
-    path: _legal
-    name: Legal
-    singular_name: Legal document
-    icon: gavel
-    url: /legal/[slug]/
-    schemas:
-      default:
-        path: .cloudcannon/schemas/legal.md
-        name: Legal document
-        icon: gavel
-  data:
-    path: _data
-    name: Data
-    icon: database
-    disable_url: true
-    disable_add: true
-    _enabled_editors:
-      - data
-
-# Rich text editor ---------------------------------------------------------
-# Applies to every Markdown "content" editor (posts, portfolio, legal).
+# Rich text editors ---------------------------------------------------------
+# content is the Content Editor (posts, portfolio, legal). text and block are
+# the editable regions in the Visual Editor. block covers the article body.
+# Posts and portfolio items add their own upload folders further down.
 
 _editables:
-  content:
+  content: &rich_text
     format: p h2 h3 h4 h5 h6 pre div
     bold: true
     italic: true
@@ -103,56 +37,525 @@ _editables:
     embed: true
     left: txt-left
     center: txt-center
+    styles: /assets/css/editor.css
+  block: *rich_text
+  text:
+    bold: true
+    italic: true
+    link: true
 
-# Inputs -------------------------------------------------------------------
+# Sidebar -------------------------------------------------------------------
 
-_inputs:
-  image:
-    type: image
-    comment: Used for the social share image and as the header image.
-  date:
-    type: datetime
-  description:
-    type: textarea
-    comment: Shown in search results and social shares.
-  duration:
-    comment: For example, "3 min read".
-  permalink:
-    comment: DON'T CHANGE UNLESS YOU KNOW WHAT YOU'RE DOING!
-  panel_text_section:
-    comment: You must only have one of each type
-  panel_content_section:
-    comment: You must only have one item
-  shape:
-    type: select
-    comment: An abstract graphic to show instead of an image.
-    options:
-      values:
-        - circles
-        - triangle
-        - squares
-        - arch
-        - trio
-  tab_content_section:
-    comment: You must only have one item
-  feature_video_url:
-    comment: Display a video at the top of the post instead of the image
-  service_cards:
-    comment: Maximum 3. Any over 3 won't be used.
+collection_groups:
+  - heading: Content
+    collections:
+      - pages
+      - posts
+      - portfolio
+  - heading: Site
+    collections:
+      - legal
+      - data
 
-# Structures ---------------------------------------------------------------
-# Used by the navigation data file (_data/navigation.yml).
+# Collections ---------------------------------------------------------------
 
-_structures:
-  sub_columns:
-    style: modal
-    values:
-      - label: Submenu
-        icon: list
-        value:
-          heading:
-          links:
-            - label:
+collections_config:
+  pages:
+    path: ""
+    glob:
+      - index.html
+      - 404.html
+      - pages/*.html
+    name: Pages
+    singular_name: Page
+    icon: wysiwyg
+    description: The homepage, About, Blog, Portfolio, and Contact pages. Edit the text in the Visual Editor.
+    # Pages are built from HTML layouts, so new ones are added in code.
+    disable_add: true
+    disable_add_folder: true
+    # The Content Editor would show raw HTML and Liquid. Use the Visual Editor,
+    # or the Data Editor for the fields in the sidebar.
+    _enabled_editors:
+      - visual
+      - data
+    preview:
+      text:
+        - key: title
+      subtext:
+        - key: description
+    _inputs:
+      headline:
+        type: text
+        comment: The main heading at the top of the page.
+      lead:
+        type: markdown
+        comment: The larger paragraph under the heading.
+        options:
+          bold: true
+          italic: true
+          link: true
+      button_label:
+        type: text
+        comment: The text on the button under the lead.
+      cta_heading:
+        type: text
+        comment: The heading in the call to action at the bottom of the page.
+      cta_text:
+        type: markdown
+        comment: The paragraph in the call to action at the bottom of the page.
+        options:
+          bold: true
+          italic: true
+          link: true
+      showreel:
+        type: object
+        comment: The showreel block at the bottom of the page.
+      video_url:
+        type: text
+        comment: A YouTube embed address, for example https://www.youtube.com/embed/n6bUE4ASjtc
+      panels:
+        type: array
+        comment: The panels down the homepage. They alternate left and right.
+        options:
+          structures: _structures.panels
+      text:
+        type: markdown
+        options:
+          bold: true
+          italic: true
+          link: true
+      button_link:
+        comment: A page on this site, for example /portfolio/, or a full https:// address.
+      shape:
+        type: select
+        comment: An abstract graphic. Shown when there is no image.
+        options:
+          allow_empty: true
+          values: _select_data.shapes
+      image_caption:
+        type: text
+        comment: Small text under the image.
+    _structures:
+      panels:
+        style: modal
+        values:
+          - label: Panel
+            icon: view_agenda
+            preview:
+              text:
+                - key: header
+              subtext:
+                - key: overline
+              image:
+                - key: image
+              icon: view_agenda
+            value:
+              overline:
+              header:
+              text:
+              button_label:
+              button_link:
+              new_tab: false
+              shape: circles
+              image:
+              image_alt:
+              image_caption:
+
+  posts:
+    path: _posts
+    name: Blog posts
+    singular_name: Blog post
+    icon: post_add
+    description: Articles written for the blog.
+    url: /blog/[slug]/
+    sort_options:
+      - key: date
+        order: descending
+        label: Newest first
+      - key: date
+        order: ascending
+        label: Oldest first
+      - key: title
+        order: ascending
+        label: Title (A-Z)
+    _editables:
+      content:
+        <<: *rich_text
+        paths:
+          uploads: /assets/images/blog/
+      block:
+        <<: *rich_text
+        paths:
+          uploads: /assets/images/blog/
+    _inputs:
+      image:
+        type: image
+        comment: The social share image. It also shows as the header and card image.
+        options:
+          paths:
+            uploads: /assets/images/blog/
+    preview:
+      text:
+        - key: title
+      subtext:
+        - key: date
+        - key: duration
+      image:
+        - key: image
+    create:
+      path: "[relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}.[ext]"
+    schemas:
+      default:
+        path: .cloudcannon/schemas/post.md
+        name: Blog post
+        icon: post_add
+
+  portfolio:
+    path: _portfolio
+    name: Portfolio
+    singular_name: Portfolio item
+    icon: work
+    description: Case studies, shown on the Portfolio page and on the homepage panels.
+    url: /portfolio/[slug]/
+    sort_options:
+      - key: date
+        order: descending
+        label: Newest first
+      - key: date
+        order: ascending
+        label: Oldest first
+      - key: title
+        order: ascending
+        label: Title (A-Z)
+    _editables:
+      content:
+        <<: *rich_text
+        paths:
+          uploads: /assets/images/portfolio/
+      block:
+        <<: *rich_text
+        paths:
+          uploads: /assets/images/portfolio/
+    _inputs:
+      image:
+        type: image
+        comment: The social share image. It also shows as the header and card image.
+        options:
+          paths:
+            uploads: /assets/images/portfolio/
+    preview:
+      text:
+        - key: title
+      subtext:
+        - key: company
+        - key: date
+      image:
+        - key: image
+    create:
+      path: "[relative_base_path]/{title|slugify}.[ext]"
+    schemas:
+      default:
+        path: .cloudcannon/schemas/portfolio.md
+        name: Portfolio item
+        icon: work
+
+  legal:
+    path: _legal
+    name: Legal
+    singular_name: Legal document
+    icon: gavel
+    description: The privacy and cookie policies. The date shows as “Last updated” on the page.
+    url: /legal/[slug]/
+    preview:
+      text:
+        - key: title
+      subtext:
+        - key: description
+    create:
+      path: "[relative_base_path]/{title|slugify}.[ext]"
+    schemas:
+      default:
+        path: .cloudcannon/schemas/legal.md
+        name: Legal document
+        icon: gavel
+    _inputs:
+      date:
+        type: datetime
+        label: Last updated
+        comment: Shown at the top of the page. Update it when the policy changes.
+        instance_value: NOW
+
+  data:
+    path: _data
+    name: Site data
+    singular_name: Data file
+    icon: database
+    description: The menus in the header and footer (navigation) and the CV on the About page (cv).
+    disable_url: true
+    disable_add: true
+    disable_add_folder: true
+    _enabled_editors:
+      - data
+    _inputs:
+      header_nav:
+        type: array
+        comment: The links in the header.
+        options:
+          structures: _structures.nav_link
+      header_cta:
+        type: object
+        comment: The button at the right of the header.
+      footer_nav:
+        type: array
+        comment: The link columns in the footer. The latest blog posts are added as a column automatically.
+        options:
+          structures: _structures.footer_column
+      links:
+        type: array
+        options:
+          structures: _structures.nav_link
+      url:
+        comment: A page on this site, for example /about/, or a full https:// address.
+      profile:
+        type: array
+        comment: The paragraphs under Profile on the About page.
+      details:
+        type: array
+        comment: The facts in the sidebar of the About page.
+        options:
+          structures: _structures.cv_detail
+      experience:
+        type: array
+        comment: The jobs on the About page, newest first.
+        options:
+          structures: _structures.cv_job
+      roles:
+        type: array
+        comment: The roles held at this company, newest first.
+        options:
+          structures: _structures.cv_role
+      projects:
+        type: array
+        comment: Key projects. Link each one to a portfolio item where there is one.
+        options:
+          structures: _structures.cv_project
+      writing:
+        type: array
+        options:
+          structures: _structures.cv_item
+      speaking:
+        type: array
+        options:
+          structures: _structures.cv_item
+      faq:
+        type: array
+        comment: The questions and answers at the bottom of the About page. They also feed the page’s search data, so keep each answer factual and complete on its own.
+        options:
+          structures: _structures.cv_faq
+      answer:
+        type: textarea
+      dates:
+        comment: For example, “Aug 2025 to present”.
+      about:
+        type: textarea
+        comment: A short line about the company.
+      description:
+        type: textarea
+      meta:
+        comment: Shown after the title, for example “Webinar host, December 2026”.
+    _structures:
+      nav_link:
+        style: modal
+        values:
+          - label: Link
+            icon: link
+            preview:
+              text:
+                - key: label
+              subtext:
+                - key: url
+            value:
+              label:
               url:
               new_tab: false
-          social_icons: false
+      footer_column:
+        style: modal
+        values:
+          - label: Column
+            icon: view_column
+            preview:
+              text:
+                - key: heading
+            value:
+              heading:
+              links: []
+      cv_detail:
+        style: modal
+        values:
+          - label: Detail
+            icon: info
+            preview:
+              text:
+                - key: label
+              subtext:
+                - key: value
+            value:
+              label:
+              value:
+              url:
+      cv_job:
+        style: modal
+        values:
+          - label: Company
+            icon: corporate_fare
+            preview:
+              text:
+                - key: company
+              subtext:
+                - key: dates
+            value:
+              company:
+              url:
+              location:
+              dates:
+              about:
+              roles: []
+              projects: []
+      cv_role:
+        style: modal
+        values:
+          - label: Role
+            icon: badge
+            preview:
+              text:
+                - key: title
+              subtext:
+                - key: dates
+            value:
+              title:
+              dates:
+              description:
+      cv_project:
+        style: modal
+        values:
+          - label: Project
+            icon: work
+            preview:
+              text:
+                - key: label
+              subtext:
+                - key: url
+            value:
+              label:
+              url:
+      cv_faq:
+        style: modal
+        values:
+          - label: Question
+            icon: help
+            preview:
+              text:
+                - key: question
+              subtext:
+                - key: answer
+            value:
+              question:
+              answer:
+      cv_item:
+        style: modal
+        values:
+          - label: Item
+            icon: article
+            preview:
+              text:
+                - key: label
+              subtext:
+                - key: meta
+            value:
+              label:
+              meta:
+              url:
+
+# Select data ---------------------------------------------------------------
+
+_select_data:
+  shapes:
+    - circles
+    - triangle
+    - squares
+    - arch
+    - trio
+  tags:
+    - Design
+    - Product
+    - Personal
+    - Updates
+  companies:
+    - Nomio
+    - Seenit
+    - Tusk Tasks
+    - uWork
+
+# Inputs --------------------------------------------------------------------
+# Shared by every collection. Each key matches a front matter key.
+
+_inputs:
+  description:
+    type: textarea
+    comment: Shown in search results and social shares. About 150 characters works best.
+    options:
+      show_count: true
+  image:
+    type: image
+    comment: The social share image. Posts and portfolio items also show it as the header and card image.
+  image_alt:
+    type: text
+    comment: Describes the image for screen readers. Leave empty to use the title.
+  date:
+    type: datetime
+    instance_value: NOW
+  seo_title:
+    type: text
+    comment: A shorter title for the browser tab and search results. Leave empty to use the title.
+  last_modified_at:
+    type: datetime
+    comment: Shows “Last updated” next to the date. Set it when you make a real change to the piece.
+  tags:
+    type: multiselect
+    comment: Pick from the list or type a new tag.
+    options:
+      allow_create: true
+      values: _select_data.tags
+  image_width:
+    type: number
+    comment: The image width in pixels. Stops the page jumping while the image loads.
+  image_height:
+    type: number
+    comment: The image height in pixels. Stops the page jumping while the image loads.
+  duration:
+    type: text
+    comment: For example, “3 min read”.
+  company:
+    type: select
+    comment: The company the work was done for. Pick one or type a new one.
+    options:
+      allow_create: true
+      allow_empty: true
+      values: _select_data.companies
+  feature_video_url:
+    type: text
+    comment: A YouTube embed address. Shows a video at the top of the post in place of the image.
+  permalink:
+    comment: DON’T CHANGE UNLESS YOU KNOW WHAT YOU’RE DOING!
+  accent_colour:
+    type: color
+    comment: The colour of the sunburst behind the page heading.
+  sun_colour:
+    type: color
+    comment: The centre of the homepage sunburst. Set together with the sky colour.
+  sky_colour:
+    type: color
+    comment: The outer edge of the homepage sunburst. Set together with the sun colour.
+  new_tab:
+    type: switch
+    comment: Open the link in a new tab.

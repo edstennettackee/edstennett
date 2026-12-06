@@ -1,7 +1,9 @@
 ---
 title:
 description:
+company:
 image:
+image_alt:
 date:
-company: 
+last_modified_at:
 ---

@@ -4,6 +4,9 @@ description: 'I saw a video this week that I felt really captured what we are tr
 tags:
   - Design
 date: 2019-01-10 08:20:00
+last_modified_at: 2026-12-05
+image_width: 2000
+image_height: 1334
 image: /assets/images/blog/2019-01-10-storytelling.jpg
 duration: 4 min read
 ---

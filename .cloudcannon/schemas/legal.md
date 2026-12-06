@@ -1,6 +1,6 @@
 ---
 title:
 description:
-image:
+image: /assets/images/og-main.png
 date:
 ---

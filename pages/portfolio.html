@@ -1,20 +1,29 @@
 ---
 title: Portfolio
+seo_title: 'Portfolio: marketing and brand case studies'
 description: >-
-    Case studies from Nomio and from earlier roles at Seenit and Tusk. Each
-    one covers what I did, what happened, and what I learned.
+    Go-to-market, brand, and website case studies from Nomio, Seenit, and
+    Tusk. Each one covers what I did, what happened, and what I learned.
 image: /assets/images/og-portfolio.png
 permalink: /portfolio/
 accent_colour: '#b5533c'
+headline: Work I’m proud of
+lead: The newest case studies are from Nomio, where I lead go-to-market. The older ones cover brand and product work at Seenit and Tusk. Not every story is a success, and I’ve written up what I learned from each.
+button_label: Explore portfolio
+showreel:
+  overline: All in all
+  title: Watch my showreel
+  text: I’ve put together a short showreel with some select pieces of work.
+  video_url: https://www.youtube.com/embed/n6bUE4ASjtc
 ---
 <section class="hero">
     {% include sunburst.html %}
     <div class="wrapper">
         <div class="stack">
-            <h1 class="headline">Work I’m proud of</h1>
-            <p class="lead editable">The newest case studies are from Nomio, where I lead go-to-market. The older ones cover brand and product work at Seenit and Tusk. Not every story is a success, and I’ve written up what I learned from each.</p>
+            <h1 class="headline" data-editable="text" data-prop="headline">{{ page.headline }}</h1>
+            <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify }}</div>
             <div class="flex flex-wrap gap-3 mt-6">
-                <a class="btn btn-primary editable" href="#portfolio">Explore portfolio</a>
+                <a class="btn btn-primary" href="#portfolio" data-editable="text" data-prop="button_label">{{ page.button_label }}</a>
             </div>
         </div>
     </div>

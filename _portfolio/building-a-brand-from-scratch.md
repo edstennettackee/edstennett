@@ -3,6 +3,10 @@ title: Launching the uWork brand and product from scratch
 description: 'uWork (latterly Tusk) was the biggest personal project I have taken on. I created and maintained the brand, UI and UX design, and print design.'
 image: /assets/images/portfolio/uwork-banner-4.jpg
 date: 2016-11-01
+last_modified_at: 2026-12-05
+image_width: 2000
+image_height: 1125
+seo_title: Launching the uWork brand and product
 company: uWork
 ---
 

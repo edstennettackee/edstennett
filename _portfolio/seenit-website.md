@@ -5,6 +5,10 @@ description: >-
   design, data, a bit of development here and there, and lots of hard work.
 image: /assets/images/portfolio/seenit-website-homepage.png
 date: 2021-02-01
+last_modified_at: 2026-12-05
+image_width: 1500
+image_height: 1065
+seo_title: 'Seenit website: design, build, and CRO'
 company: Seenit
 ---
 
@@ -49,7 +53,7 @@ The process encouraged peer review and debate around design decisions. Abstract 
 
 We’ve since implemented the same process across all design work in Product and Marketing.
 
-<div><img alt="Design mockups for the new Seenit website" width="2654" height="1884" class="larger-image" src="/uploads/seenit-website-mockups.png" /></div>
+<div><img alt="Design mockups for the new Seenit website" width="2654" height="1884" class="larger-image" src="/assets/images/portfolio/seenit-website-mockups.png" /></div>
 
 ### Data
 
@@ -71,7 +75,7 @@ The main build was outsourced to a freelancer. They were on our Zeplin, Abstract
 
 Opting for Jekyll and CloudCannon hosting did mean that we could get some pretty impressive lighthouse scores.
 
-<div><img alt="Lighthouse performance scores for the new Seenit website" width="1064" height="276" class="larger-image" src="/uploads/seenit-website-performance.png" /></div>
+<div><img alt="Lighthouse performance scores for the new Seenit website" width="1064" height="276" class="larger-image" src="/assets/images/portfolio/seenit-website-performance.png" /></div>
 
 ## Delivery
 

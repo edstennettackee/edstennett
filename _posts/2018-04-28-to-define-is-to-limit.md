@@ -4,6 +4,9 @@ description: 'To define is to limit. Oscar Wilde’s line from ‘The Picture of
 tags:
   - Design
 date: 2018-04-28 12:30:00
+last_modified_at: 2026-12-05
+image_width: 1500
+image_height: 1000
 image: /assets/images/blog/28-04-18-design.jpg
 duration: 3 min read
 ---
@@ -11,7 +14,7 @@ duration: 3 min read
 
 For me, when we chose to define, we compromise the final output and limit the potential of the design. Design exists in the same way art does; to erase limitations and craft new ideas. Over the next 5 minutes, I will explore two very different examples of how defining design too early can have a truly pernicious effect.
 
-<div class="container"><div class="row"><div class="col-12"><div align="center"><img alt="building design" src="{{ site.baseurl }}/assets/images/blog/28-04-18-design-building.jpg" /><p class="caption">Remarkable design is achieved when we allow complete freedom.</p></div></div></div></div>
+<div class="container"><div class="row"><div class="col-12"><div align="center"><img alt="building design" src="{{ site.baseurl }}/assets/images/blog/28-04-18-design-building.jpg" width="1500" height="1001" /><p class="caption">Remarkable design is achieved when we allow complete freedom.</p></div></div></div></div>
 
 ## A fall from grace for traditional agencies
 
@@ -19,7 +22,7 @@ Within traditional media agencies, it is often the case that design becomes part
 
 By setting strict parameters in the agency process, we limit design. For me, it’s this process driven design that has changed companies perceptions of agencies and why they are starting to look for alternatives. This effect can be seen in WPP’s share price, which was up at 1840 at the start of 2017, and today (April 2018), has fallen to 1148. Even with Martin Sorrell’s departure this month, this fall from grace has been nothing short of profound.
 
-<div class="container"><div class="row"><div class="col-12"><div align="center"><img alt="Martin Sorrell" src="{{ site.baseurl }}/assets/images/blog/28-04-18-martin-sorrell.jpg" /><p class="caption">Former WPP CEO Martin Sorrell.</p></div></div></div></div>
+<div class="container"><div class="row"><div class="col-12"><div align="center"><img alt="Martin Sorrell" src="{{ site.baseurl }}/assets/images/blog/28-04-18-martin-sorrell.jpg" width="1500" height="1002" /><p class="caption">Former WPP CEO Martin Sorrell.</p></div></div></div></div>
 
 Whether it’s the quality of design being produced, companies setting up internal design teams, startups disrupting the agency scene or a combination of all three, I can’t help but think if agencies chose to treat design as *the* process and offer the highest level of craft then maybe things could be different.
 
