@@ -71,18 +71,21 @@
                     <a class="footer-mark" href="{{ site.baseurl }}/" aria-label="Ed Stennett, home">
                         <svg viewBox="0 0 1115 1466" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 1466V0H1087V248H296V573H1032V820H296V1219H1115V1466Z"/></svg>
                     </a>
-                    <p class="footer-copy">&copy; {{ site.time | date: '%Y' }} Ed Stennett</p>
+                    <p class="footer-copy">&copy; <span data-year>{{ site.time | date: '%Y' }}</span> Ed Stennett</p>
                 </div>
                 <div class="footer-cols">
                     <div class="footer-details">
                         <h2 class="footer-heading">Details</h2>
-                        <address>
-                            194 Cotterells<br>
-                            Hemel Hempstead<br>
-                            HP1 1JW
-                        </address>
-                        <p><a href="tel:+447730167578">07730167578</a></p>
-                        <p><a href="mailto:hello@edstennett.com">hello@edstennett.com</a></p>
+                        {%- assign contact = site.data.navigation.footer_contact -%}
+                        {%- if contact.address != blank -%}
+                            <address>{{ contact.address | strip | escape | newline_to_br }}</address>
+                        {%- endif -%}
+                        {%- if contact.phone != blank -%}
+                            <p><a href="tel:{{ contact.phone_link | default: contact.phone | remove: ' ' }}">{{ contact.phone }}</a></p>
+                        {%- endif -%}
+                        {%- if contact.email != blank -%}
+                            <p><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+                        {%- endif -%}
                     </div>
                 {%- for col in site.data.navigation.footer_nav -%}
                     <div>
@@ -106,8 +109,10 @@
                 <div>
                     <h2 class="footer-heading">Legal</h2>
                     <ul class="footer-links">
-                        <li><a href="/legal/privacy-policy/">Privacy policy</a></li>
-                        <li><a href="/legal/cookie-policy/">Cookie policy</a></li>
+                        {%- assign legal_pages = site.legal | sort: "title" -%}
+                        {%- for doc in legal_pages -%}
+                            <li><a href="{{ doc.url }}">{{ doc.title }}</a></li>
+                        {%- endfor -%}
                     </ul>
                 </div>
                 </div>

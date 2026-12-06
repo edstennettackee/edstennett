@@ -2,6 +2,11 @@
 (function () {
     'use strict';
 
+    // Copyright year. The build sets it, and this keeps it right if the site is not rebuilt after New Year.
+    document.querySelectorAll('[data-year]').forEach(function (el) {
+        el.textContent = String(new Date().getFullYear());
+    });
+
     // Mobile menu
     var toggle = document.querySelector('.nav-toggle');
     var nav = document.getElementById('site-nav');

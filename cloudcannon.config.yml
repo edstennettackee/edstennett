@@ -307,9 +307,21 @@ collections_config:
         comment: The button at the right of the header.
       footer_nav:
         type: array
-        comment: The link columns in the footer. The latest blog posts are added as a column automatically.
+        comment: The link columns in the footer. The latest blog posts and the legal pages are added as columns automatically.
         options:
           structures: _structures.footer_column
+      footer_contact:
+        type: object
+        comment: The address, phone number, and email in the footer.
+      address:
+        type: textarea
+        comment: One line per line of the address.
+      phone:
+        type: text
+        comment: How the number shows on the page.
+      phone_link:
+        type: text
+        comment: The number with its country code and no spaces, for example +447730167578. Used when someone taps the number.
       links:
         type: array
         options:

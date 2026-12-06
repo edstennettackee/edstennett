@@ -13,7 +13,7 @@ header_cta:
   label: Contact
   url: /contact/
   new_tab: false
-# The latest blog posts are added to the footer automatically.
+# The latest blog posts and the legal pages are added to the footer automatically.
 footer_nav:
   - heading: Home
     links:
@@ -61,4 +61,11 @@ footer_nav:
       - label: Launching uWork
         url: /portfolio/building-a-brand-from-scratch/
         new_tab: false
----
+footer_contact:
+  address: |-
+    194 Cotterells
+    Hemel Hempstead
+    HP1 1JW
+  phone: "07730167578"
+  phone_link: "+447730167578"
+  email: hello@edstennett.com
