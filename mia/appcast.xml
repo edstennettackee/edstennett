@@ -3,6 +3,16 @@
     <channel>
         <title>Mia</title>
         <item>
+            <title>0.4.2</title>
+            <pubDate>Mon, 07 Dec 2026 15:31:11 +0000</pubDate>
+            <link>https://edstennett.com/mia/</link>
+            <sparkle:version>202612071529</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://edstennett.com/mia/Mia-0.4.2.dmg" length="8639341" type="application/octet-stream" sparkle:edSignature="T0/wDvRxwXHm7q+F4pz4N0EdjUwmwr82El4oOgp4GOLH7IMTt/fH2LTGgEd19B1RkoczJg/R99mpwuzO2yYkCw=="/>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Mon, 07 Dec 2026 13:24:45 +0000</pubDate>
             <link>https://edstennett.com/mia/</link>
