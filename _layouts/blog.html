@@ -6,9 +6,11 @@ layout: default
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/blog/">Blog</a> /</nav>
         <h1 class="headline" data-editable="text" data-prop="title">{{ page.title }}</h1>
         <div class="article-meta">
-            <img src="/assets/images/ed-thumb.jpg" alt="" width="40" height="40">
+            <img src="/assets/images/ed-thumb.jpg" alt="" width="160" height="160" data-line="6" data-drift="0.02">
+            <div>
             <strong>Ed Stennett</strong>
             <span>Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.last_modified_at %} &middot; Last updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif %}{% if page.duration.size > 0 %} &middot; {{ page.duration }}{% endif %}</span>
+            </div>
         </div>
         {%- comment -%} Only the posts from 2018 and 2019 get the archive note. {%- endcomment -%}
         {%- assign post_year = page.date | date: "%Y" | plus: 0 -%}

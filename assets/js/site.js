@@ -535,7 +535,7 @@
 
     // Post images, and the Mia screenshots: each image gets a black line and a square that drifts a few pixels.
     // Without this script, or without ResizeObserver, the CSS border stays. With reduced motion the square holds still.
-    var picEls = document.querySelectorAll('.post .prose img, .post .article-hero, .shots .panel-art img');
+    var picEls = document.querySelectorAll('.post .prose img, .post .article-hero, .post .article-meta img, .post .author-bio img, .shots .panel-art img');
 
     if (picEls.length && 'IntersectionObserver' in window && 'ResizeObserver' in window) {
         var PIC_LINE = 4;     // line width in px
@@ -554,28 +554,41 @@
             var wrap = document.createElement('span');
             wrap.className = 'frame' +
                 (img.classList.contains('article-hero') ? ' frame--hero' : '') +
-                (img.classList.contains('larger-image') ? ' frame--wide' : '');
+                (img.classList.contains('larger-image') ? ' frame--wide' : '') +
+                (img.closest('.article-meta, .author-bio') ? ' frame--avatar' : '');
             var svg = document.createElementNS(SVG_NS, 'svg');
             var path = document.createElementNS(SVG_NS, 'path');
             svg.setAttribute('class', 'frame-line');
             svg.setAttribute('aria-hidden', 'true');
-            path.setAttribute('stroke-width', PIC_LINE);
             svg.appendChild(path);
             img.parentNode.insertBefore(wrap, img);
             wrap.appendChild(img);
             wrap.appendChild(svg);
-            pics.push({ wrap: wrap, img: img, svg: svg, path: path, w: 0, h: 0, phase: index * 2.3 + 1, visible: false });
+            // An image can set its own line width and drift in data-line and data-drift.
+            var line = +img.getAttribute('data-line') || PIC_LINE;
+            var drift = +img.getAttribute('data-drift') || PIC_DRIFT;
+            path.setAttribute('stroke-width', line);
+            pics.push({ wrap: wrap, img: img, svg: svg, path: path, line: line, drift: drift, w: 0, h: 0, phase: index * 2.3 + 1, visible: false });
+
+            // Wide landscape images stick out past the text on large screens (.frame--out).
+            // Portrait and small images stay in the column. Pairs are widened as a pair.
+            var widen = function () {
+                if (img.closest('.img-pair')) return;
+                var big = img.naturalWidth >= 800 && img.naturalWidth / img.naturalHeight >= 1.2;
+                wrap.classList.toggle('frame--out', big);
+            };
+            if (img.complete) widen(); else img.addEventListener('load', widen);
         });
 
         var driftOf = function (pic) {
-            return Math.min(PIC_MAX, Math.max(PIC_MIN, Math.min(pic.w, pic.h) * PIC_DRIFT));
+            return Math.min(PIC_MAX, Math.max(PIC_MIN, Math.min(pic.w, pic.h) * pic.drift));
         };
 
         var drawPic = function (pic, t) {
             if (!pic.w || !pic.h) return;
             var max = driftOf(pic);
             var a = stillPics.matches ? 0 : max;
-            var inset = max + PIC_LINE / 2;
+            var inset = max + pic.line / 2;
             var left = inset;
             var top = inset;
             var width = pic.w - 2 * inset;

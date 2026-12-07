@@ -1984,13 +1984,17 @@
     color: var(--muted);
   }
 
-  .article-meta img {
-    width: 2.5rem;
-    height: 2.5rem;
-    object-fit: cover;
+  .article-meta {
+    gap: 1rem;
+  }
+
+  .article-meta > div {
+    display: grid;
+    gap: 0.125rem;
   }
 
   .article-meta strong {
+    font-size: var(--text-base);
     color: var(--ink);
   }
 
@@ -2014,10 +2018,54 @@
     font-size: var(--text-sm);
   }
 
+  .author-bio {
+    align-items: stretch;
+    gap: 1.25rem;
+    font-size: var(--text-base);
+  }
+
+  /* The photo has a thick line round it, like the post images. site.js wraps it in a .frame.
+     In the byline and the bio it stretches to the height of the text beside it. */
+  .article-meta img,
   .author-bio img {
     flex: none;
-    width: 4rem;
-    height: 4rem;
+    width: 4.5rem;
+    height: 4.5rem;
+    object-fit: cover;
+    border: 6px solid var(--ink);
+  }
+
+  .article-meta .frame,
+  .author-bio .frame {
+    flex: none;
+    align-self: stretch;
+    width: 4.5rem;
+    min-height: 4.5rem;
+    margin: 0;
+  }
+
+  .author-bio .frame {
+    width: 6.5rem;
+    min-height: 6.5rem;
+  }
+
+  /* On a phone the text runs tall, so the bio photo stays square instead of stretching. */
+  @media (width < 40rem) {
+    .author-bio .frame {
+      align-self: flex-start;
+      width: 5rem;
+      min-height: 0;
+      aspect-ratio: 1;
+    }
+  }
+
+  .article-meta .frame > img,
+  .author-bio .frame > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
     object-fit: cover;
   }
 
@@ -2091,6 +2139,21 @@
     fill: none;
     stroke: var(--ink);
     stroke-linejoin: miter;
+  }
+
+  /* On large screens the wide images and the blocks in a post stick out 3rem either side of
+     the text, about 114% of the column. site.js adds .frame--out to wide landscape images. */
+  @media (width >= 64rem) {
+    .post .frame.frame--out,
+    .prose :is(.type-specimen, .wave-demo, .img-pair) {
+      width: calc(100% + 6rem);
+      max-width: none;
+      margin-inline: -3rem;
+    }
+
+    .post .frame.frame--out > img {
+      width: 100%;
+    }
   }
 }
 

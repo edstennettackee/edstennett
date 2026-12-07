@@ -105,6 +105,9 @@ I can select which thing I’m working on and how long I want to work on it. Aga
 
 On top of that, I can hand off tasks to Claude and Grok Bot. These tasks contain context from the source, be it Granola, Slack, Notion, or Google Workspace, and the large language models can help me do things. This is especially useful for stuff like a follow-up email, which gets added to my drafts. There are also annoying little tasks that can actually be done in the background and don’t need a huge amount of judgment. They just need brute force to work through.
 
+<img class="img-app" alt="A to-do in Mia with its hover buttons showing, and the label “Ask Claude to help get this done”." src="/assets/images/mia/handoff.png" width="1400" height="648">
+<p class="caption">Hover a to-do and choose Claude or Grok Bot.</p>
+
 For now, I’m using it, and it’s having a sort of disproportionately positive effect on my work. It’s also nice to think about problems from a product perspective, and to try to fix them whilst keeping an app as simple as possible and not bloated.
 
 I’m sure there are several thousand to-do apps, if not more, with a sharp spike in their genesis over the past couple of years. What I’ve liked about making my own is that it’s forced me to think. It’s forced me to subtract ideas and features and keep the interface as clean as possible, with all the intelligent stuff happening in the background.
