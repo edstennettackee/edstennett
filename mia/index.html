@@ -2,14 +2,35 @@
 title: Mia
 seo_title: Download Mia
 description: >-
-  Mia is Ed Stennett’s to-do app for Mac. It reads what you send and suggests
-  to-dos from the promises in it.
+  Mia is a to-do app for Mac. It connects to the tools you use and suggests
+  to-dos from what you said on calls and in messages.
 permalink: /mia/
 accent_colour: '#B63331'
 # Shared by link with people at Nomio, not listed: kept out of the sitemap and search.
 sitemap: false
 headline: Mia
-lead: My to-do app for Mac. It reads what you send and suggests to-dos from the promises in it.
+lead: A to-do app for Mac. It connects to the tools you use and helps you get things done on time, when you said you would.
+panels:
+  - overline: Your list
+    header: A simple list of to-dos
+    text: Type a to-do and press Return. Group related ones under a theme, like a launch or a hire, and give each a priority and a date when it needs one. Time groups keep today’s work on top and next week’s below it.
+    image: /assets/images/mia/list.png
+    image_alt: Mia’s to-do list, with to-dos for today and this week grouped under themes, with priorities and dates
+  - overline: Connectors
+    header: It reads the tools you already use
+    text: Connect Granola, Slack, Gmail, Google Calendar, and the Notion databases where you track work. Mia only reads them. The one exception is saving a Gmail draft when you ask it to.
+    image: /assets/images/mia/connectors.png
+    image_alt: Mia’s connector settings, with Granola, Google Workspace, Slack, and Notion connected
+  - overline: Suggestions
+    header: It suggests to-dos from what you said
+    text: Tell someone on a call that you’ll send them something, and Mia spots it. Each suggestion shows the line you said and where you said it. Accept it to add it to your list, or dismiss it.
+    image: /assets/images/mia/suggestions.png
+    image_alt: Mia’s suggestions tray beside the list, with to-dos drafted from a meeting, a Slack message, an email, and a Notion task
+  - overline: Focus
+    header: It hides everything else while you work
+    text: Start a timer on a to-do and the rest of your list goes away. You see the task and the time left until you mark it complete.
+    image: /assets/images/mia/focus.png
+    image_alt: Mia’s focus screen, showing one to-do and a countdown timer
 ---
 <section class="hero">
     {% include sunburst.html %}
@@ -24,6 +45,12 @@ lead: My to-do app for Mac. It reads what you send and suggests to-dos from the 
         </div>
     </div>
     {% include waves.html %}
+</section>
+
+<section class="section">
+    <div class="wrapper">
+        {% include panels.html panels=page.panels %}
+    </div>
 </section>
 
 <section class="section-sm">
