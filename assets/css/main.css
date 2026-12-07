@@ -1764,6 +1764,136 @@
     text-align: center;
   }
 
+  /* Type specimen in a post: the site's two fonts side by side, set live. */
+  .prose .type-specimen {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 4px solid var(--ink);
+    background: var(--wash);
+    text-align: center;
+  }
+
+  .prose .type-specimen > div {
+    display: grid;
+    gap: 0.5rem;
+    padding: 2rem 1rem 1.5rem;
+  }
+
+  .prose .type-specimen > div + div {
+    margin: 0;
+    border-inline-start: 4px solid var(--ink);
+  }
+
+  .prose .type-specimen :is(.specimen-serif, .specimen-sans) {
+    font-size: clamp(5rem, 22vw, 10rem);
+    line-height: 1;
+    letter-spacing: var(--tracking-display);
+    color: var(--ink);
+  }
+
+  .prose .type-specimen .specimen-serif {
+    font-family: var(--font-serif);
+    font-weight: var(--weight-display);
+  }
+
+  .prose .type-specimen .specimen-sans {
+    font-family: var(--font-sans);
+    font-weight: var(--weight-heading);
+  }
+
+  .prose .type-specimen .specimen-name {
+    font-size: var(--text-xs);
+    font-weight: var(--weight-strong);
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+  }
+
+  /* Two portrait images side by side in a post. Each one sets --ratio (width / height)
+     on its wrapper, so the pair shares one height and fills the post's width. */
+  .prose .img-pair {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .prose .img-pair > div {
+    flex: var(--ratio, 1) 1 0;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .post .prose .img-pair :is(.frame, img) {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* An app screenshot with a transparent background: it sits on padding in the app's own
+     colour, as the Mia screenshots do on /mia/. */
+  .post .prose img.img-app {
+    padding: 1rem;
+    background-color: #f8f1ed;
+  }
+
+  /* Wave demo in a post: a small hero with its sunburst and waves, and sliders underneath.
+     The sliders set --lines, --amp and --accent on the stage (assets/js/site.js).
+     Sizes are in cqw, so the stage scales with the post's width. */
+  .prose .wave-demo {
+    border: 4px solid var(--ink);
+  }
+
+  .wave-demo-stage {
+    --lines: 6;
+    --amp: 1;
+    --fill: 0;
+    --s: 1.15cqw;
+    --waves-h: calc(var(--s) * (2 * var(--lines) + var(--fill) + 9.6 * var(--amp)));
+
+    container-type: inline-size;
+    position: relative;
+    isolation: isolate;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--ring-8);
+  }
+
+  .wave-demo-stage .sunburst {
+    --u: 5.4cqw;
+    --cx: 50%;
+  }
+
+  .wave-demo-stage .waves {
+    position: absolute;
+    inset: auto 0 calc(-3 * var(--s));
+    background: linear-gradient(transparent calc(100% - 6 * var(--s)), var(--paper) 0);
+  }
+
+  .prose .wave-demo-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+    gap: 0.75rem 1.5rem;
+    margin: 0;
+    padding: 1rem 1.25rem 1.25rem;
+    border-block-start: 4px solid var(--ink);
+    background: var(--wash);
+  }
+
+  .prose .wave-demo-controls label {
+    display: grid;
+    align-content: start;
+    margin: 0;
+    gap: 0.5rem;
+    font-size: var(--text-xs);
+    font-weight: var(--weight-strong);
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+  }
+
+  .prose .wave-demo-controls input {
+    width: 100%;
+    margin: 0;
+    accent-color: var(--ink);
+  }
+
   /* Leftovers from the old template's markup: neutralise them */
   .prose :is(.container, .row, [class^="col-"]) {
     display: block;

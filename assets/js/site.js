@@ -904,4 +904,26 @@
             }).observe(card);
         }
     });
+
+    // Wave demo: sliders in a post that change the demo's lines, swing and colour.
+    // They set CSS variables on the stage. The waves redraw themselves when their height changes.
+    document.querySelectorAll('[data-wave-demo]').forEach(function (demo) {
+        var stage = demo.querySelector('.wave-demo-stage');
+        if (!stage) return;
+
+        demo.querySelectorAll('input[data-wave-var]').forEach(function (input) {
+            input.addEventListener('input', function () {
+                stage.style.setProperty(input.getAttribute('data-wave-var'), input.value);
+            });
+        });
+
+        // The colour slider turns the hue of the accent, and the sunburst is built from it (.has-accent).
+        var hue = demo.querySelector('input[data-wave-hue]');
+        if (hue) {
+            hue.addEventListener('input', function () {
+                stage.classList.add('has-accent');
+                stage.style.setProperty('--accent', 'oklch(0.58 0.075 ' + hue.value + ')');
+            });
+        }
+    });
 })();
