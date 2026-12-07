@@ -533,9 +533,9 @@
         still2.addEventListener('change', startFrames);
     }
 
-    // Post images: each image in a post gets a black line and a square that drifts a few pixels.
+    // Post images, and the Mia screenshots: each image gets a black line and a square that drifts a few pixels.
     // Without this script, or without ResizeObserver, the CSS border stays. With reduced motion the square holds still.
-    var picEls = document.querySelectorAll('.post .prose img, .post .article-hero');
+    var picEls = document.querySelectorAll('.post .prose img, .post .article-hero, .shots .panel-art img');
 
     if (picEls.length && 'IntersectionObserver' in window && 'ResizeObserver' in window) {
         var PIC_LINE = 4;     // line width in px

@@ -3,7 +3,8 @@
     Use: {% include panels.html panels=page.panels %}
     Each panel has: overline, header, text (Markdown), button_label, button_link, new_tab,
     and either a shape (circles, triangle, squares, arch, trio) or an image with image_alt
-    and image_caption. The panels sit in an array editable region, so CloudCannon can add,
+    and image_caption. A panel can also have icons, a list of name (a file in
+    assets/images/mia/icons) and label, shown in grey under the text. The panels sit in an array editable region, so CloudCannon can add,
     move, and delete them in the Visual Editor.
 {%- endcomment -%}
 <div class="panels" data-editable="array" data-prop="panels">
@@ -19,6 +20,13 @@
                 {%- endif -%}
                 {%- if panel.text.size > 0 -%}
                     <div class="lead stack" data-editable="text" data-prop="text">{{ panel.text | markdownify }}</div>
+                {%- endif -%}
+                {%- if panel.icons.size > 0 -%}
+                    <ul class="brand-icons">
+                        {%- for icon in panel.icons -%}
+                            <li><span class="brand-icon" role="img" aria-label="{{ icon.label }}" style="--icon: url({{ site.baseurl }}/assets/images/mia/icons/{{ icon.name }}.png)"></span></li>
+                        {%- endfor -%}
+                    </ul>
                 {%- endif -%}
                 {%- if panel.button_label.size > 0 and panel.button_link.size > 0 -%}
                     <p><a class="btn" href="{{ panel.button_link }}"{% if panel.new_tab == true %} target="_blank" rel="noopener"{% endif %}>{{ panel.button_label }}</a></p>
