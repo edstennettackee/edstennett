@@ -1072,6 +1072,26 @@
     margin-inline: auto;
   }
 
+  /* Service marks under a panel's text. Each icon is a single-colour PNG used as a mask,
+     so it takes the grey below, as the connector marks do in the Mia app. */
+  .brand-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0.75rem 0 0;
+    list-style: none;
+  }
+
+  .brand-icon {
+    display: block;
+    width: 2rem;
+    height: 2rem;
+    background-color: var(--muted);
+    opacity: 0.75;
+    mask: var(--icon) center / contain no-repeat;
+  }
+
   /* ---- Abstract graphics (_includes/shape.html) ----
      Flat shapes in the page's sunburst colours over black lines.
      site.js bends the lines into waves and back. */
@@ -1891,8 +1911,16 @@
      clips it to a square that drifts a few pixels, and draws the line on top.
      Without the script the image keeps a plain square border. */
   .post .prose img,
-  .post .article-hero {
+  .post .article-hero,
+  .shots .panel-art img {
     border: 4px solid var(--ink);
+  }
+
+  /* Mia screenshots sit on padding in the app's own background colour, so the line never
+     cuts into the window controls as it drifts. The padding is clipped with the image. */
+  .shots .panel-art img {
+    padding: 1rem;
+    background-color: #f8f1ed;
   }
 
   .frame {
@@ -1903,7 +1931,8 @@
     margin-inline: auto;
   }
 
-  .post .frame > img {
+  .post .frame > img,
+  .shots .frame > img {
     display: block;
     width: auto;
     max-width: 100%;

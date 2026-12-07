@@ -5,49 +5,84 @@ description: >-
   Mia is a to-do app for Mac. It connects to the tools you use and suggests
   to-dos from what you said on calls and in messages.
 permalink: /mia/
-accent_colour: '#B63331'
+# The sunburst runs from Mia’s red at the centre to a deep reddish black at the edge.
+sun_colour: '#D84B47'
+sky_colour: '#1C0807'
 # Shared by link with people at Nomio, not listed: kept out of the sitemap and search.
 sitemap: false
 headline: Mia
-lead: A to-do app for Mac. It connects to the tools you use and helps you get things done on time, when you said you would.
+lead: A to-do app for Mac. It finds what you said you’d do on calls and in messages, and suggests it as a to-do.
 panels:
   - overline: Your list
     header: A simple list of to-dos
-    text: Type a to-do and press Return. Group related ones under a theme, like a launch or a hire, and give each a priority and a date when it needs one. Time groups keep today’s work on top and next week’s below it.
+    text: Type a to-do and press Return. Group related ones under a theme, such as a launch or a hire. Each one can have a priority and a date. Time groups keep today’s work on top and next week’s below it.
     image: /assets/images/mia/list.png
-    image_alt: Mia’s to-do list, with to-dos for today and this week grouped under themes, with priorities and dates
+    image_alt: Mia’s to-do list, showing today’s and this week’s to-dos grouped under themes, with priorities and dates
   - overline: Connectors
     header: It reads the tools you already use
-    text: Connect Granola, Slack, Gmail, Google Calendar, and the Notion databases where you track work. Mia only reads them. The one exception is saving a Gmail draft when you ask it to.
+    text: Connect Granola, Slack, Gmail, Google Calendar, and the Notion databases where you track work. Mia only reads them, apart from saving a Gmail draft when you ask for one.
+    icons:
+      - name: granola
+        label: Granola
+      - name: google
+        label: Google Workspace
+      - name: slack
+        label: Slack
+      - name: notion
+        label: Notion
     image: /assets/images/mia/connectors.png
     image_alt: Mia’s connector settings, with Granola, Google Workspace, Slack, and Notion connected
   - overline: Suggestions
-    header: It suggests to-dos from what you said
-    text: Tell someone on a call that you’ll send them something, and Mia spots it. Each suggestion shows the line you said and where you said it. Accept it to add it to your list, or dismiss it.
+    header: To-dos from what you said
+    text: Tell someone on a call that you’ll send them something, and Mia spots it. Each suggestion shows your words and where you said them. Accept it to add it to your list, or dismiss it.
     image: /assets/images/mia/suggestions.png
     image_alt: Mia’s suggestions tray beside the list, with to-dos drafted from a meeting, a Slack message, an email, and a Notion task
+  - overline: Hand-offs
+    header: Send a to-do to Claude or Grok Bot
+    text: Hover a to-do and choose Claude or Grok Bot. Mia writes the prompt for you, using your profile and writing rules along with the message or meeting the to-do came from. The app opens with the prompt ready to go.
+    image: /assets/images/mia/handoff.png
+    image_alt: A to-do in Mia with its hover buttons showing, and the label “Ask Claude to help get this done”
   - overline: Focus
-    header: It hides everything else while you work
-    text: Start a timer on a to-do and the rest of your list goes away. You see the task and the time left until you mark it complete.
+    header: One to-do on screen while you work
+    text: Start a timer on a to-do and the rest of your list goes away. You see only the task and the time left. That stays until you mark the to-do complete.
     image: /assets/images/mia/focus.png
     image_alt: Mia’s focus screen, showing one to-do and a countdown timer
 ---
 <section class="hero">
     {% include sunburst.html %}
     <div class="wrapper">
-        <div class="stack">
-            <h1 class="headline" data-editable="text" data-prop="headline">{{ page.headline }}</h1>
-            <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify }}</div>
-            <p><a class="btn btn-primary" href="{{ site.baseurl }}/mia/Mia.dmg" download>Download for Mac</a></p>
-            {%- if site.data.mia %}
-            <p class="meta">Version {{ site.data.mia.version }}, {{ site.data.mia.size_mb }} MB. Needs macOS 14 Sonoma or later.</p>
-            {%- endif %}
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+            <div class="stack">
+                <h1 class="headline" data-editable="text" data-prop="headline">{{ page.headline }}</h1>
+                <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify }}</div>
+                <p><a class="btn btn-primary" href="{{ site.baseurl }}/mia/Mia.dmg" download>Download for Mac</a></p>
+                {%- if site.data.mia %}
+                <p class="meta">Version {{ site.data.mia.version }}, {{ site.data.mia.size_mb }} MB. Needs macOS 14 Sonoma or later.</p>
+                {%- endif %}
+            </div>
+            <div class="hero-art hidden md:block">
+                {%- comment -%}
+                    The Mia icon sits in a square with a black line round it, as the portrait does on the About page.
+                    assets/js/site.js bends the line from a square into a loose shape and back, and the icon is clipped to it.
+                    It starts as a square path, which is what shows without the script.
+                {%- endcomment -%}
+                <svg class="portrait" viewBox="0 0 400 400" data-frame role="img" aria-label="The Mia logo, a red circle with black stripes">
+                    <defs>
+                        <clipPath id="mia-clip"><path data-frame-clip d="M20 20H380V380H20Z"/></clipPath>
+                    </defs>
+                    <path class="portrait-bg" data-frame-fill d="M20 20H380V380H20Z"/>
+                    <image href="/assets/images/mia/logo.png" x="0" y="0" width="400" height="400" clip-path="url(#mia-clip)" preserveAspectRatio="xMidYMid slice"/>
+                    <g class="portrait-lines">
+                        <path data-frame-line="180" d="M20 20H380V380H20Z"/>
+                    </g>
+                </svg>
+            </div>
         </div>
     </div>
     {% include waves.html %}
 </section>
 
-<section class="section">
+<section class="section shots">
     <div class="wrapper">
         {% include panels.html panels=page.panels %}
     </div>
