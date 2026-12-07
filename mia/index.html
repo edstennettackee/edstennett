@@ -1,0 +1,42 @@
+---
+title: Mia
+seo_title: Download Mia
+description: >-
+  Mia is Ed Stennett’s to-do app for Mac. It reads what you send and suggests
+  to-dos from the promises in it.
+permalink: /mia/
+accent_colour: '#B63331'
+# Shared by link with people at Nomio, not listed: kept out of the sitemap and search.
+sitemap: false
+headline: Mia
+lead: My to-do app for Mac. It reads what you send and suggests to-dos from the promises in it.
+---
+<section class="hero">
+    {% include sunburst.html %}
+    <div class="wrapper">
+        <div class="stack">
+            <h1 class="headline" data-editable="text" data-prop="headline">{{ page.headline }}</h1>
+            <div class="lead" data-editable="text" data-prop="lead">{{ page.lead | markdownify }}</div>
+            <p><a class="btn btn-primary" href="{{ site.baseurl }}/mia/Mia.dmg" download>Download for Mac</a></p>
+            {%- if site.data.mia %}
+            <p class="meta">Version {{ site.data.mia.version }}, {{ site.data.mia.size_mb }} MB. Needs macOS 14 Sonoma or later.</p>
+            {%- endif %}
+        </div>
+    </div>
+    {% include waves.html %}
+</section>
+
+<section class="section-sm">
+    <div class="wrapper wrapper-narrow">
+        <div class="prose">
+            <h2>Installing it</h2>
+            <ol>
+                <li>Open Mia.dmg from your Downloads folder.</li>
+                <li>Drag Mia onto the Applications folder in the window that opens.</li>
+                <li>Open Mia from Applications. You can eject the Mia disk in Finder afterwards.</li>
+                <li>In Mia, open Settings and connect the accounts you want it to read.</li>
+            </ol>
+            <p>Mia updates itself. It checks once a day and installs a new version the next time you quit it.</p>
+        </div>
+    </div>
+</section>

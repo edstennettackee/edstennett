@@ -29,6 +29,9 @@ footer_nav:
       - label: LinkedIn
         url: https://www.linkedin.com/in/ed-stennett/
         new_tab: true
+      - label: Mia (new)
+        url: /mia/
+        new_tab: false
   - heading: Portfolio
     links:
       - label: Nomio website rebuild

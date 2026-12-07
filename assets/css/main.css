@@ -788,9 +788,26 @@
     transition: background-color 0.3s ease, color 0.3s ease;
   }
 
-  /* Sticky only when the script can swap the colours once the hero has gone by. */
+  /* Sticky only when the script can swap the colours on scroll. */
   .js .site-header {
     position: sticky;
+  }
+
+  /* Black stroke along the bottom edge, shown once the page scrolls.
+     site.js draws it on a canvas: straight, then wavy, then straight again. */
+  .header-stroke {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: calc(100% - 7px);
+    width: 100%;
+    height: 14px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .site-header.is-solid .header-stroke {
+    opacity: 1;
   }
 
   /* Over a hero the header is clear, with off-white text.

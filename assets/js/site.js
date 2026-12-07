@@ -83,22 +83,82 @@
         });
     }
 
-    // Header: clear with off-white text over the sunburst, solid paper from the hero's waves down.
-    // A marker sits where the waves begin. The header turns solid once the marker slides under it.
+    // Header: clear with off-white text over the sunburst at the top of the page.
+    // It turns solid paper as soon as the page scrolls.
     var header = document.querySelector('.site-header');
-    var hero = document.querySelector('main > .hero:first-child');
 
-    if (header && hero && 'IntersectionObserver' in window) {
-        var marker = document.createElement('span');
-        marker.setAttribute('aria-hidden', 'true');
-        marker.style.cssText = 'position:absolute;left:0;width:1px;height:1px;pointer-events:none;' +
-            'bottom:calc(var(--waves-h) - 2 * var(--s))';
-        hero.appendChild(marker);
+    if (header) {
+        // The stroke along the header's bottom edge. Over a 20 second cycle the amplitude
+        // runs from 0 (straight) up to STROKE_AMP at 10 seconds and back to 0. Shown only once scrolled.
+        var STROKE_WIDTH = 3;   // px
+        var STROKE_AMP = 3;     // px, at the waviest point
+        var STROKE_LEN = 240;   // px, wavelength
+        var STROKE_CYCLE = 20;  // seconds
+        var STROKE_DRIFT = 12;  // px per second, sideways
 
-        new IntersectionObserver(function (entries) {
-            var entry = entries[0];
-            header.classList.toggle('is-solid', !entry.isIntersecting && entry.boundingClientRect.top <= header.offsetHeight);
-        }, { rootMargin: '-' + header.offsetHeight + 'px 0px 0px 0px' }).observe(marker);
+        var strokeCanvas = document.createElement('canvas');
+        strokeCanvas.className = 'header-stroke';
+        strokeCanvas.setAttribute('aria-hidden', 'true');
+        header.appendChild(strokeCanvas);
+
+        var strokeCtx = strokeCanvas.getContext('2d');
+        var strokeStill = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var strokeStart = 0;
+        var strokeRaf = 0;
+        var strokeInk = getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#11110f';
+
+        var sizeStroke = function () {
+            var dpr = Math.min(window.devicePixelRatio || 1, 2);
+            strokeCanvas.width = Math.round(strokeCanvas.clientWidth * dpr);
+            strokeCanvas.height = Math.round(strokeCanvas.clientHeight * dpr);
+            strokeCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+
+        var drawStroke = function (now) {
+            var w = strokeCanvas.clientWidth;
+            var h = strokeCanvas.clientHeight;
+            var t = (now - strokeStart) / 1000;
+            var amp = strokeStill.matches ? 0 : STROKE_AMP * (1 - Math.cos(Math.PI * 2 * t / STROKE_CYCLE)) / 2;
+            var shift = strokeStill.matches ? 0 : t * STROKE_DRIFT;
+
+            strokeCtx.clearRect(0, 0, w, h);
+            strokeCtx.beginPath();
+            for (var x = -2; x <= w + 2; x += 4) {
+                var y = h / 2 + amp * Math.sin((x - shift) / STROKE_LEN * Math.PI * 2);
+                if (x === -2) { strokeCtx.moveTo(x, y); } else { strokeCtx.lineTo(x, y); }
+            }
+            strokeCtx.lineWidth = STROKE_WIDTH;
+            strokeCtx.lineJoin = 'round';
+            strokeCtx.strokeStyle = strokeInk;
+            strokeCtx.stroke();
+        };
+
+        var tickStroke = function (now) {
+            drawStroke(now);
+            strokeRaf = requestAnimationFrame(tickStroke);
+        };
+
+        var syncHeader = function () {
+            var solid = window.scrollY > 8;
+            if (solid === header.classList.contains('is-solid')) { return; }
+            header.classList.toggle('is-solid', solid);
+
+            if (solid) {
+                strokeStart = performance.now();
+                sizeStroke();
+                if (strokeStill.matches) { drawStroke(strokeStart); } else { strokeRaf = requestAnimationFrame(tickStroke); }
+            } else {
+                cancelAnimationFrame(strokeRaf);
+            }
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', function () {
+            if (!header.classList.contains('is-solid')) { return; }
+            sizeStroke();
+            if (strokeStill.matches) { drawStroke(performance.now()); }
+        });
     }
 
     // Waves: every [data-waves] element gets a canvas of slowly moving black lines.
