@@ -1582,10 +1582,9 @@
     min-width: 0;
   }
 
-  /* On desktop the copyright sits at the bottom of the left column, level with the last link. */
+  /* The copyright sits directly under the E, with the same gap as the stack above it. */
   .footer-copy {
     margin: 0;
-    margin-block-start: auto;
   }
 
   .footer-cols {
