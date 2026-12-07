@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Mia</title>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Mon, 07 Dec 2026 12:09:58 +0000</pubDate>
+            <link>https://edstennett.com/mia/</link>
+            <sparkle:version>202612071208</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://edstennett.com/mia/Mia-0.4.0.dmg" length="8549704" type="application/octet-stream" sparkle:edSignature="o/frNErjFRhTVCCGb/jH2fn/kwCP6WcsynbRtJ6/4WGNQS3VGYnBWQYw7W0Grb5NHpdo78QVdtU7QT9YntsNBA=="/>
+        </item>
+    </channel>
+</rss>
