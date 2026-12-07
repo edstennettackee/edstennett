@@ -28,7 +28,7 @@ sitemap: false
 
 ## Blog
 
-Posts Ed wrote in 2018 and 2019 as a product designer at Seenit. They are kept as originally written.
+Most of these posts are from 2018 and 2019, when Ed was a product designer at Seenit. They are kept as originally written. Ed started writing again in December 2026.
 {% for post in site.posts %}{% unless post.sitemap == false %}
 - [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description | strip | replace: "
 ", " " | truncatewords: 30 }}

@@ -10,7 +10,11 @@ layout: default
             <strong>Ed Stennett</strong>
             <span>Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.last_modified_at %} &middot; Last updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif %}{% if page.duration.size > 0 %} &middot; {{ page.duration }}{% endif %}</span>
         </div>
+        {%- comment -%} Only the posts from 2018 and 2019 get the archive note. {%- endcomment -%}
+        {%- assign post_year = page.date | date: "%Y" | plus: 0 -%}
+        {%- if post_year < 2020 %}
         <p class="archive-note">I wrote this in {{ page.date | date: "%Y" }}, when I was a product designer at Seenit. I’m now Head of Growth at Nomio. I’ve left the post as I wrote it.</p>
+        {%- endif %}
         {%- if page.feature_video_url.size > 0 -%}
             <iframe class="larger-video" src="{{ page.feature_video_url }}" title="{{ page.title }}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         {%- elsif page.image.size > 0 -%}
