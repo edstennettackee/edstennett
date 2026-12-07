@@ -19,7 +19,11 @@ layout: default
 <article class="section-sm post" id="read-more">
     <div class="wrapper wrapper-narrow">
         {%- if page.image.size > 0 -%}
-            <img class="article-hero" data-editable="image" data-prop-src="image" data-prop-alt="image_alt" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}"{% if page.image_width != blank and page.image_height != blank %} width="{{ page.image_width }}" height="{{ page.image_height }}"{% endif %} fetchpriority="high">
+            {%- if page.image_width != blank and page.image_height != blank -%}
+            <img class="article-hero" data-editable="image" data-prop-src="image" data-prop-alt="image_alt" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}" width="{{ page.image_width }}" height="{{ page.image_height }}" fetchpriority="high">
+            {%- else -%}
+            <img class="article-hero" data-editable="image" data-prop-src="image" data-prop-alt="image_alt" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high">
+            {%- endif -%}
         {%- endif -%}
         <div class="prose" data-editable="text" data-prop="@content">
             {{ content }}
