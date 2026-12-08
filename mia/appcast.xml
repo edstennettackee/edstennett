@@ -3,6 +3,16 @@
     <channel>
         <title>Mia</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Tue, 08 Dec 2026 15:57:29 +0000</pubDate>
+            <link>https://edstennett.com/mia/</link>
+            <sparkle:version>202612081556</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://edstennett.com/mia/Mia-0.5.0.dmg" length="8712052" type="application/octet-stream" sparkle:edSignature="i7vExIsar9BFi640fVG8UlMjPfXE36rQ0F/yda1Aly2MN17YLIKobvZnDb0TCw7IMsdUyA0AmzfgbDtGAg3ECQ=="/>
+        </item>
+        <item>
             <title>0.4.3</title>
             <pubDate>Mon, 07 Dec 2026 15:57:35 +0000</pubDate>
             <link>https://edstennett.com/mia/</link>
@@ -13,24 +23,14 @@
             <enclosure url="https://edstennett.com/mia/Mia-0.4.3.dmg" length="8670465" type="application/octet-stream" sparkle:edSignature="BFm6WhADnmMQpoSIYLGzMvuTaq198zMsXhvXh1IfMnxOXoBvWFzjgCPSvj6O37TWsu65D+cMJl0jaRa7fU/ABA=="/>
         </item>
         <item>
-            <title>0.4.2</title>
-            <pubDate>Mon, 07 Dec 2026 15:31:11 +0000</pubDate>
+            <title>0.4.3</title>
+            <pubDate>Mon, 07 Dec 2026 15:57:35 +0000</pubDate>
             <link>https://edstennett.com/mia/</link>
-            <sparkle:version>202612071529</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:version>202612071556</sparkle:version>
+            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://edstennett.com/mia/Mia-0.4.2.dmg" length="8639341" type="application/octet-stream" sparkle:edSignature="T0/wDvRxwXHm7q+F4pz4N0EdjUwmwr82El4oOgp4GOLH7IMTt/fH2LTGgEd19B1RkoczJg/R99mpwuzO2yYkCw=="/>
-        </item>
-        <item>
-            <title>0.4.1</title>
-            <pubDate>Mon, 07 Dec 2026 13:24:45 +0000</pubDate>
-            <link>https://edstennett.com/mia/</link>
-            <sparkle:version>202612071323</sparkle:version>
-            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://edstennett.com/mia/Mia-0.4.1.dmg" length="8603696" type="application/octet-stream" sparkle:edSignature="Wf/1jAe1UjVlcDTxlOoIKZpFUu9bSdfD4dhBBzjky6XkvWsZG4GPrqyhxMYnxAbXNp9CwlqDy6iFpBLfftzlBA=="/>
+            <enclosure url="https://edstennett.com/mia/Mia-0.4.3.dmg" length="8668066" type="application/octet-stream" sparkle:edSignature="xuvOiTmQltz70hO1mQn9XpTPc8NuzAqOqbYtANqkTkIH8e5FqTzq8CIagFa/HFixza/TMa8VMn+aSbZae59fBA=="/>
         </item>
     </channel>
 </rss>
