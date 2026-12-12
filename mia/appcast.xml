@@ -3,6 +3,16 @@
     <channel>
         <title>Mia</title>
         <item>
+            <title>0.6.9</title>
+            <pubDate>Sat, 12 Dec 2026 22:31:24 +0000</pubDate>
+            <link>https://edstennett.com/mia/</link>
+            <sparkle:version>202612122230</sparkle:version>
+            <sparkle:shortVersionString>0.6.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://edstennett.com/mia/Mia-0.6.9.dmg" length="9337817" type="application/octet-stream" sparkle:edSignature="DTPzQluyJzq6SFi0waSGFMBXPBBwLlN1ObsBpFZua5Vdu1njAEyiWbfFLQZKDc78+MOBySEPeQ+3waYkijClAw=="/>
+        </item>
+        <item>
             <title>0.6.8</title>
             <pubDate>Sat, 12 Dec 2026 17:54:54 +0000</pubDate>
             <link>https://edstennett.com/mia/</link>
@@ -21,16 +31,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://edstennett.com/mia/Mia-0.6.7.dmg" length="9233753" type="application/octet-stream" sparkle:edSignature="JUFSUPXYQLQTY0aA50sHuShJzml6vGJyTmSG95IguNEUnTJmed0cpx78XsDluE6H4tETKJexGWDsT+DCiK5gBg=="/>
-        </item>
-        <item>
-            <title>0.6.6</title>
-            <pubDate>Fri, 11 Dec 2026 11:18:52 +0000</pubDate>
-            <link>https://edstennett.com/mia/</link>
-            <sparkle:version>202612111117</sparkle:version>
-            <sparkle:shortVersionString>0.6.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://edstennett.com/mia/Mia-0.6.6.dmg" length="9035506" type="application/octet-stream" sparkle:edSignature="NoET39QK83YPiI5MqOkCHqw2invYDnCjToBoABbDcSF4cljijOwGecdHUReygMC6j51575B128NeXjbFLRapAQ=="/>
         </item>
     </channel>
 </rss>
