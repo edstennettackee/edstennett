@@ -539,6 +539,7 @@
 
     if (picEls.length && 'IntersectionObserver' in window && 'ResizeObserver' in window) {
         var PIC_LINE = 4;     // line width in px
+        var PIC_LINE_HERO = 2; // matches the border on the blog cards
         var PIC_DRIFT = 0.004; // how far the edges move, as a share of the shorter side
         var PIC_MIN = 1;      // smallest and largest drift in px
         var PIC_MAX = 2;
@@ -565,7 +566,7 @@
             wrap.appendChild(img);
             wrap.appendChild(svg);
             // An image can set its own line width and drift in data-line and data-drift.
-            var line = +img.getAttribute('data-line') || PIC_LINE;
+            var line = +img.getAttribute('data-line') || (img.classList.contains('article-hero') ? PIC_LINE_HERO : PIC_LINE);
             var drift = +img.getAttribute('data-drift') || PIC_DRIFT;
             path.setAttribute('stroke-width', line);
             pics.push({ wrap: wrap, img: img, svg: svg, path: path, line: line, drift: drift, w: 0, h: 0, phase: index * 2.3 + 1, visible: false });

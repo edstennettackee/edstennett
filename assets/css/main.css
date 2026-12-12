@@ -2093,6 +2093,10 @@
     border: 4px solid var(--ink);
   }
 
+  .post .article-hero {
+    border-width: 2px;
+  }
+
   /* Mia screenshots sit on padding in the app's own background colour, so the line never
      cuts into the window controls as it drifts. The padding is clipped with the image. */
   .shots .panel-art img {
