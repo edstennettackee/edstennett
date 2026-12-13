@@ -1807,6 +1807,33 @@
     text-transform: uppercase;
   }
 
+  /* Stacked specimen: one face above the other, each setting a full sentence under its name. */
+  .prose .type-specimen--stack {
+    grid-template-columns: 1fr;
+    text-align: start;
+  }
+
+  .prose .type-specimen--stack > div {
+    gap: 0.75rem;
+    padding: 1.5rem 1.5rem 1.75rem;
+  }
+
+  .prose .type-specimen--stack > div + div {
+    border-inline-start: 0;
+    border-block-start: 4px solid var(--ink);
+  }
+
+  .prose .type-specimen--stack :is(.specimen-serif, .specimen-sans) {
+    margin: 0;
+    font-size: clamp(1.75rem, 6.5vw, 3.25rem);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .prose .type-specimen--stack .specimen-sans {
+    font-weight: var(--weight-body);
+  }
+
   /* Two portrait images side by side in a post. Each one sets --ratio (width / height)
      on its wrapper, so the pair shares one height and fills the post's width. */
   .prose .img-pair {
