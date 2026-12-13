@@ -2038,7 +2038,7 @@
   .author-bio {
     display: flex;
     gap: 1rem;
-    align-items: flex-start;
+    align-items: center;
     margin-block-start: 3rem;
     padding-block-start: 1.5rem;
     border-block-start: 2px solid var(--ink);
@@ -2072,6 +2072,7 @@
   }
 
   .author-bio .frame {
+    align-self: center;
     width: 6.5rem;
     min-height: 6.5rem;
   }
@@ -2079,7 +2080,6 @@
   /* On a phone the text runs tall, so the bio photo stays square instead of stretching. */
   @media (width < 40rem) {
     .author-bio .frame {
-      align-self: flex-start;
       width: 5rem;
       min-height: 0;
       aspect-ratio: 1;
