@@ -60,9 +60,10 @@ Nomio is also a profitable company. That means  we don’t have a board, shareho
 
 We’d worked with the brilliant Fletch PMM, a product marketing agency, who’d given us some production-ready website copy in 2025. What was great here was that we were able to take the process from their positioning sprint and rerun it internally. We took the (35) customer video case studies we had, on top of calls with prospects and our reporting, and assembled thousands of different data points, driven almost entirely by the customer’s voice. That gave us a better idea of our positioning, and subsequently the words we’d use to describe it, otherwise known as messaging.
 
-{% comment %}
-TODO image: the customer voice research, e.g. a board or table of quotes grouped into positioning themes.
-{% endcomment %}
+![A Notion database titled “Customer Quotes”, with columns for Category, Quote, Person, Customer, and Role. Nine rows are visible, all tagged “We do the work”, with quotes from customers at Belron, Merseyrail, Randstad, IPC, and SOCOTEC.](/assets/images/blog/2026-12-19-customer-quotes.png){: width="1024" height="582"}
+
+Our Customer Quotes database in Notion, tagged by positioning theme.
+{: .caption}
 
 The biggest lesson I’ve had from working with Fletch, and from my time as a marketer, is that you should always optimise for clarity above all else. Big words and clever stuff, particularly in B2B, are often a bad route to take. Speaking to the people who make a great customer is the best place to start.
 
@@ -118,9 +119,9 @@ Perhaps the most exciting part of the build process was not the design and the a
 
 Running a Lighthouse audit gave us a fairly mediocre set of scores for performance and accessibility. So I scoured the web for skills that would optimise the site for me. It was nothing short of extraordinary, watching, as I drank my coffee, an agent meticulously work through our WCAG accessibility issues (or similar) until we had a perfect score.
 
-![Two Lighthouse accessibility scores. Before, in May 2026, the score is 93. After, in December 2026, it’s 100.](/assets/images/blog/2026-12-19-lighthouse.png){: width="1600" height="700"}
+![A Lighthouse audit showing perfect scores across the board, with confetti falling over the dials: 100 for Performance, 100 for Accessibility, 100 for Best Practices, 100 for SEO, and 3/3 for Agentic Browsing.](/assets/images/blog/2026-12-19-lighthouse.png){: width="1024" height="768"}
 
-Lighthouse accessibility scores for the same Nomio page, before and after.
+Lighthouse scores after running the optimisation pass.
 {: .caption}
 
 That’s not a sentence I thought I’d ever write.
@@ -131,9 +132,10 @@ That’s not a sentence I thought I’d ever write.
 
 What we’re building now is a system so that we never need to do an overhaul of the entire site again. We’ve built an internal tool that takes everything customers and prospects say, parses it, and stores the atomic insights: the phrases they use, the objections they raise, the questions they ask. We then have our messaging defined within that app.
 
-{% comment %}
-TODO image: the internal insights tool (nomio-data /messaging), showing stored phrases, objections, and questions next to the messaging. Needs a Google sign-in, and check what customer names it shows.
-{% endcomment %}
+![Nomio’s internal messaging tool, showing 157 external calls and 667 stored atoms. The homepage hero copy is colour-coded by positioning anchor, with the “Use case anchor” highlighted in orange above a positioning and messaging canvas.](/assets/images/blog/2026-12-19-messaging-tool.png){: width="1024" height="815"}
+
+Our internal messaging tool, mapping the homepage hero copy back to positioning anchors and 667 stored call atoms.
+{: .caption}
 
 When enough evidence suggests there’s a delta between what we’re saying on the site and how our prospects are talking, we look at it, review it, and use our judgement to decide whether it needs a messaging tweak. Not a change. Not an overhaul. Just a tweak. Hundreds of tiny turns of the dial compound over the course of a year, all with the same question: how do we optimise for clarity?
 
@@ -145,9 +147,10 @@ The build stage is simple. There’s not really much I’d change here. I have l
 
 I would not use Claude Design again. It was really slow. I’d instead use the Figma MCP, which is excellent. Figma lets you create templates and keep a consistent design language in what you do. The MCP lets you really quickly produce designs, artboards, wireframes, mock-ups, and ideas, while retaining your rules and keeping control. It’s a designer’s best friend.
 
-{% comment %}
-TODO image: Figma artboards or wireframes made through the Figma MCP, using the Nomio templates.
-{% endcomment %}
+![Four Figma artboards for a Nomio webinar titled “Legal AI: hype, judgement, and why thinking is now a luxury”, in horizontal, email banner, vertical, and square formats. Each uses the Nomio grid template and features four speaker portraits.](/assets/images/blog/2026-12-19-figma-mcp.png){: width="1024" height="638"}
+
+Four webinar graphics built through the Figma MCP using our Nomio templates.
+{: .caption}
 
 I think Claude Design has commoditised a new sort of AI-generated design language that you see, unfortunately, everywhere. As a marketer, every proposal I’ve received in the past ~6 months has clearly been made in Claude Design. Which is a shame, as I’d like to see design, craft, taste, and judgement come back to the forefront. So perhaps I’m not using Claude Design as a point of principle. Or perhaps it’s something more.
 
