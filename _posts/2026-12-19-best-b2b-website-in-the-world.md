@@ -132,9 +132,9 @@ That’s not a sentence I thought I’d ever write.
 
 What we’re building now is a system so that we never need to do an overhaul of the entire site again. We’ve built an internal tool that takes everything customers and prospects say, parses it, and stores the atomic insights: the phrases they use, the objections they raise, the questions they ask. We then have our messaging defined within that app.
 
-![Nomio’s internal messaging tool, showing 157 external calls and 667 stored atoms. The homepage hero copy is colour-coded by positioning anchor, with the “Use case anchor” highlighted in orange above a positioning and messaging canvas.](/assets/images/blog/2026-12-19-messaging-tool.png){: width="1024" height="815"}
+![Nomio’s internal messaging tool, showing 157 external calls and 761 stored atoms. The homepage hero copy is colour-coded by positioning anchor, with the “Unique value pillar” highlighted in green, above a positioning and messaging canvas.](/assets/images/blog/2026-12-19-messaging-tool.png){: width="1024" height="826"}
 
-Our internal messaging tool, mapping the homepage hero copy back to positioning anchors and 667 stored call atoms.
+Our internal messaging tool, mapping the homepage hero copy back to positioning anchors and 761 stored call atoms.
 {: .caption}
 
 When enough evidence suggests there’s a delta between what we’re saying on the site and how our prospects are talking, we look at it, review it, and use our judgement to decide whether it needs a messaging tweak. Not a change. Not an overhaul. Just a tweak. Hundreds of tiny turns of the dial compound over the course of a year, all with the same question: how do we optimise for clarity?
