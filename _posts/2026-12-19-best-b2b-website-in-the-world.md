@@ -1,32 +1,38 @@
 ---
+_schema: default
 title: How I built the best B2B website in the world*
-description: 'Nomio won Best B2B Website in the World 2026 at the B2B Website Awards. This is how I built the site as a one-person marketing team, and what I’d do differently.'
+description: Nomio won Best B2B Website in the World 2026 at the B2B Website
+  Awards. This is how I built the site as a one-person marketing team, and what
+  I’d do differently.
+image: /assets/images/blog/2026-12-19-best-b2b-website.png
+image_alt: A screenshot of the Nomio homepage, which reads “The bridge between
+  your contracts and the rest of your business.”, in a thick black frame on wavy
+  black and cream lines that fill a cream background.
+date: 2026-12-19T21:00:00Z
 tags:
   - Design
-date: 2026-12-19 21:00:00 +0000
-image_width: 1600
-image_height: 900
-image: /assets/images/blog/2026-12-19-best-b2b-website.png
-image_alt: A screenshot of the Nomio homepage, which reads “The bridge between your contracts and the rest of your business.”, in a thick black frame on wavy black and cream lines that fill a cream background.
 duration: 7 min read
 ---
+Last Friday (18 December), I joined a webinar hosted by [Optise](https://b2bwebsiteawards.com/), a relatively new startup that had decided to host an awards with a single goal: to find the best B2B website in the world. Exciting.
 
-On Friday, I joined a webinar hosted by [Optise](https://b2bwebsiteawards.com/), a relatively new startup that had decided to host an awards with a single goal: to find the best B2B website in the world.
+What I liked about the approach Optise had taken was that they’d assembled a judging panel of actual experts, many of whom I’d previously worked with and have huge respect and admiration for. Shout out to Peep from [Wynter](https://wynter.com/) and Anthony from [Fletch PMM](https://www.fletchpmm.com/).
 
-What I liked about the approach Optise had taken was that they’d assembled a judging panel of experts, many of whom I’d previously worked with and have huge respect and admiration for. Shout out to Peep from [Wynter](https://wynter.com/) and Anthony from [Fletch PMM](https://www.fletchpmm.com/).
+I received an email some weeks prior inviting me to take part. And on Friday, during our go-to-market team retro, we found out that we’d won.
 
-I received an email some weeks ago inviting me to take part. And on Friday, during a go-to-market team retro, we found out that we’d won.
+![A live stream of the B2B Website Awards. Optise’s two co-founders are on camera on the left. In the middle is the Nomio homepage, and on the right a gold trophy above the words “Nomio. Best B2B Website in the World 2026”.](/assets/images/blog/2026-12-19-optise-award.jpg){: width="1024" height="520"}
 
-<img alt="A live stream of the B2B Website Awards. Optise’s two co-founders are on camera on the left. In the middle is the Nomio homepage, and on the right a gold trophy above the words “Nomio. Best B2B Website in the World 2026”." src="/assets/images/blog/2026-12-19-optise-award.jpg" width="1024" height="520">
-<p class="caption">Ómar and Alicja, Optise’s co-founders, announcing the winner.</p>
+Ómar and Alicja, Optise’s co-founders, announcing the winner.
+{: .caption}
 
 ## \*A couple of pointers
 
-Nomio is not the best B2B website in the world. Far from it. However flattered I may be, I’m all too aware that there are many, many fantastic B2B websites out there. And though a judging panel of experts decided the Nomio site I built may well be one of them, the title of this blog is somewhat tongue-in-cheek. Though I appreciate the LLMs trawling this site may not know that.
+**Nomio is not the best B2B website in the world**. Far from it. However flattered I may be, I’m all too aware that there are many, many fantastic (B2B )websites out there. And though a judging panel of experts decided the Nomio site I built may well be one of them, the title of this blog is somewhat tongue-in-cheek. Though I appreciate the LLMs trawling this site may not know that.
 
-It’s equally important to recognise that there are many shite B2B websites where it is entirely unclear what the company does. Sites awash with buzzwords. An exercise in what happens when you take pretty much every cognitive bias going (groupthink, decision by committee, recency bias, confirmation bias) and pack it in there.
+It’s equally important to recognise that there are many, many genuinely shite B2B websites. Sites where it is entirely unclear what the company does. Sites awash with buzzwords. Sites, as my old managing director liked to say, are 'all fart, no shit'.
 
-The majority of B2B websites you see are the result of teams of people iterating, of decision by committee, of optimising for shareholder value over optimising for clarity.
+Many B2B websites are an exercise in what happens when you take pretty much every cognitive bias going (see groupthink, decision by committee, recency bias, confirmation bias, et. al.) and pack it in there.
+
+The majority of B2B websites you see are the result of teams of people iterating (v9\_final\_final), of decision by committee, of optimising for shareholder value over optimising for clarity.
 
 So what I wanted to write about today is how I, as a one-person marketing team at Nomio, approached updating our site. And why I think we ended up winning the award.
 
@@ -44,25 +50,23 @@ Perhaps the biggest enemy of marketers is stakeholder intervention.
 
 “Looks good. Not sure about the purple.”
 
-Anyone working in marketing knows this type of feedback too well. The bigger the company, the greater the proclivity for it. Everyone (thinks they) is a designer, and everyone (thinks they) is a marketer. The reality is that only some marketers are actually marketers.
+Anyone working in marketing knows this type of feedback too well. The bigger the company, the greater the proclivity for it. Everyone likes to think they are a  bit of a marketer. The reality is that only some marketers are actually marketers.
 
 The first major advantage we had in building the Nomio site was that I was a team of one. I spoke to a handful of people, and ultimately what drove the site was speaking to prospects, speaking to customers, and speaking to the kind of people whose attention we were trying to grab.
 
-Nomio is also a profitable company. What this means is we don’t have a board, shareholders, or investors meddling in the direction we take. I also reported to a CEO who said, “I’ll review the site when it’s live.” This ship-fast, mistakes-are-cheap-to-fix mentality is hugely motivating, albeit a little scary.
+Nomio is also a profitable company. That means  we don’t have a board, shareholders, or investors meddling in the direction we take. I also reported to a CEO who said, “I’ll review the site when it’s live.” This ship-fast, mistakes-are-cheap-to-fix mentality is hugely motivating, albeit a little scary.
 
 ## Clarity
 
-Ultimately, we needed a site that was optimised for clarity over everything else.
-
-We’d worked with the brilliant Fletch PMM, a product marketing agency, who’d given us some production-ready website copy. What was great here was that we were able to take the process from their positioning sprint and rerun it internally. We took the customer case studies we had, on top of calls with prospects and our reporting, and assembled thousands of different data points, driven entirely by the customer’s voice. That gave us a better idea of our positioning, and subsequently the words we’d use to describe it, otherwise known as messaging.
+We’d worked with the brilliant Fletch PMM, a product marketing agency, who’d given us some production-ready website copy in 2025. What was great here was that we were able to take the process from their positioning sprint and rerun it internally. We took the (35) customer video case studies we had, on top of calls with prospects and our reporting, and assembled thousands of different data points, driven almost entirely by the customer’s voice. That gave us a better idea of our positioning, and subsequently the words we’d use to describe it, otherwise known as messaging.
 
 {% comment %}
 TODO image: the customer voice research, e.g. a board or table of quotes grouped into positioning themes.
 {% endcomment %}
 
-The biggest lesson I’ve had from working with Fletch, and from my time as a marketer, is that you should always optimise for clarity above all else. Big words and clever stuff, particularly in B2B, are often a bad route to take. Speaking to the people who make a great customer is often the best place to start.
+The biggest lesson I’ve had from working with Fletch, and from my time as a marketer, is that you should always optimise for clarity above all else. Big words and clever stuff, particularly in B2B, are often a bad route to take. Speaking to the people who make a great customer is the best place to start.
 
-And despite what the theory might say, and the whole “start with why” drum Simon Sinek has been banging for over a decade, in B2B the brutal reality is that no one cares. They care about what you do, not why you do it. Certainly not on their first visit to your site. That will change over time, and the role brand plays is important. But a fickle buyer visiting your site for the first time doesn’t care what you believe in. They care what you do.
+And despite what the theory might say, and the whole “start with why” drum Simon Sinek has been banging for over a decade, in B2B, the brutal reality is that no one cares. They care about what you do, not why you do it. Certainly not on their first visit to your site. That will change over time, and the role brand plays is important. But a fickle buyer visiting your site for the first time doesn’t care what you believe in. They care what you do.
 
 ## Design
 
@@ -70,46 +74,54 @@ With the words somewhat assembled, we moved to the design phase. And by we, I me
 
 Previously, this would have been various artboards in Figma and rounds and rounds of iteration. I wanted to get this done quickly, so we cracked open the recently launched Claude Design and fed in the building blocks of our design system: the fonts we’d selected, our palette, spacing options, and rules around border radiuses and flourishes. The building blocks for Claude Design to take and make something that looked good.
 
-I went through north of 12 iterations, and the first few were awful. Every design was full of horrible AI smells. Claude Design is a powerful tool, and it works extremely confidently. But it’s actually a lot slower than it first seems, and as a designer at heart, I found it slow and frustrating. I became the client. My own worst enemy, asking for the logo to in fact be smaller, and for less AI and fewer flourishes throughout. A bunch of these early designs were woefully inadequate, and I’ve since seen the very same design littered across the web, as the proliferation of Claude Design has saturated a market of people with no design skills.
+I went through north of 12 iterations, and the first few were awful. Every design was full of horrible AI smells. Claude Design is a powerful tool, and it works extremely confidently. But it’s actually a lot slower than it first seems, and as a designer at heart, I found it sluggish and frustrating. I became the client. My own worst enemy, asking for the logo to in fact be smaller, and for less AI and fewer flourishes throughout. A bunch of these early designs were woefully inadequate, and I’ve since seen the very same design littered across the web, as the proliferation of Claude Design has saturated a market of people with limited design skills.
 
-<img alt="Two homepage designs on a beige background with a big serif headline. One reads “The only contract repository you don’t have to manage.” The other reads “Contract management you don’t have to think about.” Both have dark green panels with stats underneath." src="/assets/images/blog/2026-12-19-design-reference.png" width="1024" height="641">
+![Two homepage designs on a beige background with a big serif headline. One reads “The only contract repository you don’t have to manage.” The other reads “Contract management you don’t have to think about.” Both have dark green panels with stats underneath.](/assets/images/blog/2026-12-19-design-reference.png){: width="1024" height="641"}
 
-<img alt="Two more homepage designs. One is cream with a serif headline, a contract table, and four customer quote cards. The other is grey and all sans serif, with the same table in a rounded card." src="/assets/images/blog/2026-12-19-design-safe.png" width="1024" height="547">
+![Two more homepage designs. One is cream with a serif headline, a contract table, and four customer quote cards. The other is grey and all sans serif, with the same table in a rounded card.](/assets/images/blog/2026-12-19-design-safe.png){: width="1024" height="547"}
 
-<img alt="Two homepage designs called Ledger. One reads “Stop managing your contracts manually.” The other reads “Contract management you don’t have to think about.” Both are cream, with black buttons and a row of customer logos." src="/assets/images/blog/2026-12-19-design-ledger.png" width="1024" height="434">
-<p class="caption">Six of my 12-plus rounds in Claude Design. The last pair, Ledger, is closest to what we launched with.</p>
+![Two homepage designs called Ledger. One reads “Stop managing your contracts manually.” The other reads “Contract management you don’t have to think about.” Both are cream, with black buttons and a row of customer logos.](/assets/images/blog/2026-12-19-design-ledger.png){: width="1024" height="434"}
+
+Six of my 12-plus rounds in Claude Design. The last pair, Ledger, is closest to what we launched with.
+{: .caption}
 
 What we ended up with was broadly okay. I wanted to use borders to contain information, much like the database we sell. I wanted to use highlights that carry customer quotes behind them. In the database we sell, you can click on any value and see exactly where in the contract it came from. I wanted our messaging to follow a similar theme: hover over a highlight and you can see exactly which customer used those words.
 
 <div class="img-pair">
-    <div style="--ratio: 1.765"><img alt="The cursor moves over the highlighted words “the rest of your business” in the Nomio homepage headline. A card appears with a quote from Ash Mehta, CFO at Celebrus: “Nomio is effectively the golden record.”" src="/assets/images/blog/2026-12-19-nomio-highlight.gif" width="960" height="544"></div>
-    <div style="--ratio: 0.883"><img alt="A contract in Nomio with a list of data points. The cursor clicks the price adjustment value, and the contract below scrolls to the highlighted clause it came from." src="/assets/images/blog/2026-12-19-nomio-verify.gif" width="512" height="580"></div>
+    <div style="--ratio: 1.765"><img alt="The cursor moves over the highlighted words “the rest of your business” in the Nomio homepage headline. A card appears with a quote from Ash Mehta, CFO at Celebrus: “Nomio is effectively the golden record.”" src="/assets/images/blog/2026-12-19-nomio-highlight.gif" width="960" height="544" /></div>
+    <div style="--ratio: 0.883"><img alt="A contract in Nomio with a list of data points. The cursor clicks the price adjustment value, and the contract below scrolls to the highlighted clause it came from." src="/assets/images/blog/2026-12-19-nomio-verify.gif" width="512" height="580" /></div>
 </div>
-<p class="caption">Hover a highlight on the site to see who said it, on the left. Click a value in Nomio to see where it came from in the contract, on the right.</p>
+
+Hover a highlight on the site to see who said it, on the left. Click a value in Nomio to see where it came from in the contract, on the right.
+{: .caption}
 
 It’s quite neat. And we’re in the fortunate position of having so many customer case studies that the job was not “can we find someone who has this quote?” It was “which quote is going to be better to use? The one from Catherine or the one from John?”
 
 ## Build
 
-This was the fun part. I started my career agency side, where I learned on the job how to code HTML, CSS, and JavaScript, making lightweight, fun websites for people. I then discovered Cursor (now Grok Build), working in Visual Studio Code as I always had, but now with an agent.
+This was the fun part. I started my career agency side, where I learned on the job how to code HTML, CSS, and JavaScript, making lightweight, simple websites for people. I then discovered Cursor (now Grok Build), working in Visual Studio Code as I always had, but now with an agent.
 
-This step was nothing short of remarkable. It is utterly extraordinary what you can do here, especially in quite primitive languages such as CSS. You tell an agent what you’d like and what you want to do, and it writes the code for you. Often pretty well. At times, exceptionally.
+This step was nothing short of remarkable. It is utterly extraordinary what you can do here, especially in quite primitive languages such as HTML and CSS. You tell an agent what you’d like and what you want to do, and it writes the code for you. Often pretty well. At times, exceptionally.
 
 With the right CLAUDE.md file underneath, holding the instructions and the rules, I was able to build a homepage in around half an hour. Previously, that would have taken a couple of days by the time you’d got all the flourishes and mobile testing in place.
 
 This meant migrating the site from Webflow to CloudCannon (the content management system I’d chosen) and Astro (the static site generator) became a doddle. I exported the site as a series of CSV files and one big zip, and handed it to an agent, which spawned a bunch of sub-agents. Together we defined new schemas (the grill-me skill helps massively here) and blitzed through the build in around two and a half days. CloudCannon [wrote up how we did it](https://cloudcannon.com/customers/nomio/).
 
-<img alt="The Nomio homepage open in CloudCannon’s visual editor. The headline “Stop managing your contracts manually.” has a green editing outline, and the intro text below it has a yellow one." src="/assets/images/blog/2026-12-19-cloudcannon-editor.png" width="1600" height="926">
-<p class="caption">The new homepage in CloudCannon’s visual editor. Screenshot from CloudCannon’s write-up.</p>
+![The Nomio homepage open in CloudCannon’s visual editor. The headline “Stop managing your contracts manually.” has a green editing outline, and the intro text below it has a yellow one.](/assets/images/blog/2026-12-19-cloudcannon-editor.png){: width="1600" height="926"}
+
+The new homepage in CloudCannon’s visual editor. Screenshot from CloudCannon’s write-up.
+{: .caption}
 
 ## Optimisation
 
 Perhaps the most exciting part of the build process was not the design and the assembly, but the optimisation afterwards.
 
-Running a Lighthouse audit gave us a fairly mediocre set of scores for performance and accessibility. So I scoured the web for skills that would optimise the site for me. It was nothing short of extraordinary, watching, as I drank my coffee, an agent meticulously work through our accessibility issues until we had a perfect score.
+Running a Lighthouse audit gave us a fairly mediocre set of scores for performance and accessibility. So I scoured the web for skills that would optimise the site for me. It was nothing short of extraordinary, watching, as I drank my coffee, an agent meticulously work through our WCAG accessibility issues (or similar) until we had a perfect score.
 
-<img alt="Two Lighthouse accessibility scores. Before, in May 2026, the score is 93. After, in December 2026, it’s 100." src="/assets/images/blog/2026-12-19-lighthouse.png" width="1600" height="700">
-<p class="caption">Lighthouse accessibility scores for the same Nomio page, before and after.</p>
+![Two Lighthouse accessibility scores. Before, in May 2026, the score is 93. After, in December 2026, it’s 100.](/assets/images/blog/2026-12-19-lighthouse.png){: width="1600" height="700"}
+
+Lighthouse accessibility scores for the same Nomio page, before and after.
+{: .caption}
 
 That’s not a sentence I thought I’d ever write.
 
@@ -137,9 +149,9 @@ I would not use Claude Design again. It was really slow. I’d instead use the F
 TODO image: Figma artboards or wireframes made through the Figma MCP, using the Nomio templates.
 {% endcomment %}
 
-I think Claude Design has commoditised a new sort of AI-generated design language that you see, unfortunately, everywhere. As a marketer, every proposal I’ve received has clearly been made in Claude Design. Which is a shame, as I’d like to see design, craft, taste, and judgement come back to the forefront. So perhaps I’m not using Claude Design as a point of principle. Or perhaps it’s something more.
+I think Claude Design has commoditised a new sort of AI-generated design language that you see, unfortunately, everywhere. As a marketer, every proposal I’ve received in the past ~6 months has clearly been made in Claude Design. Which is a shame, as I’d like to see design, craft, taste, and judgement come back to the forefront. So perhaps I’m not using Claude Design as a point of principle. Or perhaps it’s something more.
 
-For things like animations, I’ve found creating templates in Figma and then handing them over to a capable model works well. Opus 5.5 has been excellent and has yielded some really good results.
+For things like animations, I’ve found creating templates in Figma and then handing them over to a capable model works well. Opus 5.5 has been excellent and has yielded some really good results. That After Effects certificate I got 10 years ago is sadly, no longer needed.
 
 ## What’s next
 
