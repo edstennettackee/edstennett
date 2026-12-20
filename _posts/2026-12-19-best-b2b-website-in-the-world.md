@@ -108,9 +108,9 @@ With the right CLAUDE.md file underneath, holding the instructions and the rules
 
 This meant migrating the site from Webflow to CloudCannon (the content management system I’d chosen) and Astro (the static site generator) became a doddle. I exported the site as a series of CSV files and one big zip, and handed it to an agent, which spawned a bunch of sub-agents. Together we defined new schemas (the grill-me skill helps massively here) and blitzed through the build in around two and a half days. CloudCannon [wrote up how we did it](https://cloudcannon.com/customers/nomio/).
 
-![The Nomio homepage open in CloudCannon’s visual editor. The headline “Stop managing your contracts manually.” has a green editing outline, and the intro text below it has a yellow one.](/assets/images/blog/2026-12-19-cloudcannon-editor.png){: width="1600" height="926"}
+![The Nomio homepage hero open in CloudCannon’s visual editor. The headline “The bridge between your contracts and the rest of your business.” has a green editing outline, and the intro text below it has a yellow one.](/assets/images/blog/2026-12-19-cloudcannon-editor.png){: width="1024" height="604"}
 
-The new homepage in CloudCannon’s visual editor. Screenshot from CloudCannon’s write-up.
+The new homepage hero in CloudCannon’s visual editor.
 {: .caption}
 
 ## Optimisation
@@ -132,9 +132,9 @@ That’s not a sentence I thought I’d ever write.
 
 What we’re building now is a system so that we never need to do an overhaul of the entire site again. We’ve built an internal tool that takes everything customers and prospects say, parses it, and stores the atomic insights: the phrases they use, the objections they raise, the questions they ask. We then have our messaging defined within that app.
 
-![Nomio’s internal messaging tool, showing 157 external calls and 667 stored atoms. The homepage hero copy is colour-coded by positioning anchor, with the “Use case anchor” highlighted in orange above a positioning and messaging canvas.](/assets/images/blog/2026-12-19-messaging-tool.png){: width="1024" height="815"}
+![Nomio’s internal messaging tool, showing 157 external calls and 761 stored atoms. The homepage hero copy is colour-coded by positioning anchor, with the “Unique value pillar” highlighted in green, above a positioning and messaging canvas.](/assets/images/blog/2026-12-19-messaging-tool.png){: width="1024" height="826"}
 
-Our internal messaging tool, mapping the homepage hero copy back to positioning anchors and 667 stored call atoms.
+Our internal messaging tool, mapping the homepage hero copy back to positioning anchors and 761 stored call atoms.
 {: .caption}
 
 When enough evidence suggests there’s a delta between what we’re saying on the site and how our prospects are talking, we look at it, review it, and use our judgement to decide whether it needs a messaging tweak. Not a change. Not an overhaul. Just a tweak. Hundreds of tiny turns of the dial compound over the course of a year, all with the same question: how do we optimise for clarity?
