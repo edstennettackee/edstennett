@@ -4,7 +4,7 @@ description: >-
   How edstennett.com handles personal data: the contact form, hosting and
   embedded video.
 image: /assets/images/og-main.png
-date: 2026-12-04 00:00:00
+date: 2026-12-12 00:00:00
 ---
 
 This policy covers **edstennett.com**. It explains what personal data the site collects, why, who handles it and what your rights are.
@@ -12,8 +12,6 @@ This policy covers **edstennett.com**. It explains what personal data the site c
 ## Who is responsible
 
 Ed Stennett is the data controller for this site.
-
-Ed Stennett, 13 Hetley Road, London, W12 8BA
 
 Email: [hello@edstennett.com](mailto:hello@edstennett.com)
 
