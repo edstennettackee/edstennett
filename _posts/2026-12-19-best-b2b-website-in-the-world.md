@@ -108,9 +108,9 @@ With the right CLAUDE.md file underneath, holding the instructions and the rules
 
 This meant migrating the site from Webflow to CloudCannon (the content management system I’d chosen) and Astro (the static site generator) became a doddle. I exported the site as a series of CSV files and one big zip, and handed it to an agent, which spawned a bunch of sub-agents. Together we defined new schemas (the grill-me skill helps massively here) and blitzed through the build in around two and a half days. CloudCannon [wrote up how we did it](https://cloudcannon.com/customers/nomio/).
 
-![The Nomio homepage open in CloudCannon’s visual editor. The headline “Stop managing your contracts manually.” has a green editing outline, and the intro text below it has a yellow one.](/assets/images/blog/2026-12-19-cloudcannon-editor.png){: width="1600" height="926"}
+![The Nomio homepage hero open in CloudCannon’s visual editor. The headline “The bridge between your contracts and the rest of your business.” has a green editing outline, and the intro text below it has a yellow one.](/assets/images/blog/2026-12-19-cloudcannon-editor.png){: width="1024" height="604"}
 
-The new homepage in CloudCannon’s visual editor. Screenshot from CloudCannon’s write-up.
+The new homepage hero in CloudCannon’s visual editor.
 {: .caption}
 
 ## Optimisation
