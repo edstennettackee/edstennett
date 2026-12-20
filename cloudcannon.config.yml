@@ -312,7 +312,7 @@ collections_config:
           structures: _structures.footer_column
       footer_contact:
         type: object
-        comment: The address, phone number, and email in the footer.
+        comment: The phone number and email in the footer.
       address:
         type: textarea
         comment: One line per line of the address.
