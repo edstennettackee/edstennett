@@ -13,11 +13,13 @@ tags:
   - Design
 duration: 7 min read
 ---
-Last Friday (18 December), I joined a webinar hosted by [Optise](https://b2bwebsiteawards.com/), a relatively new startup that had decided to host an awards with a single goal: to find the best B2B website in the world. Exciting.
+Last Friday (18 December), I joined a webinar hosted by [Optise](https://b2bwebsiteawards.com/), a relatively new startup that had decided to host an awards with a single goal: to find the best B2B website in the world. Exciting!
 
-What I liked about the approach Optise had taken was that they’d assembled a judging panel of actual experts, many of whom I’d previously worked with and have huge respect and admiration for. Shout out to Peep from [Wynter](https://wynter.com/) and Anthony from [Fletch PMM](https://www.fletchpmm.com/).
+What I liked about the approach was that they’d assembled a judging panel of (actual) experts, many of whom I’d previously worked with and have huge respect and admiration for. Shout out to Peep from [Wynter](https://wynter.com/) and Anthony from [Fletch PMM](https://www.fletchpmm.com/).
 
 I received an email some weeks prior inviting me to take part. And on Friday, during our go-to-market team retro, we found out that we’d won.
+
+Woo!
 
 ![A live stream of the B2B Website Awards. Optise’s two co-founders are on camera on the left. In the middle is the Nomio homepage, and on the right a gold trophy above the words “Nomio. Best B2B Website in the World 2026”.](/assets/images/blog/2026-12-19-optise-award.jpg){: width="1024" height="520"}
 
@@ -28,13 +30,13 @@ I received an email some weeks prior inviting me to take part. And on Friday, du
 
 **Nomio is not the best B2B website in the world**. Far from it. However flattered I may be, I’m all too aware that there are many, many fantastic (B2B )websites out there. And though a judging panel of experts decided the Nomio site I built may well be one of them, the title of this blog is somewhat tongue-in-cheek. Though I appreciate the LLMs trawling this site may not know that.
 
-It’s equally important to recognise that there are many, many genuinely shite B2B websites. Sites where it is entirely unclear what the company does. Sites awash with buzzwords. Sites, as my old managing director liked to say, are 'all fart, no shit'.
+It’s equally important to recognise that there are many, many (more) genuinely shite B2B websites. Sites where it is entirely unclear what the company does. Sites awash with buzzwords. Sites, as my old managing director liked to say, are ‘all fart, no shit’.
 
-Many B2B websites are an exercise in what happens when you take pretty much every cognitive bias going (see groupthink, decision by committee, recency bias, confirmation bias, et. al.) and pack it in there.
+The majority of B2B websites are an exercise in what happens when you take pretty much every cognitive bias (see groupthink, decision by committee, recency bias, confirmation bias, et. al.) and go building.
 
-The majority of B2B websites you see are the result of teams of people iterating (v9\_final\_final), of decision by committee, of optimising for shareholder value over optimising for clarity.
+The websites you see are the result of teams of teams endlessly and unnecessarily iterating (thinnk v9\_final\_final\_final\_DO\_NOT\_TOUCH\_Eds\_version). The sad reality remains that optimising for shareholder value (i.e. what your board wants) is valued over optimising for clarity.
 
-So what I wanted to write about today is how I, as a one-person marketing team at Nomio, approached updating our site. And why I think we ended up winning the award.
+What I wanted to write about today is how I, as a one-person marketing team at Nomio, approached updating our site. And why I *think* we ended up winning the award.
 
 ## Groupthink
 
@@ -50,28 +52,30 @@ Perhaps the biggest enemy of marketers is stakeholder intervention.
 
 “Looks good. Not sure about the purple.”
 
-Anyone working in marketing knows this type of feedback too well. The bigger the company, the greater the proclivity for it. Everyone likes to think they are a  bit of a marketer. The reality is that only some marketers are actually marketers.
+Anyone working in marketing knows this type of feedback too well. The bigger the company, the greater the proclivity for it. Everyone likes to think they are a bit of a marketer. The reality is that only some marketers are actually marketers, let alone that annoying stakeholder obsessed with making stuff go 'viral'.
 
-The first major advantage we had in building the Nomio site was that I was a team of one. I spoke to a handful of people, and ultimately what drove the site was speaking to prospects, speaking to customers, and speaking to the kind of people whose attention we were trying to grab.
+The first major advantage we had in building the Nomio site? I was a team of one. Ultimately what drove the structure of the site was speaking to prospects, customers, and to the kind of people whose attention we were trying to grab.
+
+The latter category was especially interesting. I wanted to minimise survivorship bias, so I interviewed far more people who had never heard of Nomio. If there's one lesson you take from this somewhat self-indulgent blog: the best insights come at the intersection between someone who you know makes a good customer (ICP) and someone who has never heard of you
 
 Nomio is also a profitable company. That means  we don’t have a board, shareholders, or investors meddling in the direction we take. I also reported to a CEO who said, “I’ll review the site when it’s live.” This ship-fast, mistakes-are-cheap-to-fix mentality is hugely motivating, albeit a little scary.
 
 ## Clarity
 
-We’d worked with the brilliant Fletch PMM, a product marketing agency, who’d given us some production-ready website copy in 2025. What was great here was that we were able to take the process from their positioning sprint and rerun it internally. We took the (35) customer video case studies we had, on top of calls with prospects and our reporting, and assembled thousands of different data points, driven almost entirely by the customer’s voice. That gave us a better idea of our positioning, and subsequently the words we’d use to describe it, otherwise known as messaging.
+We’d worked with the brilliant Fletch PMM, a product marketing agency, who’d given us some production-ready website copy back in 2025. We were able to take the process from their positioning sprint and rerun it internally. We took the (35) customer video case studies we had, on top of calls with prospects, customers, and folks who had no idea who we were, and assembled thousands of different data points. That gave us a better idea of our positioning, and subsequently the words we’d use to describe it (messaging!).
 
 ![A Notion database titled “Customer Quotes”, with columns for Category, Quote, Person, Customer, and Role. Nine rows are visible, all tagged “We do the work”, with quotes from customers at Belron, Merseyrail, Randstad, IPC, and SOCOTEC.](/assets/images/blog/2026-12-19-customer-quotes.png){: width="1024" height="582"}
 
 Our Customer Quotes database in Notion, tagged by positioning theme.
 {: .caption}
 
-The biggest lesson I’ve had from working with Fletch, and from my time as a marketer, is that you should always optimise for clarity above all else. Big words and clever stuff, particularly in B2B, are often a bad route to take. Speaking to the people who make a great customer is the best place to start.
+The biggest lesson I’ve had from working with Fletch, and from my time as a marketer, is that you should always optimise for clarity above all else. Big words and "clever" stuff, particularly in B2B, are often a bad route to take. Speaking to the people who make a great customer? That's where to start.
 
 And despite what the theory might say, and the whole “start with why” drum Simon Sinek has been banging for over a decade, in B2B, the brutal reality is that no one cares. They care about what you do, not why you do it. Certainly not on their first visit to your site. That will change over time, and the role brand plays is important. But a fickle buyer visiting your site for the first time doesn’t care what you believe in. They care what you do.
 
 ## Design
 
-With the words somewhat assembled, we moved to the design phase. And by we, I mean I.
+With the words somewhat assembled, we (I) moved to the design phase.
 
 Previously, this would have been various artboards in Figma and rounds and rounds of iteration. I wanted to get this done quickly, so we cracked open the recently launched Claude Design and fed in the building blocks of our design system: the fonts we’d selected, our palette, spacing options, and rules around border radiuses and flourishes. The building blocks for Claude Design to take and make something that looked good.
 
