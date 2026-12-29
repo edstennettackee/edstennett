@@ -3,7 +3,7 @@
 
 profile:
   - >-
-    I lead go-to-market at Nomio, the contract data layer for in-house legal
+    I’m Head of Go-to-Market at Nomio, the contract data layer for in-house legal
     teams. I’m the only marketer, so the work runs from positioning and the
     website through to research reports and events.
   - >-
@@ -13,7 +13,7 @@ profile:
 
 details:
   - label: Role
-    value: Head of Growth, Nomio
+    value: Head of Go-to-Market, Nomio
   - label: Experience
     value: 13 years in marketing
   - label: Specialisms
@@ -36,11 +36,16 @@ experience:
     dates: Nov 2023 to present
     about: The contract data layer for in-house legal teams.
     roles:
-      - title: Head of Growth
-        dates: Aug 2025 to present
+      - title: Head of Go-to-Market
+        dates: Dec 2026 to present
         description: >-
           I lead the go-to-market function. My target is net new ARR, across
           new business and expansion.
+      - title: Head of Growth
+        dates: Aug 2025 to Dec 2026
+        description: >-
+          I led go-to-market in this role. The title changed to Head of
+          Go-to-Market on 1 December 2026.
       - title: Head of Marketing
         dates: Apr 2024 to Aug 2025
         description: Joined full-time to run marketing as a team of one.
@@ -156,9 +161,9 @@ speaking:
 faq:
   - question: Who is Ed Stennett?
     answer: >-
-      Ed Stennett is Head of Growth at Nomio, the contract data layer for
-      in-house legal teams. He leads go-to-market, from positioning and the
-      website to research reports and events. He has 13 years of marketing
+      Ed Stennett is Head of Go-to-Market at Nomio, the contract data layer for
+      in-house legal teams. His work runs from positioning and the website to
+      research reports and events. He has 13 years of marketing
       experience and is based in London.
   - question: What did Ed Stennett do before Nomio?
     answer: >-

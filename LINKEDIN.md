@@ -8,12 +8,12 @@ It matches the CV on the About page, which is built from `_data/cv.yml`. Change 
 
 Pick one.
 
-1. Head of Growth at Nomio | Contract data for in-house legal teams
-2. Head of Growth at Nomio | Go-to-market, research, and events for in-house legal
+1. Head of Go-to-Market at Nomio | Contract data for in-house legal teams
+2. Head of Go-to-Market at Nomio | Research and events for in-house legal
 
 ## About
 
-I lead go-to-market at Nomio. We're the contract data layer for in-house legal teams.
+I'm Head of Go-to-Market at Nomio. We're the contract data layer for in-house legal teams.
 
 I'm the only marketer, so I do the work as well as plan it. In 2026 that meant:
 
@@ -39,9 +39,13 @@ Add these four links, in this order.
 
 ### Nomio
 
-**Head of Growth** (Aug 2025 to present)
+**Head of Go-to-Market** (Dec 2026 to present)
 
 I lead the go-to-market function at Nomio. My target is net new ARR, across new business and expansion.
+
+**Head of Growth** (Aug 2025 to Dec 2026)
+
+I led go-to-market in this role. The title changed to Head of Go-to-Market on 1 December 2026.
 
 - Wrote Ready or Not? and Now What?, two reports on legal AI built from 53 interviews with in-house lawyers and legal operations people
 - Ran 17 events in 2026, including our first in Manchester and Dublin
@@ -115,7 +119,7 @@ Pin the first four.
 ## To check before you paste
 
 - I couldn't open your LinkedIn profile. It sits behind a sign-in wall. I worked from your two screenshots of the Experience section, so I haven't seen your current headline, About, Featured, or Skills.
-- The two descriptions that were cut off in the screenshots are Head of Growth at Nomio and Head of Marketing at Seenit. Check nothing important was lost from either.
+- The two descriptions that were cut off in the screenshots are Head of Go-to-Market at Nomio and Head of Marketing at Seenit. Check nothing important was lost from either.
 - I placed The (Actual) State of In-House under Head of Marketing. Move it if it was published after August 2025.
 - I placed the rebrand, Stellar, the website, and the CRM migration under Product Marketing Manager, based on the dates in your case studies.
 - Education and certifications aren't covered. I had nothing to work from.
