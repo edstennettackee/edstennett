@@ -4,11 +4,11 @@ sitemap: false
 ---
 # Ed Stennett
 
-> Ed Stennett is Head of Growth at Nomio, the contract data layer for in-house legal teams. He leads go-to-market there, from positioning and the website to research reports and events. He has 13 years of marketing experience in brand, websites, positioning, and content, and is based in London. Before Nomio he spent almost seven years at Seenit, a video SaaS startup, where he went from designer to Head of Marketing.
+> Ed Stennett is Head of Go-to-Market at Nomio, the contract data layer for in-house legal teams. His work runs from positioning and the website to research reports and events. He has 13 years of marketing experience in brand, websites, positioning, and content, and is based in London. Before Nomio he spent almost seven years at Seenit, a video SaaS startup, where he went from designer to Head of Marketing.
 
 ## Key facts
 
-- Role: Head of Growth at Nomio (since August 2025). Joined Nomio as a consultant in November 2023.
+- Role: Head of Go-to-Market at Nomio (since 1 December 2026). Previously Head of Growth at Nomio (August 2025 to December 2026). Joined Nomio as a consultant in November 2023.
 - Experience: 13 years in marketing. Specialises in brand, websites, positioning, and content.
 - Previously: Head of Marketing at Seenit (2017 to 2024). Before that, ACHiiVE (2014 to 2017), latterly as Creative Director.
 - Contact: hello@edstennett.com or [LinkedIn](https://www.linkedin.com/in/ed-stennett/).
