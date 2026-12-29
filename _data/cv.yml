@@ -1,16 +1,10 @@
-# The CV on the About page (pages/about.html) is built from this file.
-# Edit it here or in CloudCannon under Data, and the About page updates.
-
 profile:
-  - >-
-    I’m Head of Go-to-Market at Nomio, the contract data layer for in-house legal
+  - I’m Head of Go-to-Market at Nomio, the contract data layer for in-house legal
     teams. I’m the only marketer, so the work runs from positioning and the
     website through to research reports and events.
-  - >-
-    I started out as a designer and moved into product marketing at Seenit,
+  - I started out as a designer and moved into product marketing at Seenit,
     where I went on to lead the marketing team. I still build most things
     myself, which now means working with AI agents in Cursor and Claude Code.
-
 details:
   - label: Role
     value: Head of Go-to-Market, Nomio
@@ -28,7 +22,6 @@ details:
   - label: LinkedIn
     value: linkedin.com/in/ed-stennett
     url: https://www.linkedin.com/in/ed-stennett/
-
 experience:
   - company: Nomio
     url: https://nomio.com
@@ -38,14 +31,10 @@ experience:
     roles:
       - title: Head of Go-to-Market
         dates: Dec 2026 to present
-        description: >-
-          I lead the go-to-market function. My target is net new ARR, across
-          new business and expansion.
+        description: I lead the entire go-to-market function.
       - title: Head of Growth
         dates: Aug 2025 to Dec 2026
-        description: >-
-          I led go-to-market in this role. The title changed to Head of
-          Go-to-Market on 1 December 2026.
+        description: Targeted against net new ARR across new business and expansion.
       - title: Head of Marketing
         dates: Apr 2024 to Aug 2025
         description: Joined full-time to run marketing as a team of one.
@@ -61,7 +50,6 @@ experience:
         url: /portfolio/nomio-events/
       - label: Positioned Nomio as the contract data layer for in-house legal teams
         url:
-
   - company: Seenit
     url:
     location: London
@@ -70,8 +58,7 @@ experience:
     roles:
       - title: Head of Marketing
         dates: May 2022 to Apr 2024
-        description: >-
-          I managed the team and its budget, and hired into it. My target was
+        description: I managed the team and its budget, and hired into it. My target was
           marketing-sourced ARR.
       - title: Marketing Lead
         dates: May 2021 to May 2022
@@ -93,7 +80,6 @@ experience:
         url: /portfolio/seenit-stellar-gtm/
       - label: Launched the iOS and Android capture apps
         url: /portfolio/seenit-app-go-to-market/
-
   - company: Tusk
     url:
     location: Oxford
@@ -102,39 +88,39 @@ experience:
     roles:
       - title: Product, Marketing, and Design
         dates: Nov 2016 to Dec 2019
-        description: >-
-          Developed the brand from scratch, from bus shelters and pitch decks
+        description: Developed the brand from scratch, from bus shelters and pitch decks
           through to the design of the web app.
     projects:
       - label: Took Tusk Tasks to market
         url: /portfolio/tusk-go-to-market/
       - label: Launched the uWork brand and product
         url: /portfolio/building-a-brand-from-scratch/
-
   - company: ACHiiVE
     url:
     location: Winchester
     dates: Jan 2014 to Aug 2017
-    about: A Winchester agency working with some of the world’s largest pharmaceutical companies.
+    about: A Winchester agency working with some of the world’s largest
+      pharmaceutical companies.
     roles:
       - title: Creative Director
         dates: Aug 2016 to Aug 2017
-        description: Led all technical projects, managing the software and project management teams.
+        description: Led all technical projects, managing the software and project
+          management teams.
       - title: Project and Design Manager
         dates: Aug 2014 to Aug 2016
-        description: >-
-          Led project management for international events. Led all creative
+        description: Led project management for international events. Led all creative
           work, mostly user interface and print design.
       - title: Learning and Development Coordinator
         dates: Jan 2014 to Aug 2014
-        description: Project management and coordination for events, with a large focus on print design.
+        description: Project management and coordination for events, with a large focus
+          on print design.
     projects: []
-
 writing:
-  - label: 'Now What? Why the hard part of legal AI starts after you’ve bought it'
+  - label: Now What? Why the hard part of legal AI starts after you’ve bought it
     meta: Nomio report, October 2026
     url: https://nomio.com/blog/now-what
-  - label: 'Ready or Not? Why in-house legal teams aren’t ready for the AI they’re being sold'
+  - label: Ready or Not? Why in-house legal teams aren’t ready for the AI they’re
+      being sold
     meta: Nomio report, July 2026
     url: https://nomio.com/blog/ready-or-not
   - label: The (Actual) State of In-House 2026
@@ -143,7 +129,6 @@ writing:
   - label: How Nomio migrated from Webflow to CloudCannon in 2.5 days
     meta: CloudCannon customer story
     url: https://cloudcannon.com/customers/nomio/
-
 speaking:
   - label: House of Counsel Breakfast Panel
     meta: Dublin, December 2026
@@ -153,32 +138,25 @@ speaking:
     meta: London, November 2026
   - label: Hiring and training juniors in 2027
     meta: Webinar host, November 2026
-  - label: 'Ready or Not? How to actually embed legal AI'
+  - label: Ready or Not? How to actually embed legal AI
     meta: Webinar host, October 2026
-
-# Each answer should make sense on its own. They feed the Questions section on
-# the About page and its FAQ structured data, so keep them factual.
 faq:
   - question: Who is Ed Stennett?
-    answer: >-
-      Ed Stennett is Head of Go-to-Market at Nomio, the contract data layer for
+    answer: Ed Stennett is Head of Go-to-Market at Nomio, the contract data layer for
       in-house legal teams. His work runs from positioning and the website to
       research reports and events. He has 13 years of marketing
       experience and is based in London.
   - question: What did Ed Stennett do before Nomio?
-    answer: >-
-      He spent almost seven years at Seenit, a video SaaS startup, from August
-      2017 to April 2024. He joined as a product and marketing designer and
-      left as Head of Marketing. At Seenit he led the 2020 rebrand and moved
-      the company from Salesforce to HubSpot. Before that he worked at ACHiiVE,
-      a Winchester agency, from 2014 to 2017.
+    answer: He spent almost seven years at Seenit, a video SaaS startup, from August
+      2017 to April 2024. He joined as a product and marketing designer and left
+      as Head of Marketing. At Seenit he led the 2020 rebrand and moved the
+      company from Salesforce to HubSpot. Before that he worked at ACHiiVE, a
+      Winchester agency, from 2014 to 2017.
   - question: What has Ed Stennett built at Nomio?
-    answer: >-
-      He rebuilt nomio.com on Astro and CloudCannon in two and a half days
+    answer: He rebuilt nomio.com on Astro and CloudCannon in two and a half days
       using AI agents, wrote three research reports from interviews with
-      in-house legal teams, and ran 17 breakfasts, dinners, panels, and
-      webinars in 2026.
+      in-house legal teams, and ran 17 breakfasts, dinners, panels, and webinars
+      in 2026.
   - question: How can I contact Ed Stennett?
-    answer: >-
-      Email hello@edstennett.com, use the form on the contact page, or message
+    answer: Email hello@edstennett.com, use the form on the contact page, or message
       him on LinkedIn at linkedin.com/in/ed-stennett.
