@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "from": "/blog/to-define-is-to-limit/",
+      "to": "/blog/",
+      "status": 301
+    }
+  ]
+}

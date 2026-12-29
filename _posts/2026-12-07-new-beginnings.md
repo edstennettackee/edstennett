@@ -84,7 +84,7 @@ I then wanted to add something playful to it. I like the idea of straight lines,
 </div>
 <p class="caption">The site’s sunburst and lines. Drag the sliders to redraw them.</p>
 
-And I wanted to use colour throughout, but colour that was different, colour that was expansive. I didn’t want the same sea of beige and orange that we see as a result of poor design. I wanted a sunburst that moves and that doesn’t conform to a brand bible and a list of brand colours. It’s something that delights and interests because, as we all know, [to define is to limit](/blog/to-define-is-to-limit/).
+And I wanted to use colour throughout, but colour that was different, colour that was expansive. I didn’t want the same sea of beige and orange that we see as a result of poor design. I wanted a sunburst that moves and that doesn’t conform to a brand bible and a list of brand colours. It’s something that delights and interests because, as we all know, to define is to limit.
 
 ## A to-do list of my own
 
