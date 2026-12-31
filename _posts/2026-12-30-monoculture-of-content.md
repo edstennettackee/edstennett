@@ -23,7 +23,9 @@ And I’ve been left feeling sad about it. Perhaps this is why I’ve decided to
 
 ## Recap
 
-Without going too deep on 18th-century German deforestation (soz), here’s a TikTok-style recap:
+I'm afraid I'm going to bore you with a bit of history.
+
+But without going too deep on 18th-century German deforestation, here’s a TikTok-style recap:
 
 - A bunch of forest-folk couldn’t predict yields
 - Ripped up the unreliable trees. Replaced them with the Norway spruce - the fastest-growing and fanciest of all the trees.
@@ -39,8 +41,6 @@ A Norway spruce monoculture in Germany. Photo: [El Grafo](https://commons.wikime
 
 My sense is that, 200 years later, there’s a not-so-dissimilar monoculture growing. This time it’s online.
 
-So I went searching.
-
 ## Hunting
 
 I decided to go looking at how websites have changed.
@@ -53,7 +53,7 @@ Teams now have access to everything from simple and cost-effective to frontier l
 
 Tools like Lovable, Base44, Claude Code, Codex, and Grok are cheap and relatively easy to use.
 
-Anyone can build a website now, and companies can easily and cheaply spruce their old site right up.
+Anyone can build a website now, and companies can easily and cheaply spruce up their old sites.
 
 So, what’s the impact?
 
@@ -105,7 +105,7 @@ After about an hour of searching (and stumbling across a LinkedIn post from [Bro
 <ul class="tally">
     <li><span>Never miss a call again</span> <b>(18)</b></li>
     <li><span>Never miss a customer again</span> <b>(14)</b></li>
-    <li><span>Never miss a lead again</span> <b>(12)</b></li>
+    <li><span>Never miss a lead again</span> <b>(12 - I think there's a theme here)</b></li>
     <li><span>Your business, on autopilot</span> <b>(11)</b></li>
     <li><span>Never lose a lead again</span> <b>(10)</b></li>
     <li><span>Turn conversations into customers</span> <b>(6)</b></li>
@@ -115,8 +115,6 @@ After about an hour of searching (and stumbling across a LinkedIn post from [Bro
     <li><span>Put your business on autopilot</span> <b>(4)</b></li>
     <li><span>The operating system for AI agents</span> <b>(4)</b></li>
 </ul>
-
-I think there’s a theme here.
 
 I had written and rewritten various critiques of these sites, and the many others out there, thoughtlessly assembled and deployed without love, or care, or craft.
 
@@ -180,7 +178,7 @@ And that takes us to today.
 
 I’ve just finished off a big repositioning and rebrand at [Nomio](https://nomio.com), where I head up the go-to-market (GTM) team.
 
-Inspired by the bad sites, I wanted to share how I approached launching a whole new site, somewhat amusingly, just days after being crowned [the best B2B website in the world](/blog/best-b2b-website-in-the-world/).
+Inspired by the bad sites, I wanted to share how I approached launching a new site, somewhat amusingly, just days after being crowned [the best B2B website in the world](/blog/best-b2b-website-in-the-world/).
 
 ![The B2B Website Awards homepage. The headline reads “The best B2B website in the world is Nomio.”, next to a gold trophy.](/assets/images/blog/2026-12-30-b2b-website-awards.webp){: width="1800" height="1038" loading="lazy"}
 
@@ -189,7 +187,7 @@ Image: [B2B Website Awards](https://b2bwebsiteawards.com/)
 
 ## Data
 
-To start, I built an internal GTM app that took all of our historical messaging.
+To start, I built an internal GTM app that took all of our historical messaging (and a bunch of other data).
 
 ![A table in the app of every Nomio homepage headline since 2019. “Feed your business with clean contract data.” is live from 31 December 2026, and the eleven before it are marked as past.](/assets/images/blog/2026-12-30-messaging-history.webp){: width="1470" height="870" loading="lazy"}
 
